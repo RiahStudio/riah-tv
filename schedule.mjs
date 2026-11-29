@@ -111,8 +111,11 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
     const px = plays.get(x.id) || 0, py = plays.get(y.id) || 0;
     return py < px || (py === px && rank.get(y.id) < rank.get(x.id)) ? y : x;
   });
-  const pool = block.pool === 'all' ? lib.programs : lib.programs.filter((p) => p.pools.includes(block.pool));
-  const fillers = lib.programs.filter((p) => p.seconds <= FILLER_MAX && (block.pool === 'all' || p.pools.includes(block.pool) || p.pools.includes('shorts')));
+  // Shelved titles stay in the lineup for the record but have no pools, so they never air,
+  // not even in the "all" block (Overnight aired Man with a Movie Camera before 2026-11-29).
+  const onAir = lib.programs.filter((p) => p.pools.length && !p.shelved);
+  const pool = block.pool === 'all' ? onAir : onAir.filter((p) => p.pools.includes(block.pool));
+  const fillers = onAir.filter((p) => p.seconds <= FILLER_MAX && (block.pool === 'all' || p.pools.includes(block.pool) || p.pools.includes('shorts')));
 
   // Pads a gap with short programs, then an intermission card for what's left.
   const fillGap = (gap) => {
@@ -232,7 +235,8 @@ export function nextShows(lib, epoch, count) {
 export function musicAt(lib, item, epoch) {
   if (!lib.music?.length) return null;
   const late = item.block === 'late' || item.block === 'overnight';
-  const moods = late ? ['spooky', 'gentle', 'spooky', 'upbeat'] : ['upbeat', 'upbeat', 'gentle', 'upbeat'];
+  // No spooky music, late night included (Captain, 2026-11-29: "horror type stuff we need to remove all of that").
+  const moods = late ? ['gentle', 'upbeat', 'gentle', 'upbeat'] : ['upbeat', 'upbeat', 'gentle', 'upbeat'];
   const rand = rng(`music|${item.start}|${item.id}`);
   const byMood = Object.fromEntries(['upbeat', 'gentle', 'spooky'].map((m) => [m, shuffle(lib.music.filter((t) => t.mood === m), rand)]));
   let t = item.start;

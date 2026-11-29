@@ -5,8 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b0609">
-  <meta name="description" content="Riah TV: watch one thing. Films and shows worth the evening — classic comedy now, new shows as we make them. No feed, no scroll.">
+  <meta name="description" content="Riah TV: classic comedy, cartoons and cool short films, on all day. Free.">
   <title>Riah TV</title>
+  <link rel="canonical" href="https://riahstudio.com/tv/">
+  <meta property="og:title" content="Riah TV">
+  <meta property="og:url" content="https://riahstudio.com/tv/">
+  <meta property="og:image" content="https://riahstudio.com/tv/mascots-lineup-1600.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+  // The channel's home is riahstudio.com/tv (Captain, 2026-11-29). A visit to this GitHub
+  // Pages copy moves there, except the Fire TV app, which keeps loading this copy.
+  if (location.hostname === "riahstudio.github.io" && window.top === window && !/RiahTVApp\//.test(navigator.userAgent)) {
+    location.replace("https://riahstudio.com/tv/" + location.search + location.hash);
+  }
+  </script>
   <link rel="icon" type="image/png" sizes="32x32" href="riah-tv-32.png">
   <link rel="apple-touch-icon" href="riah-video-128.png">
   <link rel="preload" href="fonts/archivo-black-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,7 +32,7 @@
   <div class="page">
     <header class="top riah-header">
       <img class="mark-img" src="riah-tv-wordmark.png" alt="Riah TV" width="104" height="42">
-      <span class="mark-sub">Watch one thing.</span>
+      <!-- The tagline slot stays empty until Captain picks a line (2026-11-29). -->
       <span class="live" id="live"><i aria-hidden="true"></i>Live</span>
     </header>
 
@@ -65,11 +77,11 @@
           <p class="credit" id="music-credit" hidden></p>
         </article>
         <div class="crew-band">
-          <img src="host-robot.png" alt="The robot host" width="54" height="54">
-          <img src="host-statue.png" alt="The statue host" width="54" height="54">
+          <img src="host-robot-108.png" alt="The robot host" width="54" height="54">
+          <img src="host-statue-108.png" alt="The statue host" width="54" height="54">
           <div class="crew-copy"><b>The Night Crew</b><span>Machine half and monument half, on the desk every night.</span></div>
         </div>
-        <p class="ticker" id="ticker">Watch one thing.</p>
+        <p class="ticker" id="ticker">Now on Riah TV</p>
       </section>
 
       <aside class="upnext" aria-labelledby="upnext-h">
@@ -78,6 +90,18 @@
         <p class="mullet-note" id="mullet-note"></p>
       </aside>
     </main>
+
+    <section class="studio-band" aria-label="From Riah Studio">
+      <div class="studio-reel">
+        <video id="promo" muted loop playsinline preload="none" poster="https://riahstudio.com/tv/promo-poster.jpg" aria-label="Riah TV promo, no sound">
+          <source src="https://riahstudio.com/tv/promo.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figure class="studio-art">
+        <picture><source srcset="https://riahstudio.com/tv/mascots-lounge.webp" type="image/webp"><img src="https://riahstudio.com/tv/mascots-lounge-1600.jpg" width="1600" height="900" loading="lazy" alt="The Riah TV robot and the marble statue on a red couch in front of CRT televisions."></picture>
+      </figure>
+      <a class="studio-door" href="https://riahstudio.com/">Riah Studio: games, tools and the rest &#8594;</a>
+    </section>
 
     <section class="guide" aria-labelledby="guide-h">
       <div class="guide-head">
@@ -119,10 +143,18 @@
       g.replaceWith(d); d.append(sum, g);
     }
     const tick = document.getElementById("ticker");
+    const promo = document.getElementById("promo");
+    if (promo && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      new IntersectionObserver(([e]) => {
+        promo.muted = true; promo.volume = 0;
+        if (e.isIntersecting) promo.play().catch(() => {}); else promo.pause();
+      }, { threshold: 0.35 }).observe(promo);
+    }
     if (tick) setInterval(() => {
       const t = document.getElementById("now-title"), n = document.querySelector("#next-list li");
+      const nt = n && n.querySelector(".t"), nw = n && n.querySelector("strong");
       if (t && t.textContent) tick.textContent = "Now \u00b7 " + t.textContent.trim() +
-        (n ? "   \u2022   Next \u00b7 " + n.textContent.trim().split("\n")[0] : "") + "   \u2022   Watch one thing.";
+        (nt && nw ? "   \u2022   Next \u00b7 " + nt.textContent.trim() + " \u00b7 " + nw.textContent.trim() : "");
     }, 4000);
   })();
   </script>

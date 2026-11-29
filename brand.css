@@ -188,3 +188,20 @@ details.guide > summary::-webkit-details-marker { display: none; }
 details.guide > summary::after { content: " +"; }
 details.guide[open] > summary::after { content: " –"; }
 aside.upnext .section-title { color: #c9a24a; }
+
+/* --- 2026-11-29: one page at riahstudio.com/tv -------------------------------------- */
+/* the wordmark art sits on a black plate; screen it into the page */
+.mark-img { mix-blend-mode: screen; }
+
+/* the studio band: the promo reel and the hosts' couch, between the channel and the guide */
+.studio-band { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(240px, .75fr); gap: 26px; margin: 34px 0 6px; align-items: start; }
+.studio-reel, .studio-art { margin: 0; border: 1px solid rgba(201,162,74,.28); border-radius: 14px; overflow: hidden; background: #000;
+  box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 60px rgba(213,26,34,.10); }
+.studio-reel video, .studio-art img { display: block; width: 100%; height: auto; }
+.studio-reel video { aspect-ratio: 16 / 9; object-fit: cover; }
+.studio-door { grid-column: 1 / -1; justify-self: start; color: #f6ead1; text-decoration: none; font: 700 12px/1 var(--riah-font-data);
+  letter-spacing: .12em; text-transform: uppercase; padding: 14px 18px; min-height: 44px; display: inline-flex; align-items: center;
+  border: 1px solid var(--riah-rule-strong); border-radius: 10px; background: var(--riah-surface-raised); }
+.studio-door:hover { border-color: var(--riah-rule-hard); }
+.studio-door:focus-visible { outline: 2px solid var(--riah-rule-hard); outline-offset: 2px; }
+@media (max-width: 900px) { .studio-band { grid-template-columns: 1fr; gap: 16px; } }
