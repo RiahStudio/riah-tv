@@ -161,7 +161,7 @@ body::after {
 @media (max-width: 900px) { .stage { grid-template-columns: 1fr; } }
 
 /* now playing: the hero */
-.now { padding: 18px 2px 6px; }
+.now { padding: 20px 22px 14px; }
 .now-eyebrow { letter-spacing: .18em; text-transform: uppercase; font-size: 11px; color: #c9a24a; }
 .now-title { font-size: clamp(26px, 4.4vw, 44px); line-height: 1.05; margin: 6px 0 4px; color: #f6ead1; }
 .now-meta { color: #b9a89a; }
@@ -190,8 +190,15 @@ details.guide[open] > summary::after { content: " –"; }
 aside.upnext .section-title { color: #c9a24a; }
 
 /* --- 2026-11-29: one page at riahstudio.com/tv -------------------------------------- */
-/* the wordmark art sits on a black plate; screen it into the page */
-.mark-img { mix-blend-mode: screen; }
+/* the wordmark is the lit CRT screen off the key art (brand README: small marks use the screen version) */
+.mark-img { display: block; width: 70px; height: auto; border-radius: 9px; border: 1px solid rgba(201,162,74,.38);
+  box-shadow: 0 0 22px rgba(213,26,34,.28), inset 0 0 0 1px rgba(0,0,0,.6); }
+@media (max-width: 520px) { .mark-img { width: 60px; } }
+
+/* skip link: hidden until a keyboard lands on it */
+.skip { position: absolute; left: 12px; top: -60px; z-index: 50; padding: 10px 14px; border-radius: 8px;
+  background: #f6ead1; color: #0b0609; font-weight: 700; text-decoration: none; }
+.skip:focus { top: 12px; }
 
 /* the studio band: the promo reel and the hosts' couch, between the channel and the guide */
 .studio-band { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(240px, .75fr); gap: 26px; margin: 34px 0 6px; align-items: start; }
@@ -199,6 +206,13 @@ aside.upnext .section-title { color: #c9a24a; }
   box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 60px rgba(213,26,34,.10); }
 .studio-reel video, .studio-art img { display: block; width: 100%; height: auto; }
 .studio-reel video { aspect-ratio: 16 / 9; object-fit: cover; }
+.studio-reel { position: relative; }
+.reel-toggle { position: absolute; right: 12px; bottom: 12px; min-height: 44px; min-width: 64px; padding: 0 14px;
+  border-radius: 10px; border: 1px solid rgba(246,234,209,.35); background: rgba(11,6,9,.72); color: #f6ead1;
+  font: 700 11px/1 var(--riah-font-data); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
+.reel-toggle:hover { border-color: rgba(246,234,209,.7); }
+/* phones: the reel already shows the hosts, so the couch picture would repeat it */
+@media (max-width: 900px) { .studio-art { display: none; } }
 .studio-door { grid-column: 1 / -1; justify-self: start; color: #f6ead1; text-decoration: none; font: 700 12px/1 var(--riah-font-data);
   letter-spacing: .12em; text-transform: uppercase; padding: 14px 18px; min-height: 44px; display: inline-flex; align-items: center;
   border: 1px solid var(--riah-rule-strong); border-radius: 10px; background: var(--riah-surface-raised); }

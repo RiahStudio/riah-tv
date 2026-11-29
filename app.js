@@ -6,12 +6,12 @@
 // small "Tap for sound" hint; their first tap, click or key anywhere turns sound on.
 // ?quiet=1 keeps it muted. TV mode (?tv=1, used by the Fire TV app) fills the screen
 // and runs on the remote. See tv.js.
-import { whatsOn, nextShows, itemsBetween, lookup, musicAt, blockBounds, channelDate, GRID } from './schedule.mjs';
+import { whatsOn, nextShows, itemsBetween, lookup, musicAt, blockBounds, channelDate, GRID, TZ } from './schedule.mjs';
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.3';
-const RELEASED = '2026-11-27';
+const VERSION = '0.4';
+const RELEASED = '2026-11-29';
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 const PX_PER_MIN = 40;
@@ -36,6 +36,9 @@ const viewNow = () => pausedAt ?? (nowSec() - lag);
 const isPaused = () => pausedAt !== null;
 const clockFmt = new Intl.DateTimeFormat([], { hour: 'numeric', minute: '2-digit' });
 const dayFmt = new Intl.DateTimeFormat([], { weekday: 'short' });
+// True when the viewer's clock reads the same as the channel's (Mountain) clock.
+const hm = (opts) => new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: 'numeric', hourCycle: 'h23', ...opts }).format(new Date());
+const onMountainTime = () => { try { return hm({ timeZone: TZ }) === hm({}); } catch { return true; } };
 const clock = (epoch) => clockFmt.format(new Date(epoch * 1000));
 const mmss = (s) => { s = Math.max(0, Math.round(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 const runtime = (s) => (s >= 3600 ? `${Math.floor(s / 3600)} h ${Math.round((s % 3600) / 60)} min` : `${Math.max(1, Math.round(s / 60))} min`);
@@ -125,7 +128,6 @@ function showCaptions() {
   for (const tt of video.textTracks) tt.mode = captionsOn ? 'showing' : 'hidden';
   const b = $('cc');
   b.textContent = captionsOn ? 'Captions off' : 'Captions on';
-  b.setAttribute('aria-pressed', String(captionsOn));
   b.classList.toggle('is-on', captionsOn);
 }
 
@@ -509,7 +511,8 @@ const goLive = () => resumeChannel(Infinity);
 function renderNow(on) {
   const t = viewNow();
   const it = on.item;
-  setText($('now-eyebrow'), `Now · ${on.block?.name || 'Riah TV'}`);
+  // Block names follow the Mountain clock, so "Overnight" at teatime elsewhere reads wrong.
+  setText($('now-eyebrow'), onMountainTime() && on.block?.name ? `Now · ${on.block.name}` : 'Now on Riah TV');
   const credit = $('now-credit');
   let p = cur.prog;
   let start = it.start, end = it.end;
@@ -560,7 +563,7 @@ function renderNext() {
     const li = el('li');
     li.append(el('span', 't', clock(it.start)));
     const what = el('span', 'what');
-    what.append(el('strong', '', p.title), el('span', '', `${runtime(p.seconds)} · ${blockName(it.block)}`));
+    what.append(el('strong', '', p.title), el('span', '', [p.year, runtime(p.seconds)].filter(Boolean).join(' · ')));
     li.append(what);
     ol.append(li);
   }
@@ -568,8 +571,9 @@ function renderNext() {
   const note = $('mullet-note');
   note.replaceChildren();
   if (m) {
-    const when = m.onNow ? 'on now' : `next at ${clock(m.start)}${dayFmt.format(new Date(m.start * 1000)) !== dayFmt.format(new Date()) ? ` ${dayFmt.format(new Date(m.start * 1000))}` : ''}`;
-    note.append(el('strong', '', 'Captain Mullet'), ` airs every night at 8 PM Mountain. It's ${when}.`);
+    const day = dayFmt.format(new Date(m.start * 1000)) !== dayFmt.format(new Date()) ? ` ${dayFmt.format(new Date(m.start * 1000))}` : '';
+    const when = m.onNow ? 'It’s on now.' : onMountainTime() ? `Next at ${clock(m.start)}${day}.` : `Next at ${clock(m.start)}${day} your time.`;
+    note.append(el('strong', '', 'Captain Mullet'), ` airs every night at 8 PM Mountain. ${when}`);
   }
 }
 

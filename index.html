@@ -10,6 +10,7 @@
   <link rel="canonical" href="https://riahstudio.com/tv/">
   <meta property="og:title" content="Riah TV">
   <meta property="og:url" content="https://riahstudio.com/tv/">
+  <meta property="og:description" content="Classic comedy, cartoons and cool short films, on all day. Free.">
   <meta property="og:image" content="https://riahstudio.com/tv/mascots-lineup-1600.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <script>
@@ -24,19 +25,20 @@
   <link rel="preload" href="fonts/archivo-black-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="tv.css">
-  <link rel="stylesheet" href="brand.css?v=2026-11-29">
+  <link rel="stylesheet" href="brand.css?v=2026-11-29b">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to the channel</a>
   <div class="scan" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
 
   <div class="page">
     <header class="top riah-header">
-      <img class="mark-img" src="riah-tv-wordmark.png" alt="Riah TV" width="104" height="42">
+      <img class="mark-img" src="riah-tv-mark.png" alt="Riah TV" width="70" height="46">
       <!-- The tagline slot stays empty until Captain picks a line (2026-11-29). -->
       <span class="live" id="live"><i aria-hidden="true"></i>Live</span>
     </header>
 
-    <main class="stage">
+    <main class="stage" id="main">
       <section class="stage-main" aria-label="Live channel">
         <div class="player" id="player">
           <video id="video" muted playsinline preload="auto" aria-label="Riah TV"></video>
@@ -61,7 +63,7 @@
 
         <div class="controls">
           <button class="btn" id="sound" type="button">Sound on</button>
-          <button class="btn" id="cc" type="button" aria-pressed="false">Captions on</button>
+          <button class="btn" id="cc" type="button">Captions on</button>
           <button class="btn" id="full" type="button">Full screen</button>
         </div>
 
@@ -96,6 +98,7 @@
         <video id="promo" muted loop playsinline preload="none" poster="https://riahstudio.com/tv/promo-poster.jpg" aria-label="Riah TV promo, no sound">
           <source src="https://riahstudio.com/tv/promo.mp4" type="video/mp4">
         </video>
+        <button class="reel-toggle" id="promo-toggle" type="button">Play</button>
       </div>
       <figure class="studio-art">
         <picture><source srcset="https://riahstudio.com/tv/mascots-lounge.webp" type="image/webp"><img src="https://riahstudio.com/tv/mascots-lounge-1600.jpg" width="1600" height="900" loading="lazy" alt="The Riah TV robot and the marble statue on a red couch in front of CRT televisions."></picture>
@@ -130,7 +133,7 @@
     <a class="fine foot-link" href="privacy.html">Privacy</a>
   </footer>
 
-  <script type="module" src="app.js"></script>
+  <script type="module" src="app.js?v=0.4"></script>
   <!-- Anonymous view counts (Cloudflare Web Analytics, no cookies), split into people, the Fire TV app and agents. See count.mjs and privacy.html. -->
   <script type="module" src="count.mjs"></script>
   <script>
@@ -143,12 +146,15 @@
       g.replaceWith(d); d.append(sum, g);
     }
     const tick = document.getElementById("ticker");
-    const promo = document.getElementById("promo");
-    if (promo && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      new IntersectionObserver(([e]) => {
-        promo.muted = true; promo.volume = 0;
-        if (e.isIntersecting) promo.play().catch(() => {}); else promo.pause();
-      }, { threshold: 0.35 }).observe(promo);
+    const promo = document.getElementById("promo"), promoBtn = document.getElementById("promo-toggle");
+    // The reel is always silent. It plays while on screen unless the viewer paused it or asked for less motion.
+    let held = matchMedia("(prefers-reduced-motion: reduce)").matches, seen = false;
+    const promoPlay = () => { promo.muted = true; promo.volume = 0; if (seen && !held) promo.play().catch(() => {}); else promo.pause(); };
+    if (promo && promoBtn) {
+      promo.addEventListener("play", () => { promoBtn.textContent = "Pause"; });
+      promo.addEventListener("pause", () => { promoBtn.textContent = "Play"; });
+      promoBtn.addEventListener("click", () => { held = !promo.paused; seen = true; promoPlay(); });
+      if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { seen = e.isIntersecting; promoPlay(); }, { threshold: 0.35 }).observe(promo);
     }
     if (tick) setInterval(() => {
       const t = document.getElementById("now-title"), n = document.querySelector("#next-list li");
