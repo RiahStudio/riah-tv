@@ -1,0 +1,156 @@
+/* RIAH TV brand layer — 2026-11-26, from Captain's key art (the robot with the capybara
+   and the cracked statue). The channel previously leaned on kit/riah-interface.css, which
+   is not present in this folder, so every var(--riah-*) resolved to nothing. This file
+   defines the full token set in the channel's own palette AND restyles the page:
+   near-black burgundy studio, crimson swoosh red, antique gold, marble cream.
+   Load after style.css and tv.css. */
+
+:root {
+  color-scheme: dark;
+
+  /* palette lifted from the key art */
+  --riah-bg: #0b0609;
+  --riah-surface: #120a0e;
+  --riah-surface-raised: #1a0d12;
+  --riah-ink: #f4f1e8;        /* cream, the wordmark white */
+  --riah-body: #cfc8ba;       /* marble */
+  --riah-dim: #8e877c;        /* crack shadow */
+  --riah-rule: #2a1218;
+  --riah-rule-strong: #7a0012;
+  --riah-rule-hard: #d51a22;  /* the swoosh */
+  --riah-keep: #d51a22;       /* live dot */
+  --riah-pink: #e0607a;
+  --riah-stamp-plate: #c89b3c; /* antique gold */
+
+  --riah-radius-control: 10px;
+  --riah-radius-surface: 14px;
+
+  --riah-font-ui: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --riah-font-data: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --riah-font-identity: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+
+  --riah-text-title: 28px;
+  --riah-text-section: 20px;
+  --riah-text-label: 11px;
+  --riah-text-small: 13px;
+  --riah-text-body: 16px;
+}
+
+body {
+  background:
+    radial-gradient(1200px 520px at 50% -160px, rgba(213, 26, 34, 0.22), transparent 60%),
+    radial-gradient(900px 480px at 92% 12%, rgba(200, 155, 60, 0.08), transparent 55%),
+    var(--riah-bg);
+}
+
+/* faint CRT scanlines over everything, never on top of tap targets */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.028) 0 1px,
+    transparent 1px 3px
+  );
+  mix-blend-mode: overlay;
+}
+
+/* ---- header: the key-art wordmark replaces the text lockup ---- */
+.riah-lockup { display: flex; align-items: center; }
+.riah-lockup .riah-wordmark,
+.riah-lockup .riah-product-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.riah-lockup::before {
+  content: '';
+  display: block;
+  width: 168px;
+  height: 106px;
+  background: url('riah-tv-wordmark.png') center / contain no-repeat;
+  filter: drop-shadow(0 0 18px rgba(213, 26, 34, 0.35));
+}
+@media (max-width: 720px) {
+  .riah-lockup::before { width: 120px; height: 76px; }
+}
+
+/* ---- the hosts rail ---- */
+.hosts {
+  margin-top: 18px;
+  padding: 18px;
+  border: 1px solid var(--riah-rule);
+  border-radius: var(--riah-radius-surface);
+  background: linear-gradient(180deg, var(--riah-surface-raised), var(--riah-surface));
+}
+.hosts .riah-label { margin: 0 0 4px; color: var(--riah-stamp-plate); }
+.hosts-line {
+  margin: 0 0 14px;
+  font: italic 400 19px/1.35 var(--riah-font-identity);
+  color: var(--riah-ink);
+}
+.hosts-rail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.host {
+  margin: 0;
+  border: 1px solid var(--riah-rule);
+  border-radius: var(--riah-radius-control);
+  overflow: hidden;
+  background: #0d0d11;
+}
+.host img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.host figcaption {
+  padding: 10px 12px 12px;
+  font: 400 var(--riah-text-small)/1.4 var(--riah-font-ui);
+  color: var(--riah-body);
+}
+.host figcaption b {
+  display: block;
+  font: 700 var(--riah-text-label)/1.2 var(--riah-font-data);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--riah-ink);
+  margin-bottom: 4px;
+}
+.host--robot figcaption b { color: var(--riah-ink); }
+.host--statue figcaption b { color: var(--riah-stamp-plate); }
+@media (max-width: 560px) {
+  .hosts-rail { grid-template-columns: 1fr; }
+}
+
+/* ---- buttons and surfaces follow the brand ---- */
+.riah-button {
+  background: var(--riah-surface-raised);
+  color: var(--riah-ink);
+  border: 1px solid var(--riah-rule-strong);
+  border-radius: var(--riah-radius-control);
+}
+.riah-button:hover { border-color: var(--riah-rule-hard); }
+.riah-button:focus-visible { outline: 2px solid var(--riah-rule-hard); outline-offset: 2px; }
+.riah-surface {
+  background: var(--riah-surface);
+  border: 1px solid var(--riah-rule);
+  border-radius: var(--riah-radius-surface);
+}
+.riah-label {
+  font: 700 var(--riah-text-label)/1 var(--riah-font-data);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--riah-dim);
+}
+.live, .live i { color: var(--riah-keep); background-color: var(--riah-keep); }
+.live { background: none; }
+
+/* ---- corner marks: the kit that styled .riah-slug is not in this folder, so give the
+   slugs a deliberate look instead of unstyled clipped text ---- */
+.riah-mark { border-color: var(--riah-rule-strong); }
+.riah-slug {
+  font: 700 10px/1 var(--riah-font-data);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--riah-dim);
+  background: var(--riah-bg);
+  padding: 2px 6px;
+}
