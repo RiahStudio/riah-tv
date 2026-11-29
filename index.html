@@ -64,6 +64,12 @@
           <p class="credit" id="now-credit"></p>
           <p class="credit" id="music-credit" hidden></p>
         </article>
+        <div class="crew-band">
+          <img src="host-robot.png" alt="The robot host" width="54" height="54">
+          <img src="host-statue.png" alt="The statue host" width="54" height="54">
+          <div class="crew-copy"><b>The Night Crew</b><span>Machine half and monument half, on the desk every night.</span></div>
+        </div>
+        <p class="ticker" id="ticker">Watch one thing.</p>
       </section>
 
       <aside class="upnext" aria-labelledby="upnext-h">
@@ -103,5 +109,22 @@
   <script type="module" src="app.js"></script>
   <!-- Anonymous view counts (Cloudflare Web Analytics, no cookies), split into people, the Fire TV app and agents. See count.mjs and privacy.html. -->
   <script type="module" src="count.mjs"></script>
+  <script>
+  (() => {
+    const g = document.querySelector("section.guide");
+    if (g && !document.querySelector("details.guide")) {
+      const d = document.createElement("details"); d.className = "guide";
+      const sum = document.createElement("summary");
+      sum.textContent = "The guide \u00b7 what else is on";
+      g.replaceWith(d); d.append(sum, g);
+    }
+    const tick = document.getElementById("ticker");
+    if (tick) setInterval(() => {
+      const t = document.getElementById("now-title"), n = document.querySelector("#next-list li");
+      if (t && t.textContent) tick.textContent = "Now \u00b7 " + t.textContent.trim() +
+        (n ? "   \u2022   Next \u00b7 " + n.textContent.trim().split("\n")[0] : "") + "   \u2022   Watch one thing.";
+    }, 4000);
+  })();
+  </script>
 </body>
 </html>

@@ -154,3 +154,37 @@ body::after {
   background: var(--riah-bg);
   padding: 2px 6px;
 }
+
+/* --- 2026-11-28 makeover: the channel leads, the guide follows ------------------------- */
+.page { max-width: 1180px; }
+.stage { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(240px, .75fr); gap: 26px; }
+@media (max-width: 900px) { .stage { grid-template-columns: 1fr; } }
+
+/* now playing: the hero */
+.now { padding: 18px 2px 6px; }
+.now-eyebrow { letter-spacing: .18em; text-transform: uppercase; font-size: 11px; color: #c9a24a; }
+.now-title { font-size: clamp(26px, 4.4vw, 44px); line-height: 1.05; margin: 6px 0 4px; color: #f6ead1; }
+.now-meta { color: #b9a89a; }
+.bar { height: 3px; background: rgba(255,255,255,.08); border-radius: 3px; overflow: hidden; margin: 12px 0 6px; }
+.bar span { display: block; height: 100%; background: linear-gradient(90deg,#8e1220,#c9a24a); }
+
+/* the Night Crew band under the player */
+.crew-band { display: flex; align-items: center; gap: 14px; margin: 18px 0 6px; padding: 12px 14px;
+  border: 1px solid rgba(201,162,74,.28); border-radius: 12px; background: rgba(11,6,9,.55); }
+.crew-band img { height: 54px; width: auto; display: block; }
+.crew-band .crew-copy { display: flex; flex-direction: column; gap: 3px; }
+.crew-band b { color: #f6ead1; letter-spacing: .02em; }
+.crew-band span { color: #b9a89a; font-size: 13px; }
+@media (max-width: 520px) { .crew-band { flex-wrap: wrap; } .crew-band img { height: 44px; } }
+
+/* a ticker line, like a real channel */
+.ticker { margin: 10px 0 18px; border-top: 1px solid rgba(201,162,74,.22); border-bottom: 1px solid rgba(201,162,74,.22);
+  padding: 7px 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #c9a24a; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+
+/* the guide: available, not in the way */
+details.guide { margin-top: 26px; border-top: 1px solid rgba(255,255,255,.07); padding-top: 10px; }
+details.guide > summary { cursor: pointer; list-style: none; color: #c9a24a; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; padding: 8px 0; }
+details.guide > summary::-webkit-details-marker { display: none; }
+details.guide > summary::after { content: " +"; }
+details.guide[open] > summary::after { content: " –"; }
+aside.upnext .section-title { color: #c9a24a; }
