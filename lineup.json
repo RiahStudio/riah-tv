@@ -3311,7 +3311,8 @@
    },
    "tier": "silent",
    "weight": 1,
-   "everyDays": 4
+   "everyDays": 4,
+   "restDay": 0
   },
   {
    "id": "voyage-impossible-1904",
@@ -3359,7 +3360,8 @@
    },
    "tier": "silent",
    "weight": 1,
-   "everyDays": 4
+   "everyDays": 4,
+   "restDay": 1
   },
   {
    "id": "conquete-pole-1912",
@@ -3407,7 +3409,8 @@
    },
    "tier": "silent",
    "weight": 1,
-   "everyDays": 4
+   "everyDays": 4,
+   "restDay": 2
   },
   {
    "id": "royaume-fees-1903",
@@ -3455,7 +3458,8 @@
    },
    "tier": "silent",
    "weight": 1,
-   "everyDays": 4
+   "everyDays": 4,
+   "restDay": 3
   },
   {
    "id": "lost-world-1925",

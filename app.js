@@ -10,7 +10,7 @@ import { whatsOn, nextShows, itemsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.5.2';
+const VERSION = '0.5.3';
 const RELEASED = '2026-11-30';
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;

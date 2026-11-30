@@ -29,13 +29,15 @@ function hash(str) {
   return h >>> 0;
 }
 /**
- * True on the days a title may air. A title with `everyDays: n` (lineup.json) airs one day in n,
- * on a day fixed by its id, so titles that share a rest cycle don't all come back together.
+ * True on the days a title may air. A title with `everyDays: n` (lineup.json) airs one day in n.
+ * Its day is `restDay` when build-lineup.mjs set one (titles on one cycle each get their own day,
+ * so they never compete for the same slot), else a day fixed by its id.
  */
 export function restDayOk(p, dateKey) {
   if (!(p.everyDays > 1)) return true;
   const n = Math.floor(Date.UTC(+dateKey.slice(0, 4), +dateKey.slice(5, 7) - 1, +dateKey.slice(8, 10)) / 86400000);
-  return n % p.everyDays === hash(p.id) % p.everyDays;
+  const day = Number.isInteger(p.restDay) ? p.restDay : hash(p.id);
+  return n % p.everyDays === day % p.everyDays;
 }
 export function rng(seed) {
   let a = hash(String(seed));
