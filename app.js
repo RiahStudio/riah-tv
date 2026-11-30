@@ -10,7 +10,7 @@ import { whatsOn, nextShows, itemsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.5';
+const VERSION = '0.5.1';
 const RELEASED = '2026-11-30';
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
@@ -512,7 +512,11 @@ const goLive = () => resumeChannel(Infinity);
 // Pause freezes the viewer's clock; Play carries on from that spot, and "Back to live"
 // catches up. The big play button on the paused picture is there for a thumb on a phone.
 $('pause').addEventListener('click', togglePause);
-$('paused-play').addEventListener('click', () => resumeChannel());
+$('paused-play').addEventListener('click', () => {
+  const hadFocus = document.activeElement === $('paused-play');
+  resumeChannel();
+  if (hadFocus) $('pause').focus({ preventScroll: true }); // the overlay hides; keep focus on the controls
+});
 $('golive').addEventListener('click', goLive);
 // The iPhone's own full-screen player has its own pause; follow it instead of fighting it.
 video.addEventListener('pause', () => {
