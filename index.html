@@ -23,7 +23,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="riah-tv-32.png">
   <link rel="apple-touch-icon" href="riah-video-128.png">
   <link rel="preload" href="fonts/archivo-black-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=0.5">
   <link rel="stylesheet" href="tv.css">
   <link rel="stylesheet" href="brand.css?v=2026-11-29b">
 </head>
@@ -37,6 +37,16 @@
       <!-- The tagline slot stays empty until Captain picks a line (2026-11-29). -->
       <span class="live" id="live"><i aria-hidden="true"></i>Live</span>
     </header>
+
+    <!-- The hero art, put back as it was on /tv before 2026-11-29 (Captain, 2026-11-30: "we still need
+         that hero image"). Its headline stays out until Captain picks a line. -->
+    <div class="hero">
+      <div class="art"><picture><source srcset="mascots-lineup.webp" type="image/webp"><img src="https://riahstudio.com/tv/mascots-lineup-1600.jpg" width="1600" height="900" alt="The Riah TV mascots in front of a wall of CRT televisions: a white robot in a RIAH TV hoodie with a capybara on its head, beside a cracked marble statue in pixel sunglasses." fetchpriority="high"></picture></div>
+      <div class="inner">
+        <div class="onair"><span class="dot"></span>On air 24/7</div>
+        <div class="cta"><a class="watch" href="#main">Watch the channel &#8595;</a></div>
+      </div>
+    </div>
 
     <main class="stage" id="main">
       <section class="stage-main" aria-label="Live channel">
@@ -58,10 +68,20 @@
             <span id="sound-hint-text">Tap for sound</span>
           </button>
           <p class="sr" id="sound-status" role="status"></p>
+          <button class="screen-start paused-play" id="paused-play" type="button" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.4-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
+            <span class="sr">Play</span>
+          </button>
           <audio id="music" preload="none"></audio>
         </div>
 
         <div class="controls">
+          <button class="btn" id="pause" type="button">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h3.5v16H7zM13.5 4H17v16h-3.5z" fill="currentColor"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.4-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
+            <span id="pause-label">Pause</span>
+          </button>
+          <button class="btn" id="golive" type="button" hidden>Back to live</button>
           <button class="btn" id="sound" type="button">Sound on</button>
           <button class="btn" id="cc" type="button">Captions on</button>
           <button class="btn" id="full" type="button">Full screen</button>
@@ -133,7 +153,7 @@
     <a class="fine foot-link" href="privacy.html">Privacy</a>
   </footer>
 
-  <script type="module" src="app.js?v=0.4"></script>
+  <script type="module" src="app.js?v=0.5"></script>
   <!-- Anonymous view counts (Cloudflare Web Analytics, no cookies), split into people, the Fire TV app and agents. See count.mjs and privacy.html. -->
   <script type="module" src="count.mjs"></script>
   <script>

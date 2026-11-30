@@ -42,6 +42,13 @@ export function shuffle(list, rand) {
   return a;
 }
 
+/** Weighted random order (Efraimidis–Spirakis): id -> place, heavier titles tend to come first. */
+export function weightedRank(list, rand) {
+  const keyed = list.map((p) => ({ id: p.id, k: -Math.log(1 - rand()) / (p.weight > 0 ? p.weight : 1) }));
+  keyed.sort((a, b) => a.k - b.k);
+  return new Map(keyed.map((x, i) => [x.id, i]));
+}
+
 // ---------- dates ----------
 const ymd = ({ y, mo, d }) => `${y}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
 const hm = (s) => s.split(':').map(Number);
@@ -105,8 +112,11 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   const special = block.special && lib.specials.find((s) => s.id === block.special);
   if (special && special.seconds <= end - t) { push('special', special.seconds, { id: special.id }); aired(special.id); }
 
-  // A fixed shuffled rank per block breaks ties, so the order changes day to day.
-  const rank = new Map(shuffle(lib.programs, rand).map((p, i) => [p.id, i]));
+  // A fixed rank per block breaks ties, so the order changes day to day. The rank is a weighted
+  // shuffle: a title with weight w (lineup.json, set by tools/build-lineup.mjs) comes up w times
+  // as readily, so originals, then the Marx Brothers, then Chaplin get most of the slots, and
+  // other silent films the fewest (Captain, 2026-11-30).
+  const rank = weightedRank(lib.programs, rand);
   const best = (list) => list.reduce((x, y) => {
     const px = plays.get(x.id) || 0, py = plays.get(y.id) || 0;
     return py < px || (py === px && rank.get(y.id) < rank.get(x.id)) ? y : x;

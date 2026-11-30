@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-11-29",
+ "built": "2026-11-30",
  "programs": [
   {
    "id": "animal-crackers",
@@ -28,7 +28,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://archive.org/details/animal-crackers-1930"
-   }
+   },
+   "tier": "marx",
+   "weight": 4
   },
   {
    "id": "cocoanuts",
@@ -56,7 +58,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://archive.org/details/the-cocoanuts_1929"
-   }
+   },
+   "tier": "marx",
+   "weight": 4
   },
   {
    "id": "gold-rush",
@@ -84,7 +88,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://archive.org/details/the-gold-rush-film-1925"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "adventurer",
@@ -137,7 +143,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Adventurer_(1917).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "cure",
@@ -190,7 +198,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Cure_(1917).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "one-am",
@@ -237,7 +247,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:One_A.M._(1916).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "easy-street",
@@ -284,7 +296,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Easy_Street_(1917).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "immigrant",
@@ -331,7 +345,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Immigrant_(1917).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "rink",
@@ -378,7 +394,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Rink_(1916).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "floorwalker",
@@ -425,7 +443,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Floorwalker_(1916)_by_Charlie_Chaplin.webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "fireman",
@@ -472,7 +492,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Fireman_(1916)_by_Charlie_Chaplin.webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "count",
@@ -513,7 +535,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Count_(1916)_by_Charlie_Chaplin.webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "bank",
@@ -560,7 +584,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Bank_(Charlie_Chaplin,_1915).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "champion",
@@ -607,7 +633,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Champion_(1915).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "pay-day",
@@ -648,7 +676,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Pay_Day_(1922)_by_Charlie_Chaplin.webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "police",
@@ -695,7 +725,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Police_(Charlie_Chaplin,_1916).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "shanghaied",
@@ -742,7 +774,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Shanghaied_(Charlie_Chaplin,_1915).webm"
-   }
+   },
+   "tier": "chaplin",
+   "weight": 3
   },
   {
    "id": "general",
@@ -788,7 +822,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_General_(1926).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "sherlock-jr",
@@ -840,7 +876,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr._(1924).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "our-hospitality",
@@ -880,7 +918,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Our_Hospitality_(1923)_by_Buster_Keaton_and_John_G._Blystone.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "cameraman",
@@ -926,7 +966,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Cameraman_(1928).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "go-west",
@@ -972,7 +1014,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Go_West_(1925).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "battling-butler",
@@ -1018,7 +1062,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Battling_Butler_(1926).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "steamboat-bill-jr",
@@ -1064,7 +1110,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._(1928)_by_Charles_Riesner.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "boat",
@@ -1111,7 +1159,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Boat_(1921)_by_Buster_Keaton_and_Edward_F._Cline.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "blacksmith",
@@ -1158,7 +1208,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Blacksmith_(Buster_Keaton_and_Malcolm_St._Clair,_1922).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "day-dreams",
@@ -1205,7 +1257,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Day_Dreams_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "my-wifes-relations",
@@ -1252,7 +1306,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:My_Wife%27s_Relations_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "balloonatic",
@@ -1299,7 +1355,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Balloonatic_(Edward_F._Cline_and_Buster_Keaton,_1923).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "love-nest",
@@ -1346,7 +1404,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Love_Nest_(1923).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "high-sign",
@@ -1393,7 +1453,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_High_Sign_(Edward_F._Cline_and_Buster_Keaton,_1921).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "convict-13",
@@ -1440,7 +1502,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Convict_13_(Edward_F._Cline_and_Buster_Keaton,_1920).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "goat",
@@ -1487,7 +1551,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Goat_(1921)_by_Buster_Keaton_and_Malcolm_St._Clair.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "butcher-boy",
@@ -1534,7 +1600,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Butcher_Boy_(1917)_by_Roscoe_Arbuckle.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "cook",
@@ -1581,7 +1649,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Cook_(1918)_by_Roscoe_Arbuckle.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "garage",
@@ -1628,7 +1698,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Garage_(1920).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "one-week",
@@ -1675,7 +1747,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:One_Week_(1920)_by_Eddie_Cline_and_Buster_Keaton.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "cops",
@@ -1728,7 +1802,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Cops_(1922).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "scarecrow",
@@ -1781,7 +1857,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Scarecrow_(1920).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "electric-house",
@@ -1828,7 +1906,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Electric_House_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "neighbors",
@@ -1881,7 +1961,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Neighbors_(1920).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "safety-last",
@@ -1927,7 +2009,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Safety_Last!_(1923)_by_Fred_C._Newmeyer.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "kid-brother",
@@ -1973,7 +2057,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Kid_Brother_(1927).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "freshman",
@@ -2019,7 +2105,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Freshman.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "girl-shy",
@@ -2059,7 +2147,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Girl_Shy_(1924).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "speedy",
@@ -2099,7 +2189,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Speedy_(1928).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "never-weaken",
@@ -2146,7 +2238,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Never_Weaken_(1921).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "high-and-dizzy",
@@ -2175,7 +2269,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:High_and_Dizzy_(1920).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "now-or-never",
@@ -2222,7 +2318,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Now_or_Never_(1921).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "i-do",
@@ -2263,7 +2361,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:I_Do_(1921).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "hog-wild",
@@ -2292,7 +2392,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://archive.org/details/hog-wild_1930"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "perfect-day",
@@ -2321,7 +2423,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://archive.org/details/perfect-day_1929"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "brats",
@@ -2350,7 +2454,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://archive.org/details/brats_1930"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "putting-pants-on-philip",
@@ -2397,7 +2503,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Putting_Pants_on_Phillip_(1927)_-_16mm_-_Flat_-_Silent_-_UHD.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "second-hundred-years",
@@ -2438,7 +2546,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Second_Hundred_Years_(1927).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "do-detectives-think",
@@ -2479,7 +2589,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Do_Detectives_Think_(1927).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "trolley-troubles",
@@ -2514,7 +2626,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Trolley_Troubles_(1927).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "mechanical-cow",
@@ -2561,7 +2675,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Mechanical_Cow_(1927).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "plane-crazy",
@@ -2602,7 +2718,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Plane_Crazy_(1928),_no_sound.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "great-guns",
@@ -2631,7 +2749,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Great_Guns!_(1927)_silent_version.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "dizzy-dishes",
@@ -2660,7 +2780,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://archive.org/details/dizzy-dishes_1930"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "steamboat-willie-1928",
@@ -2713,7 +2835,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "felix-astronomeous",
@@ -2764,7 +2888,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://archive.org/details/FelixAstronomeous1928"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "big-buck-bunny",
@@ -2821,7 +2947,9 @@
    "rights": {
     "basis": "cc",
     "proof": "https://creativecommons.org/licenses/by/3.0/"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "wing-it",
@@ -2872,7 +3000,9 @@
    "rights": {
     "basis": "cc",
     "proof": "https://creativecommons.org/licenses/by/4.0/"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "caminandes-1",
@@ -2923,7 +3053,9 @@
    "rights": {
     "basis": "cc",
     "proof": "https://creativecommons.org/licenses/by/3.0/"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "caminandes-2",
@@ -2974,7 +3106,9 @@
    "rights": {
     "basis": "cc",
     "proof": "https://creativecommons.org/licenses/by-sa/3.0/"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "caminandes-3",
@@ -3025,7 +3159,9 @@
    "rights": {
     "basis": "cc",
     "proof": "https://creativecommons.org/licenses/by/3.0/"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "glass-half",
@@ -3074,7 +3210,9 @@
    "rights": {
     "basis": "cc",
     "proof": "https://creativecommons.org/licenses/by/4.0/"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "spring",
@@ -3123,7 +3261,9 @@
    "rights": {
     "basis": "cc",
     "proof": "https://creativecommons.org/licenses/by/4.0/"
-   }
+   },
+   "tier": "sound",
+   "weight": 2
   },
   {
    "id": "voyage-lune-1902",
@@ -3168,7 +3308,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "voyage-impossible-1904",
@@ -3213,7 +3355,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Le_Voyage_%C3%A0_travers_l%27impossible_(Georges_M%C3%A9li%C3%A8s,_1904).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "conquete-pole-1912",
@@ -3258,7 +3402,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:%C3%80_la_conqu%C3%AAte_du_p%C3%B4le_(1912)_par_Georges_M%C3%A9li%C3%A8s.webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "royaume-fees-1903",
@@ -3303,7 +3449,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:Le_Royaume_des_f%C3%A9es_(Georges_M%C3%A9li%C3%A8s,_1903).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   },
   {
    "id": "lost-world-1925",
@@ -3349,7 +3497,9 @@
    "rights": {
     "basis": "pd-by-age",
     "proof": "https://commons.wikimedia.org/wiki/File:The_Lost_World_(1925).webm"
-   }
+   },
+   "tier": "silent",
+   "weight": 1
   }
  ],
  "specials": [

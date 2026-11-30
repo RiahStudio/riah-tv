@@ -10,8 +10,8 @@ import { whatsOn, nextShows, itemsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.4';
-const RELEASED = '2026-11-29';
+const VERSION = '0.5';
+const RELEASED = '2026-11-30';
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 const PX_PER_MIN = 40;
@@ -175,8 +175,9 @@ function nextCopy() {
   else rightBack(cur.prog, "This film won't play here right now.");
 }
 
+let ownPause = false;      // the page paused the video itself (not the viewer)
 function stopVideo() {
-  if (!video.paused) video.pause();
+  if (!video.paused) { ownPause = true; video.pause(); }
 }
 
 // ---------- Captain Mullet (YouTube) ----------
@@ -507,6 +508,29 @@ const togglePause = () => (isPaused() ? resumeChannel() : pauseChannel());
 const skip = (sec) => resumeChannel(sec);
 const goLive = () => resumeChannel(Infinity);
 
+// The web player's Pause / Play (Captain, 2026-11-30: "doesn't have a pause function").
+// Pause freezes the viewer's clock; Play carries on from that spot, and "Back to live"
+// catches up. The big play button on the paused picture is there for a thumb on a phone.
+$('pause').addEventListener('click', togglePause);
+$('paused-play').addEventListener('click', () => resumeChannel());
+$('golive').addEventListener('click', goLive);
+// The iPhone's own full-screen player has its own pause; follow it instead of fighting it.
+video.addEventListener('pause', () => {
+  const mine = ownPause;
+  ownPause = false;
+  if (!mine && !isPaused() && !video.ended && video.webkitDisplayingFullscreen) pauseChannel();
+});
+video.addEventListener('play', () => { if (isPaused() && video.webkitDisplayingFullscreen) resumeChannel(); });
+
+function renderPause(behind) {
+  const paused = isPaused();
+  setText($('pause-label'), paused ? 'Play' : 'Pause');
+  $('pause').classList.toggle('is-paused', paused);
+  $('player').classList.toggle('is-paused', paused);
+  $('paused-play').hidden = !paused;
+  $('golive').hidden = behind < 2;
+}
+
 // ---------- Now card ----------
 function renderNow(on) {
   const t = viewNow();
@@ -692,6 +716,7 @@ function renderLive() {
   b.classList.toggle('is-behind', behind >= 2);
   const label = isPaused() ? 'Paused' : behind >= 2 ? `${mmss(behind)} behind live` : 'Live';
   if (b.lastChild?.textContent !== label) b.lastChild.textContent = label;
+  renderPause(behind);
   document.dispatchEvent(new CustomEvent('riahtv:tick', { detail: { label, behind, paused: isPaused() } }));
 }
 

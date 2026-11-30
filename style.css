@@ -99,6 +99,38 @@ a:hover { color: var(--ink); text-decoration-color: var(--ink); }
 }
 @keyframes pulse { 50% { opacity: .3; } }
 
+/* ---------- hero: the /tv art as it was before 2026-11-29, full width ---------- */
+.hero {
+  position: relative; display: flex; align-items: flex-end; overflow: hidden;
+  width: 100vw; margin-left: calc(50% - 50vw); min-height: min(76vh, 700px);
+  border-bottom: 1px solid var(--rule2);
+}
+.hero .art { position: absolute; inset: 0; }
+.hero .art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 36%; }
+.hero .art::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(7, 6, 10, .6) 0%, rgba(7, 6, 10, .25) 36%, rgba(7, 6, 10, .9) 76%, var(--bg) 100%);
+}
+.hero .inner {
+  position: relative; width: 100%; max-width: 1180px; margin: 0 auto;
+  padding: 0 max(22px, env(safe-area-inset-right)) 52px max(22px, env(safe-area-inset-left));
+}
+.onair {
+  display: inline-flex; align-items: center; gap: 9px;
+  color: var(--ink); font: 700 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase;
+}
+.dot { width: 9px; height: 9px; border-radius: 99px; background: var(--red-hot); box-shadow: 0 0 12px rgba(255, 38, 56, .9); animation: pulse 2.6s ease-in-out infinite; }
+.cta { margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap; }
+.cta a {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 16px 20px;
+  border-radius: 8px; text-decoration: none;
+  font: 700 13px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+}
+.cta .watch { background: var(--red); color: #fff; border: 1px solid var(--red-hot); box-shadow: 0 0 26px rgba(255, 38, 56, .4); }
+.cta .watch:hover { filter: brightness(1.1); }
+body.tv .hero { display: none; }
+@media (max-width: 760px) { .hero { min-height: 62vh; } }
+
 /* ---------- stage ---------- */
 .stage { display: grid; gap: 18px; margin-top: 22px; }
 .stage-main { min-width: 0; display: grid; gap: 14px; align-content: start; }
@@ -180,6 +212,19 @@ body.tv .sound-hint svg { width: 3vh; height: 3vh; }
 #sound.is-on { background: rgba(18, 16, 22, .7); border-color: var(--rule2); box-shadow: none; }
 #cc { min-width: 10.5em; }
 #cc.is-on { border-color: var(--red-hot); color: var(--red-hot); }
+
+/* Pause / play (Captain, 2026-11-30). The channel keeps running; Play picks up where you stopped. */
+#pause { gap: 8px; min-width: 7.5em; }
+#pause svg { width: 15px; height: 15px; flex: none; }
+#pause .i-play, #pause.is-paused .i-pause { display: none; }
+#pause.is-paused .i-play { display: block; }
+#pause.is-paused { border-color: var(--red-hot); color: var(--red-hot); }
+#golive[hidden] { display: none; }
+.paused-play { position: absolute; left: 50%; top: 50%; z-index: 3; margin: 0; transform: translate(-50%, -50%); }
+.paused-play:hover { transform: translate(-50%, -50%) scale(1.06); }
+.paused-play:active { transform: translate(-50%, -50%) scale(.98); }
+.player.is-paused video, .player.is-paused .yt { filter: brightness(.55); }
+body.tv .paused-play { display: none; }
 
 /* ---------- now playing ---------- */
 .now, .upnext { padding: 20px 22px; border: 1px solid var(--rule); border-radius: 12px; background: rgba(18, 16, 22, .86); }
@@ -303,7 +348,9 @@ body.tv .sound-hint svg { width: 3vh; height: 3vh; }
   .screen-start svg { width: 24px; height: 24px; margin-left: 3px; }
   .controls { gap: 8px; }
   .btn { flex: 1 1 auto; padding: 0 12px; font-size: 11px; }
-  #sound, #cc { min-width: 0; }
+  #sound, #cc, #pause { min-width: 0; }
+  .paused-play { width: 72px; height: 72px; margin: 0; }
+  .paused-play svg { width: 28px; height: 28px; }
   .now, .upnext { padding: 18px; }
   .credits { padding: 4px 18px; }
   .foot-link { margin-left: 0; }
