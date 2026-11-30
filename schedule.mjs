@@ -12,7 +12,9 @@ export const GRID = [
   { id: 'morning',   name: 'Morning Classic Comedy', start: '06:00', pool: 'shorts' },
   { id: 'showcase',  name: 'Comedy Showcase',        start: '10:00', pool: 'comedy', features: 2 },
   { id: 'makers',    name: 'Makers & Oddities',      start: '14:00', pool: 'makers' },
-  { id: 'cinema',    name: 'Classic Comedy Cinema',  start: '17:00', pool: 'comedy', features: 1 },
+  // Makers & Oddities is one hour (was three): its pool is mostly Méliès silents, and silents
+  // are the first to be phased out (Captain, 2026-11-30). Cinema takes the time, with two features.
+  { id: 'cinema',    name: 'Classic Comedy Cinema',  start: '15:00', pool: 'comedy', features: 2 },
   { id: 'mullet',    name: 'Captain Mullet',         start: '20:00', pool: 'shorts', special: 'captain-mullet-pilot' },
   { id: 'prime',     name: 'Prime Time Comedy',      start: '20:30', pool: 'comedy', features: 1 },
   { id: 'late',      name: 'Late Night',             start: '23:00', pool: 'late', features: 1 },
@@ -25,6 +27,15 @@ function hash(str) {
   let h = 2166136261 >>> 0;
   for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
   return h >>> 0;
+}
+/**
+ * True on the days a title may air. A title with `everyDays: n` (lineup.json) airs one day in n,
+ * on a day fixed by its id, so titles that share a rest cycle don't all come back together.
+ */
+export function restDayOk(p, dateKey) {
+  if (!(p.everyDays > 1)) return true;
+  const n = Math.floor(Date.UTC(+dateKey.slice(0, 4), +dateKey.slice(5, 7) - 1, +dateKey.slice(8, 10)) / 86400000);
+  return n % p.everyDays === hash(p.id) % p.everyDays;
 }
 export function rng(seed) {
   let a = hash(String(seed));
@@ -91,7 +102,9 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   const end = block.endEpoch;
   const recent = day.recent;
   const plays = day.plays;
-  const seen = (id) => recent.includes(id);
+  // A title on a rest cycle (everyDays) airs once on its day, never twice.
+  const once = new Set(lib.programs.filter((p) => p.everyDays > 1).map((p) => p.id));
+  const seen = (id) => recent.includes(id) || (once.has(id) && plays.has(id));
   const aired = (id) => { recent.push(id); if (recent.length > 2) recent.shift(); plays.set(id, (plays.get(id) || 0) + 1); };
 
   const push = (kind, seconds, extra) => {
@@ -123,7 +136,8 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   });
   // Shelved titles stay in the lineup for the record but have no pools, so they never air,
   // not even in the "all" block (Overnight aired Man with a Movie Camera before 2026-11-29).
-  const onAir = lib.programs.filter((p) => p.pools.length && !p.shelved);
+  // Titles on a rest cycle (everyDays) sit out the days that aren't theirs.
+  const onAir = lib.programs.filter((p) => p.pools.length && !p.shelved && restDayOk(p, dateKey));
   const pool = block.pool === 'all' ? onAir : onAir.filter((p) => p.pools.includes(block.pool));
   const fillers = onAir.filter((p) => p.seconds <= FILLER_MAX && (block.pool === 'all' || p.pools.includes(block.pool) || p.pools.includes('shorts')));
 

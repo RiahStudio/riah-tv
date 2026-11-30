@@ -3310,7 +3310,8 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "everyDays": 4
   },
   {
    "id": "voyage-impossible-1904",
@@ -3357,7 +3358,8 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Le_Voyage_%C3%A0_travers_l%27impossible_(Georges_M%C3%A9li%C3%A8s,_1904).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "everyDays": 4
   },
   {
    "id": "conquete-pole-1912",
@@ -3404,7 +3406,8 @@
     "proof": "https://commons.wikimedia.org/wiki/File:%C3%80_la_conqu%C3%AAte_du_p%C3%B4le_(1912)_par_Georges_M%C3%A9li%C3%A8s.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "everyDays": 4
   },
   {
    "id": "royaume-fees-1903",
@@ -3451,7 +3454,8 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Le_Royaume_des_f%C3%A9es_(Georges_M%C3%A9li%C3%A8s,_1903).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "everyDays": 4
   },
   {
    "id": "lost-world-1925",
