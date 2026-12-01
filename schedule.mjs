@@ -98,6 +98,22 @@ const FILLER_MAX = 8 * 60; // shorts this long or less can pad a gap
 export const LISTED_MIN = 6 * 60;
 /** True for what the guide lists: specials, and programs of 6 minutes or more (never bumpers). */
 export const listed = (it) => it.kind === 'special' || (it.kind === 'program' && !it.bumper && it.seconds >= LISTED_MIN);
+/**
+ * A drop-in (lineup.json `dropIn: { block, perWeek }`, set by tools/build-lineup.mjs) stays out of
+ * every pool and airs only on its own: on `perWeek` random nights of each Monday-to-Sunday week, at
+ * a random minute inside its block. "He Ghosted Me?" is the first (Captain, 2026-12-02: "add it in
+ * somewhere random... maybe like at various times early in the morning or something. Maybe 3 times
+ * a week for now"). Returns the epoch it starts at on this channel day, or null on its nights off.
+ */
+export function dropInAt(p, block, dateKey) {
+  if (!p.dropIn || p.dropIn.block !== block.id) return null;
+  const n = Math.floor(Date.UTC(+dateKey.slice(0, 4), +dateKey.slice(5, 7) - 1, +dateKey.slice(8, 10)) / 86400000) + 3;
+  const nights = shuffle([0, 1, 2, 3, 4, 5, 6], rng(`${p.id}|week|${Math.floor(n / 7)}`)).slice(0, p.dropIn.perWeek);
+  if (!nights.includes(n % 7)) return null;
+  const minutes = Math.floor((block.endEpoch - block.startEpoch - p.seconds) / 60);
+  if (minutes < 0) return null;
+  return block.startEpoch + Math.floor(rng(`${p.id}|${dateKey}`)() * (minutes + 1)) * 60;
+}
 // The Marx Brothers can air twice a day (Captain, 2026-12-01: "we can play the Marx Brothers even
 // more often"), but never twice in the same 8 hours (PROGRAMMING.md ground rules).
 const REPEAT_GAP = 8 * 60 * 60; // seconds, like every epoch here
@@ -160,7 +176,7 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // Shelved titles stay in the lineup for the record but have no pools, so they never air,
   // not even in the "all" block (Overnight aired Man with a Movie Camera before 2026-11-29).
   // Titles on a rest cycle (everyDays) sit out the days that aren't theirs.
-  const onAir = lib.programs.filter((p) => p.pools.length && !p.shelved && restDayOk(p, dateKey));
+  const onAir = lib.programs.filter((p) => p.pools.length && !p.shelved && !p.dropIn && restDayOk(p, dateKey));
   const pool = block.pool === 'all' ? onAir : onAir.filter((p) => p.pools.includes(block.pool));
   const fillers = onAir.filter((p) => p.seconds <= FILLER_MAX && (block.pool === 'all' || p.pools.includes(block.pool) || p.pools.includes('shorts')));
 
@@ -177,23 +193,36 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
 
   // Features start on :00 or :30 (their up-next card, or intro, begins on the mark).
   const padFor = (p) => (p.kind === 'feature' ? Math.ceil(t / HALF_HOUR) * HALF_HOUR - t : 0);
-  const fits = (p) => !seen(p.id) && padFor(p) + lead(p) + p.seconds <= end - t;
+  let until = end;
+  const fits = (p) => !seen(p.id) && padFor(p) + lead(p) + p.seconds <= until - t;
 
   let features = 0;
   let lastFeatureEnd = -Infinity;
-  while (end - t > 0) {
-    const ok = pool.filter(fits);
-    if (!ok.length) { fillGap(end - t); break; }
-    // Anchor the block with its features, spaced at least half an hour apart.
-    const wantFeature = features < (block.features || 0) && t - lastFeatureEnd >= HALF_HOUR;
-    const feats = ok.filter((p) => p.kind === 'feature');
-    const shorts = ok.filter((p) => p.kind !== 'feature');
-    const pick = wantFeature && feats.length ? best(feats) : best(shorts.length && (block.features || 0) > 0 ? shorts : ok);
-    const pad = padFor(pick);
-    if (pad > 0) fillGap(pad);
-    air(pick);
-    if (pick.kind === 'feature') { features++; lastFeatureEnd = t; }
+  // Fills [t, stop) as one stretch; the block's feature count carries across stretches.
+  const fill = (stop) => {
+    until = stop;
+    while (until - t > 0) {
+      const ok = pool.filter(fits);
+      if (!ok.length) { fillGap(until - t); break; }
+      // Anchor the block with its features, spaced at least half an hour apart.
+      const wantFeature = features < (block.features || 0) && t - lastFeatureEnd >= HALF_HOUR;
+      const feats = ok.filter((p) => p.kind === 'feature');
+      const shorts = ok.filter((p) => p.kind !== 'feature');
+      const pick = wantFeature && feats.length ? best(feats) : best(shorts.length && (block.features || 0) > 0 ? shorts : ok);
+      const pad = padFor(pick);
+      if (pad > 0) fillGap(pad);
+      air(pick);
+      if (pick.kind === 'feature') { features++; lastFeatureEnd = t; }
+    }
+  };
+  // Drop-ins tonight: the block fills up to each one's minute, it plays, and the fill carries on.
+  const drops = lib.programs.map((p) => ({ p, at: dropInAt(p, { ...block, endEpoch: end }, dateKey) }))
+    .filter((d) => d.at !== null).sort((a, b) => a.at - b.at);
+  for (const d of drops) {
+    if (d.at > t) fill(d.at);
+    if (t + d.p.seconds <= end) air(d.p);
   }
+  fill(end);
   return items;
 }
 

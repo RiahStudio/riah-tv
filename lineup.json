@@ -3510,6 +3510,36 @@
    },
    "tier": "silent",
    "weight": 1
+  },
+  {
+   "id": "he-ghosted-me",
+   "title": "He Ghosted Me?",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "short",
+   "seconds": 60,
+   "pools": [],
+   "dropIn": {
+    "block": "overnight",
+    "perWeek": 3
+   },
+   "silent": false,
+   "funny": null,
+   "sources": [
+    {
+     "url": "https://riahstudio.github.io/riah-tv/clips/he-ghosted-me.mp4",
+     "type": "video/mp4",
+     "height": 1080
+    }
+   ],
+   "page": "https://riahstudio.github.io/riah-tv/clips/he-ghosted-me.mp4",
+   "credit": "He Ghosted Me? by Riah Studio",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://riahstudio.github.io/riah-tv/clips/he-ghosted-me.mp4"
+   },
+   "tier": "drop-in",
+   "weight": 1
   }
  ],
  "specials": [
