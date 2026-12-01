@@ -145,7 +145,7 @@ body.tv .hero { display: none; }
 .yt[hidden], .screen[hidden], .player-note[hidden] { display: none; }
 .yt iframe, .yt > div { width: 100%; height: 100%; border: 0; display: block; }
 .player-note {
-  position: absolute; inset: auto 12px 14px 12px; margin: 0; padding: 10px 12px;
+  position: absolute; z-index: 2; inset: auto 12px 58px 12px; margin: 0; padding: 10px 12px;
   background: rgba(7, 6, 10, .92); border: 1px solid var(--red-hot); border-radius: 8px;
   color: var(--ink); font-size: 14px;
 }
@@ -183,7 +183,7 @@ body.tv .hero { display: none; }
 
 /* Shown only while the browser holds sound back; any tap on the page turns sound on. */
 .sound-hint {
-  position: absolute; left: 12px; bottom: 16px; z-index: 2;
+  position: absolute; left: 12px; top: 12px; z-index: 5;
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px 0 12px;
   border: 1px solid var(--red-hot); border-radius: 999px; cursor: pointer;
   background: rgba(7, 6, 10, .84); color: var(--ink);
@@ -195,36 +195,108 @@ body.tv .hero { display: none; }
 .sound-hint:hover { background: rgba(18, 16, 22, .94); }
 .sound-hint[hidden] { display: none; }
 @keyframes hint-in { from { opacity: 0; transform: translateY(6px); } }
-body.tv .sound-hint { left: 4vh; bottom: 4vh; min-height: 0; padding: 1.4vh 2.4vh 1.4vh 1.8vh; font-size: 2.2vh; gap: 1.2vh; }
+body.tv .sound-hint { left: 4vh; top: auto; bottom: 4vh; min-height: 0; padding: 1.4vh 2.4vh 1.4vh 1.8vh; font-size: 2.2vh; gap: 1.2vh; }
 body.tv .sound-hint svg { width: 3vh; height: 3vh; }
 
-/* ---------- controls ---------- */
-.controls { display: flex; gap: 10px; flex-wrap: wrap; }
+/* ---------- the player bar ----------
+   Laid out the way YouTube, Netflix and Vimeo do it (Captain, 2026-12-01): icon buttons on a dark
+   fade over the bottom of the picture, play/pause and volume on the left, the LIVE chip, captions
+   and full screen on the right, a tooltip with the shortcut key on hover. It fades out while the
+   picture plays and the mouse rests, and comes back on any move, tap or key. Paused, it stays. */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 18px;
   border: 1px solid var(--rule2); border-radius: 8px; background: rgba(18, 16, 22, .7); color: var(--ink);
   font: 700 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; cursor: pointer;
-  transition: border-color .2s var(--ease), background-color .2s var(--ease), color .2s var(--ease), box-shadow .2s var(--ease);
+  transition: border-color .2s var(--ease), background-color .2s var(--ease), color .2s var(--ease);
 }
 .btn:hover { border-color: var(--red-hot); }
-#sound { min-width: 8.5em; background: var(--red); border-color: var(--red-hot); color: #fff; box-shadow: 0 0 26px rgba(255, 38, 56, .35); }
-#sound:hover { filter: brightness(1.1); }
-#sound.is-on { background: rgba(18, 16, 22, .7); border-color: var(--rule2); box-shadow: none; }
-#cc { min-width: 10.5em; }
-#cc.is-on { border-color: var(--red-hot); color: var(--red-hot); }
 
-/* Pause / play (Captain, 2026-11-30). The channel keeps running; Play picks up where you stopped. */
-#pause { gap: 8px; width: 9.5em; } /* fixed width: Pause/Play swapping must not shift the buttons beside it */
-#pause svg { width: 15px; height: 15px; flex: none; }
+.hit { position: absolute; inset: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.player.is-idle:not(.is-paused), .player.is-idle:not(.is-paused) .hit { cursor: none; }
+.player:fullscreen { border: 0; border-radius: 0; box-shadow: none; }
+
+.pbar {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 4;
+  display: flex; align-items: center; gap: 2px;
+  padding: 36px max(8px, env(safe-area-inset-right)) 4px max(8px, env(safe-area-inset-left));
+  background: linear-gradient(0deg, rgba(0, 0, 0, .78) 0%, rgba(0, 0, 0, .42) 48%, transparent 100%);
+  pointer-events: none; /* the fade itself lets clicks through to the picture */
+  transition: opacity .25s ease;
+}
+.pbar > * { pointer-events: auto; }
+.player.is-idle:not(.is-paused) .pbar { opacity: 0; }
+.player.is-idle:not(.is-paused) .pbar > * { pointer-events: none; }
+.player:has(.pbar :focus-visible) .pbar { opacity: 1; }
+.player:has(.pbar :focus-visible) .pbar > * { pointer-events: auto; }
+.pb-gap { flex: 1; }
+
+.pb {
+  position: relative; display: grid; place-items: center; flex: none;
+  width: 44px; height: 44px; padding: 0; border: 0; border-radius: 8px;
+  background: none; color: #fff; cursor: pointer; opacity: .92;
+  -webkit-tap-highlight-color: transparent;
+}
+.pb:hover { opacity: 1; }
+.pb svg { width: 26px; height: 26px; grid-area: 1 / 1; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5)); }
+.pb:focus-visible { outline-offset: -2px; }
 #pause .i-play, #pause.is-paused .i-pause { display: none; }
 #pause.is-paused .i-play { display: block; }
-#pause.is-paused { border-color: var(--red-hot); color: var(--red-hot); }
-#golive[hidden] { display: none; }
+#sound svg { display: none; }
+#sound[data-level="hi"] .i-hi, #sound[data-level="lo"] .i-lo, #sound[data-level="off"] .i-off { display: block; }
+#cc.is-on { background: linear-gradient(var(--red-hot), var(--red-hot)) 50% calc(100% - 5px) / 20px 3px no-repeat; }
+#full .i-exit, .player:fullscreen #full .i-full { display: none; }
+.player:fullscreen #full .i-exit { display: block; }
+
+/* Volume: the slider opens beside the speaker on hover, as on YouTube. Phones use their own buttons. */
+.vol { display: flex; align-items: center; }
+.vol-range {
+  --v: 100%;
+  width: 0; height: 44px; margin: 0; padding: 0; opacity: 0; cursor: pointer;
+  -webkit-appearance: none; appearance: none; background: transparent;
+  transition: width .2s var(--ease), opacity .2s var(--ease), margin .2s var(--ease);
+}
+.vol:hover .vol-range, .vol-range:focus-visible, .vol-range:active { width: 68px; margin: 0 8px 0 2px; opacity: 1; }
+.vol-range::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: linear-gradient(90deg, #fff var(--v), rgba(255, 255, 255, .3) var(--v)); }
+.vol-range::-moz-range-track { height: 4px; border-radius: 2px; background: linear-gradient(90deg, #fff var(--v), rgba(255, 255, 255, .3) var(--v)); }
+.vol-range::-webkit-slider-thumb { -webkit-appearance: none; width: 13px; height: 13px; margin-top: -4.5px; border: 0; border-radius: 50%; background: #fff; }
+.vol-range::-moz-range-thumb { width: 13px; height: 13px; border: 0; border-radius: 50%; background: #fff; }
+@media (hover: none), (pointer: coarse) { .vol-range { display: none; } }
+
+/* LIVE: a red dot at the live edge; grey when the viewer is behind, and then a click jumps back to live. */
+.live-chip {
+  position: relative; display: inline-flex; align-items: center; gap: 7px; height: 44px; margin-left: 4px; padding: 0 10px;
+  border: 0; border-radius: 8px; background: none; color: #fff; cursor: default;
+  font: 700 12px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .6);
+}
+.live-chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--red-hot); box-shadow: 0 0 10px rgba(255, 38, 56, .9); }
+.live-chip.is-behind { color: var(--body); cursor: pointer; }
+.live-chip.is-behind i { background: #8E8B93; box-shadow: none; }
+.live-chip.is-behind:hover { color: #fff; }
+.pb[aria-disabled="true"] { opacity: .4; cursor: default; }
+
+/* Tooltips with the shortcut key, mouse only. */
+.pbar [data-tip]:hover::after, .pbar [data-tip]:focus-visible::after {
+  content: attr(data-tip); position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%);
+  padding: 6px 9px; border-radius: 6px; background: rgba(20, 18, 24, .94);
+  color: #fff; font: 500 12px/1.2 var(--grotesk); letter-spacing: 0; white-space: nowrap; pointer-events: none;
+}
+.pbar #pause[data-tip]::after { left: 0; transform: none; }
+.pbar #full[data-tip]::after { left: auto; right: 0; transform: none; }
+@media (hover: none) { .pbar [data-tip]:hover::after { content: none; } }
+
+/* Captions step up while the bar shows, so the buttons never cover them (Chrome, Edge, Safari). */
+.player video::-webkit-media-text-track-container { transition: transform .25s ease; }
+@media (prefers-reduced-motion: reduce) { .player video::-webkit-media-text-track-container { transition: none; } }
+body:not(.tv) .player:not(.is-idle) video::-webkit-media-text-track-container,
+body:not(.tv) .player.is-paused video::-webkit-media-text-track-container { transform: translateY(-50px); }
+
+/* Paused: the picture dims and a big Play sits in the middle, for a thumb on a phone. */
 .paused-play { position: absolute; left: 50%; top: 50%; z-index: 3; margin: 0; transform: translate(-50%, -50%); }
 .paused-play:hover { transform: translate(-50%, -50%) scale(1.06); }
 .paused-play:active { transform: translate(-50%, -50%) scale(.98); }
 .player.is-paused video, .player.is-paused .yt { filter: brightness(.55); }
-body.tv .paused-play { display: none; }
+body.tv .paused-play, body.tv .pbar, body.tv .hit { display: none; }
 
 /* ---------- now playing ---------- */
 .now, .upnext { padding: 20px 22px; border: 1px solid var(--rule); border-radius: 12px; background: rgba(18, 16, 22, .86); }
@@ -346,10 +418,10 @@ body.tv .paused-play { display: none; }
   .screen-title { font-size: clamp(19px, 6vw, 28px); }
   .screen-start { width: 60px; height: 60px; margin-top: 6px; }
   .screen-start svg { width: 24px; height: 24px; margin-left: 3px; }
-  .controls { gap: 8px; }
-  .btn { flex: 1 1 auto; padding: 0 12px; font-size: 11px; }
-  #sound, #cc { min-width: 0; }
-  #pause { flex: 0 0 8.5em; width: auto; }
+  .pbar { padding-top: 26px; padding-bottom: 0; }
+  .pb svg { width: 24px; height: 24px; }
+  .live-chip { padding: 0 8px; }
+  .sound-hint { left: 8px; top: 8px; min-height: 40px; }
   .paused-play { width: 72px; height: 72px; margin: 0; }
   .paused-play svg { width: 28px; height: 28px; }
   .now, .upnext { padding: 18px; }
@@ -366,5 +438,5 @@ body.tv .screen-start svg { width: 5vh; height: 5vh; }
 
 @media (prefers-reduced-motion: reduce) {
   .live i, .sound-hint { animation: none; }
-  .bar span, .screen-start, .btn, .credits summary::after { transition: none; }
+  .bar span, .screen-start, .btn, .pbar, .vol-range, .credits summary::after { transition: none; }
 }

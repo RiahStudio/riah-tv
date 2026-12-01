@@ -6,7 +6,7 @@
 body.tv { overflow: hidden; background: #000; cursor: none; }
 body.tv .riah-marks,
 body.tv .riah-header,
-body.tv .controls,
+body.tv .pbar,
 body.tv .now,
 body.tv .upnext,
 body.tv .guide,

@@ -10,8 +10,8 @@ import { whatsOn, nextShows, itemsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.5.3';
-const RELEASED = '2026-11-30';
+const VERSION = '0.6.0';
+const RELEASED = '2026-12-01';
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 const PX_PER_MIN = 40;
@@ -127,7 +127,7 @@ function setCaptions(p) {
 function showCaptions() {
   for (const tt of video.textTracks) tt.mode = captionsOn ? 'showing' : 'hidden';
   const b = $('cc');
-  b.textContent = captionsOn ? 'Captions off' : 'Captions on';
+  setText($('cc-label'), captionsOn ? 'Captions off' : 'Captions on'); // tv.js shows this label too
   b.classList.toggle('is-on', captionsOn);
 }
 
@@ -259,7 +259,7 @@ function loadMusic(track) {
   const playable = track.sources.filter((s) => music.canPlayType(s.type) !== '');
   const s = playable[musicSrc];
   if (!s) return;
-  music.volume = 0.8;
+  music.volume = MUSIC * vol;
   music.src = s.url;
   music.addEventListener('loadedmetadata', () => {
     const n = cur && musicAt(lib, cur.item, viewNow());
@@ -296,17 +296,51 @@ function musicCredit(track) {
 
 // ---------- sound ----------
 let ytCheck = 0;
+const MUSIC = 0.8;         // the music under silent films sits a little under full volume
+// The volume slider's level, 0 to 1, kept between visits. Mute doesn't change it, so Unmute
+// comes back at the same level, as on YouTube.
+let vol = 1;
+try { const v = parseFloat(localStorage.getItem('riahtv-volume')); if (v > 0 && v <= 1) vol = v; } catch { /* storage blocked */ }
 
 function applySound() {
   const silent = !!cur?.prog?.silent;
-  if (soundOn && cur?.item.kind === 'program' && !silent) { video.muted = false; video.volume = 1; }
+  if (soundOn && cur?.item.kind === 'program' && !silent) { video.muted = false; video.volume = vol; }
   else quietVideo(); // a silent film's own track never plays; our music does instead
   if (yt && ytReady) {
-    if (soundOn) { yt.unMute(); yt.setVolume(100); if (!soundOk) checkYouTubeSound(); }
+    if (soundOn) { yt.unMute(); yt.setVolume(Math.round(vol * 100)); if (!soundOk) checkYouTubeSound(); }
     else yt.mute();
   }
+  music.volume = MUSIC * vol;
   syncMusic();
 }
+
+/** The speaker icon (loud, quiet or muted), its label, and the slider. */
+function renderSound() {
+  const b = $('sound');
+  const label = soundOn ? 'Mute' : 'Unmute';
+  setText($('sound-label'), label); // tools/sound-check.mjs reads this
+  b.dataset.tip = `${label} (m)`;
+  b.dataset.level = !soundOn ? 'off' : vol < 0.5 ? 'lo' : 'hi';
+  b.classList.toggle('is-on', soundOn);
+  const r = $('volume'), v = soundOn ? vol : 0;
+  r.value = String(v);
+  r.style.setProperty('--v', `${Math.round(v * 100)}%`);
+  r.setAttribute('aria-valuetext', soundOn ? `${Math.round(vol * 100)}%` : 'Muted');
+}
+
+/** The slider (or the arrow keys) set the level; down to 0 mutes, and up from muted unmutes. */
+function setVolume(v) {
+  v = Math.round(Math.min(1, Math.max(0, v)) * 100) / 100;
+  if (v > 0) {
+    vol = v;
+    try { localStorage.setItem('riahtv-volume', String(vol)); } catch { /* storage blocked */ }
+  }
+  if (v === 0 && soundOn) { wantSound = false; soundTo(false); }
+  else if (v > 0 && !soundOn) { wantSound = true; soundTo(true); }
+  else { applySound(); renderSound(); }
+}
+$('volume').addEventListener('input', (e) => setVolume(Number(e.target.value)));
+renderSound();
 
 // YouTube doesn't say when the browser refuses its sound: it stays muted or stops.
 // Look a moment after unmuting, and if so carry on muted until the viewer interacts.
@@ -324,9 +358,9 @@ function checkYouTubeSound() {
 function setSound(on) {
   soundOn = on;
   if (on) { soundGen++; soundHeld = false; }
+  if (on && vol === 0) vol = 0.5;
+  renderSound();
   const b = $('sound');
-  b.textContent = soundOn ? 'Mute' : 'Sound on';
-  b.classList.toggle('is-on', soundOn);
   const hint = $('sound-hint'), hide = soundOn || !soundHeld || !wantSound;
   if (hide && document.activeElement === hint) b.focus(); // keep keyboard focus on the player controls
   hint.hidden = hide;
@@ -358,12 +392,14 @@ $('sound').addEventListener('click', toggleSound);
 
 // The first tap, click or key anywhere turns sound on, unless the viewer pressed Mute.
 // Only inside a real interaction: unmuting outside one makes the browser stop the video.
+let autoSoundAt = -1e9;    // when that last happened, so the same click doesn't also pause
 function soundOnFirstTouch(e) {
   if (!wantSound || soundOn || !lib) return;
   if (navigator.userActivation) { if (!navigator.userActivation.isActive) return; }
   else if (e.type === 'pointerdown' && e.pointerType !== 'mouse') return; // a finger going down isn't a go-ahead yet; touchend is
   if (e.target instanceof Element && e.target.closest('#sound, #tv-sound')) return; // those buttons do it themselves
   const held = soundHeld;
+  autoSoundAt = performance.now();
   soundTo(true);
   // On the TV the hint says "press any button for sound", so that press does only that.
   if (held && e.type === 'keydown' && document.body.classList.contains('tv')) { e.preventDefault(); e.stopImmediatePropagation(); }
@@ -379,7 +415,7 @@ if (window.parent !== window) {
   for (const a of document.querySelectorAll('a[href]:not([target])')) { a.target = '_blank'; a.rel = 'noopener'; }
 }
 
-$('full').addEventListener('click', () => {
+function toggleFull() {
   const box = $('player');
   if (document.fullscreenElement) { document.exitFullscreen().catch(() => {}); return; }
   if (box.requestFullscreen) { box.requestFullscreen().catch(() => {}); return; }
@@ -387,6 +423,13 @@ $('full').addEventListener('click', () => {
   if (video.webkitEnterFullscreen && cur?.item.kind === 'program' && !video.paused) {
     try { video.webkitEnterFullscreen(); } catch { /* not allowed right now */ }
   }
+}
+$('full').addEventListener('click', toggleFull);
+document.addEventListener('fullscreenchange', () => {
+  const full = document.fullscreenElement === $('player');
+  setText($('full-label'), full ? 'Exit full screen' : 'Full screen');
+  $('full').dataset.tip = full ? 'Exit full screen (f)' : 'Full screen (f)';
+  wake();
 });
 
 // ---------- the full-frame card ----------
@@ -505,8 +548,14 @@ function resumeChannel(shift = 0) {
   tick();
 }
 const togglePause = () => (isPaused() ? resumeChannel() : pauseChannel());
-const skip = (sec) => resumeChannel(sec);
-const goLive = () => resumeChannel(Infinity);
+/** Move the viewer's clock; at the live edge (or as far back as it goes) nothing reloads. */
+function skip(sec) {
+  if (!lib) return;
+  const next = Math.min(MAX_LAG, Math.max(0, nowSec() - ((pausedAt ?? viewNow()) + sec)));
+  if (!isPaused() && Math.abs(next - lag) < 1) return;
+  resumeChannel(sec);
+}
+const goLive = () => { if (isPaused() || lag >= 2) resumeChannel(Infinity); };
 
 // The web player's Pause / Play (Captain, 2026-11-30: "doesn't have a pause function").
 // Pause freezes the viewer's clock; Play carries on from that spot, and "Back to live"
@@ -529,11 +578,109 @@ video.addEventListener('play', () => { if (isPaused() && video.webkitDisplayingF
 function renderPause(behind) {
   const paused = isPaused();
   setText($('pause-label'), paused ? 'Play' : 'Pause');
+  $('pause').dataset.tip = paused ? 'Play (k)' : 'Pause (k)';
   $('pause').classList.toggle('is-paused', paused);
   $('player').classList.toggle('is-paused', paused);
   $('paused-play').hidden = !paused;
-  $('golive').hidden = behind < 2;
+  // The LIVE chip: red at the live edge, grey when behind, and then a click goes back to live.
+  const g = $('golive'), late = behind >= 2;
+  g.classList.toggle('is-behind', late);
+  if (late !== ('tip' in g.dataset)) {
+    if (late) g.dataset.tip = 'Back to live'; else delete g.dataset.tip;
+    g.setAttribute('aria-label', late ? 'Back to live' : 'Live');
+  }
+  const still = String(!late && !paused); // nothing to go back to
+  if (g.getAttribute('aria-disabled') !== still) g.setAttribute('aria-disabled', still);
+  if (wasPaused && !paused) wake();
+  wasPaused = paused;
+  const full = $('full'), can = canFull();
+  if (full.getAttribute('aria-disabled') !== String(!can)) full.setAttribute('aria-disabled', String(!can));
 }
+let wasPaused = false;
+/** The page can go full screen, or (iPhone) the film itself can, right now. */
+const canFull = () => !!document.fullscreenElement || !!$('player').requestFullscreen
+  || (!!video.webkitEnterFullscreen && cur?.item.kind === 'program' && !isPaused());
+
+// ---------- the player bar: click, tap, keys and hiding (like YouTube, Netflix, Vimeo) ----------
+const player = $('player');
+let idleTimer = 0;
+let clickTimer = 0;
+let hitPointer = 'mouse';
+let clickToggledAt = -1e9;
+let mouseOnBar = false;
+const hideBar = () => {
+  if (isPaused()) return;
+  if (mouseOnBar) { wake(); return; } // the mouse is resting on the bar
+  player.classList.add('is-idle');
+};
+/** Show the bar, then fade it out after a rest while the picture plays. */
+function wake(ms = 2600) {
+  player.classList.remove('is-idle');
+  clearTimeout(idleTimer);
+  idleTimer = setTimeout(hideBar, ms);
+}
+$('pbar').addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') mouseOnBar = true; });
+$('pbar').addEventListener('pointerleave', () => { mouseOnBar = false; });
+player.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') wake(); });
+player.addEventListener('pointerleave', (e) => {
+  if (e.pointerType !== 'mouse') return;
+  clearTimeout(idleTimer);
+  idleTimer = setTimeout(hideBar, 300);
+});
+$('pbar').addEventListener('click', () => wake());
+// A click on the picture plays or pauses, a double-click goes full screen. On a phone a tap
+// shows or hides the bar instead, as on YouTube. The single click waits a beat so a
+// double-click doesn't also pause.
+const hit = $('hit');
+hit.addEventListener('pointerdown', (e) => { hitPointer = e.pointerType || 'mouse'; });
+hit.addEventListener('click', (e) => {
+  if (hitPointer !== 'mouse') {
+    if (player.classList.contains('is-idle') || isPaused()) wake(3200);
+    else { clearTimeout(idleTimer); hideBar(); }
+    return;
+  }
+  if (performance.now() - autoSoundAt < 1000) { wake(); return; } // that click turned the sound on
+  clearTimeout(clickTimer);
+  if (e.detail > 1) return;
+  clickTimer = setTimeout(() => { togglePause(); clickToggledAt = performance.now(); wake(); }, 240);
+});
+hit.addEventListener('dblclick', () => {
+  clearTimeout(clickTimer);
+  if (performance.now() - clickToggledAt < 600) togglePause(); // a slow double-click: undo the pause
+  toggleFull();
+});
+
+// Keys, as on YouTube: Space or K play/pause, M mute, F full screen, C captions, J and L or
+// the arrows go back and forward, Up and Down change the volume. Not in TV mode (tv.js has
+// the remote) and never while typing.
+document.addEventListener('keydown', (e) => {
+  if (!lib || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || document.body.classList.contains('tv')) return;
+  const t = e.target instanceof Element ? e.target : null;
+  if (t?.closest('input:not(#volume), textarea, select, [contenteditable]')) return;
+  const inPlayer = !!t?.closest('#player');
+  const free = !t || t === document.body || t === document.documentElement || inPlayer; // not on another part of the page
+  if (!free) return; // a guide link or the timeline has the focus: its keys are its own
+  if (!inPlayer) { const r = player.getBoundingClientRect(); if (r.bottom < 40 || r.top > innerHeight - 40) return; } // scrolled away
+  const onControl = !!t?.closest('button, a, summary, input');
+  const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+  if (e.repeat && k !== 'ArrowUp' && k !== 'ArrowDown') { if (k === ' ' && !onControl) e.preventDefault(); return; }
+  switch (k) {
+    case 'k': togglePause(); break;
+    case ' ': if (onControl) return; togglePause(); break;
+    case 'm': if (performance.now() - autoSoundAt < 500) break; toggleSound(); break; // that key already turned it on
+    case 'f': toggleFull(); break;
+    case 'c': $('cc').click(); break;
+    case 'j': skip(-10); break;
+    case 'l': skip(10); break;
+    case 'ArrowLeft': if (t?.id === 'volume') return; skip(-5); break;
+    case 'ArrowRight': if (t?.id === 'volume') return; skip(5); break;
+    case 'ArrowUp': if (!inPlayer || t?.id === 'volume') return; setVolume(soundOn ? vol + 0.05 : vol); break;
+    case 'ArrowDown': if (!inPlayer || t?.id === 'volume') return; if (soundOn) setVolume(vol - 0.05); break;
+    default: return;
+  }
+  e.preventDefault();
+  wake();
+});
 
 // ---------- Now card ----------
 function renderNow(on) {
@@ -753,5 +900,6 @@ async function start() {
   if (wantSound) setSound(true);
   tick();
   setInterval(tick, 1000);
+  wake(4000); // the bar shows at first, then fades while the picture plays
 }
 start();

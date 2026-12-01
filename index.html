@@ -23,7 +23,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="riah-tv-32.png">
   <link rel="apple-touch-icon" href="riah-video-128.png">
   <link rel="preload" href="fonts/archivo-black-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=0.5">
+  <link rel="stylesheet" href="style.css?v=0.6">
   <link rel="stylesheet" href="tv.css">
   <link rel="stylesheet" href="brand.css?v=2026-11-29b">
 </head>
@@ -53,6 +53,7 @@
         <div class="player" id="player">
           <video id="video" muted playsinline preload="auto" aria-label="Riah TV"></video>
           <div class="yt" id="yt-wrap" hidden><div id="yt"></div></div>
+          <div class="hit" id="hit" aria-hidden="true"></div>
           <div class="screen" id="screen" hidden>
             <p class="screen-label" id="screen-label">Up next</p>
             <p class="screen-title" id="screen-title"></p>
@@ -72,19 +73,22 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.4-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
             <span class="sr">Play</span>
           </button>
-          <audio id="music" preload="none"></audio>
-        </div>
 
-        <div class="controls">
-          <button class="btn" id="pause" type="button">
-            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h3.5v16H7zM13.5 4H17v16h-3.5z" fill="currentColor"/></svg>
-            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.4-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>
-            <span id="pause-label">Pause</span>
-          </button>
-          <button class="btn" id="sound" type="button">Sound on</button>
-          <button class="btn" id="cc" type="button">Captions on</button>
-          <button class="btn" id="full" type="button">Full screen</button>
-          <button class="btn" id="golive" type="button" hidden>Back to live</button>
+          <!-- The player bar, laid out like YouTube, Netflix and Vimeo (Captain, 2026-12-01: "the buttons
+               should work the way they do on literally every other site"). Each button's text is its
+               label only (tv.js and tools/sound-check.mjs read it), so keep each on one line. -->
+          <div class="pbar" id="pbar" role="group" aria-label="Player controls">
+            <button class="pb" id="pause" type="button" data-tip="Pause (k)"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h3.6v15H7zM13.4 4.5H17v15h-3.6z" fill="currentColor"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.4-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg><span class="sr" id="pause-label">Pause</span></button>
+            <div class="vol">
+              <button class="pb" id="sound" type="button" data-tip="Unmute (m)" data-level="off"><svg class="i-hi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.2h3.8L12 5.3v13.4l-4.7-3.9H3.5z" fill="currentColor"/><path d="M15.2 9a4.2 4.2 0 0 1 0 6M17.8 6.4a7.8 7.8 0 0 1 0 11.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="i-lo" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.2h3.8L12 5.3v13.4l-4.7-3.9H3.5z" fill="currentColor"/><path d="M15.2 9a4.2 4.2 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.2h3.8L12 5.3v13.4l-4.7-3.9H3.5z" fill="currentColor"/><path d="M15.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr" id="sound-label">Unmute</span></button>
+              <input class="vol-range" id="volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume">
+            </div>
+            <button class="live-chip" id="golive" type="button" aria-label="Live"><i aria-hidden="true"></i>Live</button>
+            <span class="pb-gap"></span>
+            <button class="pb" id="cc" type="button" data-tip="Captions (c)"><svg class="i-cc" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10.6 10.1a2.1 2.1 0 1 0 0 3.8M16.6 10.1a2.1 2.1 0 1 0 0 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr" id="cc-label">Captions on</span></button>
+            <button class="pb" id="full" type="button" data-tip="Full screen (f)"><svg class="i-full" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="i-exit" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr" id="full-label">Full screen</span></button>
+          </div>
+          <audio id="music" preload="none"></audio>
         </div>
 
         <article class="now" id="now">
@@ -101,7 +105,7 @@
         <div class="crew-band">
           <img src="host-robot-108.png" alt="The robot host" width="54" height="54">
           <img src="host-statue-108.png" alt="The statue host" width="54" height="54">
-          <div class="crew-copy"><b>The Night Crew</b><span>Machine half and monument half, on the desk every night.</span></div>
+          <div class="crew-copy"><b>Your hosts</b><span>Machine half and monument half, on the desk every night.</span></div>
         </div>
         <p class="ticker" id="ticker">Now on Riah TV</p>
       </section>
@@ -153,7 +157,7 @@
     <a class="fine foot-link" href="privacy.html">Privacy</a>
   </footer>
 
-  <script type="module" src="app.js?v=0.5"></script>
+  <script type="module" src="app.js?v=0.6"></script>
   <!-- Anonymous view counts (Cloudflare Web Analytics, no cookies), split into people, the Fire TV app and agents. See count.mjs and privacy.html. -->
   <script type="module" src="count.mjs"></script>
   <script>

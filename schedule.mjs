@@ -91,6 +91,9 @@ export function blockBounds(date) {
 
 // ---------- building a block ----------
 const FILLER_MAX = 8 * 60; // shorts this long or less can pad a gap
+// The Marx Brothers can air twice a day (Captain, 2026-12-01: "we can play the Marx Brothers even
+// more often"), but never twice in the same 8 hours (PROGRAMMING.md ground rules).
+const REPEAT_GAP = 8 * 60 * 60; // seconds, like every epoch here
 
 /**
  * Fills [start, end) from the block's pool. `day` is shared across the day's
@@ -106,7 +109,12 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   const plays = day.plays;
   // A title on a rest cycle (everyDays) airs once on its day, never twice.
   const once = new Set(lib.programs.filter((p) => p.everyDays > 1).map((p) => p.id));
-  const seen = (id) => recent.includes(id) || (once.has(id) && plays.has(id));
+  // A title allowed more than once a day (perDay: the Marx Brothers) comes back no sooner than
+  // REPEAT_GAP after it last started.
+  const lastAt = day.lastAt || (day.lastAt = new Map());
+  const again = new Set(lib.programs.filter((p) => p.perDay > 1).map((p) => p.id));
+  const seen = (id) => recent.includes(id) || (once.has(id) && plays.has(id))
+    || (again.has(id) && lastAt.has(id) && t - lastAt.get(id) < REPEAT_GAP);
   const aired = (id) => { recent.push(id); if (recent.length > 2) recent.shift(); plays.set(id, (plays.get(id) || 0) + 1); };
 
   const push = (kind, seconds, extra) => {
@@ -117,6 +125,7 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // its up-next card; the intro ends on its own up-next card, so it does the same job.
   const lead = (p) => introFor(lib, p.id)?.seconds || CARD;
   const air = (p) => {
+    lastAt.set(p.id, t);
     const intro = introFor(lib, p.id);
     if (intro) push('program', intro.seconds, { id: intro.id, bumper: true });
     else push('card', CARD, { next: p.id });
@@ -131,9 +140,13 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // shuffle: a title with weight w (lineup.json, set by tools/build-lineup.mjs) comes up w times
   // as readily, so originals, then the Marx Brothers, then Chaplin get most of the slots, and
   // other silent films the fewest (Captain, 2026-11-30).
+  // "Least played" counts in rounds of perDay, so a Marx film's first airing doesn't send it to
+  // the back of the line: it stays level with the unplayed titles until its second. A perDay
+  // title that hasn't aired yet today goes ahead of everything, so it's on every day.
   const rank = weightedRank(lib.programs, rand);
+  const used = (p) => (p.perDay > 1 && !plays.has(p.id) ? -1 : Math.floor((plays.get(p.id) || 0) / (p.perDay || 1)));
   const best = (list) => list.reduce((x, y) => {
-    const px = plays.get(x.id) || 0, py = plays.get(y.id) || 0;
+    const px = used(x), py = used(y);
     return py < px || (py === px && rank.get(y.id) < rank.get(x.id)) ? y : x;
   });
   // Shelved titles stay in the lineup for the record but have no pools, so they never air,
@@ -177,7 +190,7 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
 }
 
 export function newDayState(prevId = null) {
-  return { recent: [prevId], plays: new Map() };
+  return { recent: [prevId], plays: new Map(), lastAt: new Map() };
 }
 
 // ---------- days and lookups ----------
