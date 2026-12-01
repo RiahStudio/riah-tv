@@ -91,6 +91,12 @@ export function blockBounds(date) {
 
 // ---------- building a block ----------
 const FILLER_MAX = 8 * 60; // shorts this long or less can pad a gap
+// Films under 10 minutes still play between shows, but stay off the schedule: no guide line and
+// no up-next card, like the bits between shows on any channel (Captain, 2026-12-01: "I don't like
+// seeing a 2 minute short on the schedule").
+export const LISTED_MIN = 10 * 60;
+/** True for what the guide lists: specials, and programs of 10 minutes or more (never bumpers). */
+export const listed = (it) => it.kind === 'special' || (it.kind === 'program' && !it.bumper && it.seconds >= LISTED_MIN);
 // The Marx Brothers can air twice a day (Captain, 2026-12-01: "we can play the Marx Brothers even
 // more often"), but never twice in the same 8 hours (PROGRAMMING.md ground rules).
 const REPEAT_GAP = 8 * 60 * 60; // seconds, like every epoch here
@@ -123,12 +129,13 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   };
   // A program with a Night Crew intro (lineup.bumpers, before: its id) gets the intro in place of
   // its up-next card; the intro ends on its own up-next card, so it does the same job.
-  const lead = (p) => introFor(lib, p.id)?.seconds || CARD;
+  // A film under LISTED_MIN gets neither: it just plays.
+  const lead = (p) => introFor(lib, p.id)?.seconds || (p.seconds >= LISTED_MIN ? CARD : 0);
   const air = (p) => {
     lastAt.set(p.id, t);
     const intro = introFor(lib, p.id);
     if (intro) push('program', intro.seconds, { id: intro.id, bumper: true });
-    else push('card', CARD, { next: p.id });
+    else if (p.seconds >= LISTED_MIN) push('card', CARD, { next: p.id });
     push('program', p.seconds, { id: p.id });
     aired(p.id);
   };
@@ -259,11 +266,11 @@ export function introFor(lib, programId) {
   return (lib.bumpers || []).find((b) => b.before === programId) || null;
 }
 
-/** The next real program after an instant (skips cards and bumpers). */
+/** The next listed shows after an instant (skips cards, bumpers and films under LISTED_MIN). */
 export function nextShows(lib, epoch, count) {
   const out = [];
   for (const it of itemsBetween(lib, epoch, epoch + 12 * 3600)) {
-    if ((it.kind === 'program' || it.kind === 'special') && !it.bumper && it.start > epoch) out.push(it);
+    if (listed(it) && it.start > epoch) out.push(it);
     if (out.length >= count) break;
   }
   return out;

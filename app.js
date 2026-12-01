@@ -6,11 +6,11 @@
 // small "Tap for sound" hint; their first tap, click or key anywhere turns sound on.
 // ?quiet=1 keeps it muted. TV mode (?tv=1, used by the Fire TV app) fills the screen
 // and runs on the remote. See tv.js.
-import { whatsOn, nextShows, itemsBetween, lookup, musicAt, blockBounds, channelDate, GRID, TZ } from './schedule.mjs';
+import { whatsOn, nextShows, itemsBetween, listed, lookup, musicAt, blockBounds, channelDate, GRID, TZ } from './schedule.mjs';
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.6.0';
+const VERSION = '0.6.1';
 const RELEASED = '2026-12-01';
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
@@ -482,10 +482,14 @@ function enter(on, force) {
   if (it.kind === 'card' || it.kind === 'intermission') {
     stopVideo();
     stopYouTube();
-    const nx = it.kind === 'card' ? lookup(lib, it.next) : lookup(lib, nextShows(lib, it.start, 1)[0]?.id);
+    const after = it.kind === 'card' ? null : nextShows(lib, it.start, 1)[0]; // the next listed show
+    const nx = it.kind === 'card' ? lookup(lib, it.next) : lookup(lib, after?.id);
     if (it.kind === 'card') showScreen('Up next', nx?.title, nx ? metaOf(nx) : '');
-    else showScreen('Intermission', 'Riah TV', nx ? `Back at ${clock(it.end)} with ${nx.title}.` : '');
-    if (nx?.youtube) loadYouTube(); else prepare(nx);
+    else showScreen('Intermission', 'Riah TV', nx ? `Back with ${nx.title} at ${clock(after.start)}.` : '');
+    // Load what actually plays next: after an intermission, a short may come before the listed show.
+    const first = whatsOn(lib, it.end)?.item;
+    const p = first?.id && (first.kind === 'program' || first.kind === 'special') ? lookup(lib, first.id) : nx;
+    if (p?.youtube) loadYouTube(); else prepare(p);
   } else if (it.kind === 'special') {
     playSpecial(it, cur.prog);
   } else {
@@ -756,7 +760,7 @@ function renderNext() {
 function renderGuide() {
   const t = viewNow();
   const from = t, to = t + GUIDE_HOURS * 3600;
-  const progs = itemsBetween(lib, from, to).filter((it) => (it.kind === 'program' || it.kind === 'special') && !it.bumper);
+  const progs = itemsBetween(lib, from, to).filter(listed);
   const d0 = channelDate(from);
   const blocks = [...blockBounds(d0), ...blockBounds(addDays(d0, 1))].filter((b) => b.endEpoch > from && b.startEpoch < to);
   const tzName = new Intl.DateTimeFormat([], { timeZoneName: 'short' }).formatToParts(new Date()).find((x) => x.type === 'timeZoneName')?.value || '';
