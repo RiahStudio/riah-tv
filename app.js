@@ -803,6 +803,8 @@ function renderGuide() {
   for (let tk = tlFrom; tk < to; tk += 1800) {
     const tick = el('div', 'tl-tick', clock(tk));
     tick.style.left = `${x(tk)}px`;
+    // The red now label sits on the ruler; a half-hour label it would cover stays quiet.
+    if (x(tk) > x(t) - 104 && x(tk) < x(t) + 24) tick.classList.add('hush');
     inner.append(tick);
   }
   for (const b of tlBlocks) {

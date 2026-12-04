@@ -127,6 +127,7 @@ aside.upnext .section-title { color: var(--t-gold); font: 700 12px/1 var(--t-mon
     bottom: auto; height: 40px; padding: 14px 0 0 10px; border-left: 1px solid var(--t-line);
     font: 700 12px/1 var(--t-mono); letter-spacing: .04em; color: var(--t-crack);
   }
+  .tl-tick.hush { color: transparent; }
   .tl-block {
     top: 50px; height: 22px; padding: 0 8px; border-left: 2px solid var(--t-crim);
     font: 700 11px/22px var(--t-mono); letter-spacing: .14em; color: var(--t-gold);
