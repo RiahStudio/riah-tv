@@ -440,3 +440,16 @@ body.tv .screen-start svg { width: 5vh; height: 5vh; }
   .live i, .sound-hint { animation: none; }
   .bar span, .screen-start, .btn, .pbar, .vol-range, .credits summary::after { transition: none; }
 }
+
+/* ---------- inside another page (?embed=1) ----------
+   The TV on the riahstudio.com homepage plays the channel in place (Captain, 2026-12-05:
+   "We should be able to work from .com and /tv"). Only the picture and its own player bar
+   show, filling the frame. index.html adds the class before anything paints. */
+html.embed, html.embed body { background: #000; overflow: hidden; }
+html.embed .skip, html.embed .scan, html.embed .grain, html.embed .riah-marks, html.embed .riah-header,
+html.embed .hero, html.embed .now, html.embed .crew-band, html.embed .ticker, html.embed .upnext,
+html.embed .studio-band, html.embed .guide, html.embed .credits, html.embed .colorbars,
+html.embed .foot { display: none; }
+html.embed .page { max-width: none; margin: 0; padding: 0; }
+html.embed .stage { display: block; margin: 0; }
+html.embed .player { position: fixed; inset: 0; aspect-ratio: auto; border: 0; border-radius: 0; box-shadow: none; }
