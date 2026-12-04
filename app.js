@@ -10,11 +10,13 @@ import { whatsOn, nextShows, itemsBetween, listed, lookup, musicAt, blockBounds,
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.6.6';
-const RELEASED = '2026-12-05'; // v0.6.6 same day: sound from the player only, guide open
+const VERSION = '0.6.7';
+const RELEASED = '2026-12-05'; // v0.6.6 same day: sound from the player only, guide open. v0.6.7: opens on the player, every guide title shows, a real footer
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
-const PX_PER_MIN = 8; // the guide grid's scale, near the riahstudio.com magazine's (v0.6.6)
+// The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
+// (Captain, 2026-12-05: "This should show the names. A lot of the names aren't there.").
+const PX_PER_MIN = 14;
 const LIST_PAGE = 12;
 const DRIFT = 4;           // seconds off the clock before we seek back into sync
 const STUCK = 20;          // seconds without progress before trying another copy
@@ -35,7 +37,6 @@ let pausedAt = null;
 const viewNow = () => pausedAt ?? (nowSec() - lag);
 const isPaused = () => pausedAt !== null;
 const clockFmt = new Intl.DateTimeFormat([], { hour: 'numeric', minute: '2-digit' });
-const dayFmt = new Intl.DateTimeFormat([], { weekday: 'short' });
 // True when the viewer's clock reads the same as the channel's (Mountain) clock.
 const hm = (opts) => new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: 'numeric', hourCycle: 'h23', ...opts }).format(new Date());
 const onMountainTime = () => { try { return hm({ timeZone: TZ }) === hm({}); } catch { return true; } };
@@ -728,15 +729,7 @@ function renderNow(on) {
 }
 
 // ---------- Up next ----------
-function nextMullet(t) {
-  for (let d = channelDate(t), i = 0; i < 3; i++, d = addDays(d, 1)) {
-    const b = blockBounds(d).find((x) => x.special);
-    const sp = lookup(lib, b.special);
-    if (t < b.startEpoch + sp.seconds) return { start: b.startEpoch, onNow: t >= b.startEpoch };
-  }
-  return null;
-}
-
+// The "Captain Mullet airs every night" line under the list came off 2026-12-05 (Captain: "We can drop this").
 function renderNext() {
   const t = viewNow();
   const ol = $('next-list');
@@ -750,14 +743,6 @@ function renderNext() {
     what.append(el('strong', '', p.title), el('span', '', [p.year, runtime(p.seconds)].filter(Boolean).join(' · ')));
     li.append(what);
     ol.append(li);
-  }
-  const m = nextMullet(t);
-  const note = $('mullet-note');
-  note.replaceChildren();
-  if (m) {
-    const day = dayFmt.format(new Date(m.start * 1000)) !== dayFmt.format(new Date()) ? ` ${dayFmt.format(new Date(m.start * 1000))}` : '';
-    const when = m.onNow ? 'It’s on now.' : onMountainTime() ? `Next at ${clock(m.start)}${day}.` : `Next at ${clock(m.start)}${day} your time.`;
-    note.append(el('strong', '', 'Captain Mullet'), ` airs every night at 8 PM Mountain. ${when}`);
   }
 }
 
@@ -821,7 +806,10 @@ function renderGuide() {
     e.style.width = `${Math.max(2, width - 4)}px`;
     const label = `${p.title}, ${clock(it.start)} to ${clock(it.end)}`;
     e.title = label;
-    if (width < 70) { e.classList.add('narrow'); e.setAttribute('role', 'group'); e.setAttribute('aria-label', label); }
+    // Every tile names its show; slim ones set the title smaller over more lines. Only a sliver cut
+    // off at the grid's left edge is too small for words, and it is hatched.
+    if (width < 44) { e.classList.add('narrow'); e.setAttribute('role', 'group'); e.setAttribute('aria-label', label); }
+    else if (width < 160) e.classList.add('slim');
     if (it.kind === 'special') e.classList.add('ours');
     if (it.start <= t && t < it.end) e.classList.add('is-now');
     else if (it.end <= t) e.classList.add('past');

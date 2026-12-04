@@ -26,31 +26,21 @@
   <link rel="apple-touch-icon" href="riah-video-128.png">
   <link rel="preload" href="fonts/archivo-black-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=0.6.6">
+  <link rel="stylesheet" href="style.css?v=0.6.7">
   <link rel="stylesheet" href="tv.css">
-  <link rel="stylesheet" href="brand.css?v=0.6.6">
-  <link rel="stylesheet" href="magazine.css?v=0.6.6">
+  <link rel="stylesheet" href="brand.css?v=0.6.7">
+  <link rel="stylesheet" href="magazine.css?v=0.6.7">
 </head>
 <body>
   <a class="skip" href="#main">Skip to the channel</a>
   <div class="scan" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
 
   <div class="page">
-    <header class="top riah-header">
-      <img class="mark-img" src="riah-tv-mark.png" alt="Riah TV" width="70" height="46">
-      <!-- No slogan or tagline here (Captain, 2026-11-30: "No slogan"). See DECISIONS.md. -->
-      <span class="live" id="live"><i aria-hidden="true"></i>Live</span>
-    </header>
-
-    <!-- The hero art, put back as it was on /tv before 2026-11-29 (Captain, 2026-11-30: "we still need
-         that hero image"). Its headline stays out until Captain picks a line. -->
-    <div class="hero">
-      <div class="art"><picture><source srcset="mascots-lineup.webp" type="image/webp"><img src="https://riahstudio.com/tv/mascots-lineup-1600.jpg" width="1600" height="900" alt="The Riah TV mascots in front of a wall of CRT televisions: a white robot in a RIAH TV hoodie with a capybara on its head, beside a cracked marble statue in pixel sunglasses." fetchpriority="high"></picture></div>
-      <div class="inner">
-        <div class="onair"><span class="dot"></span>On air 24/7</div>
-        <div class="cta"><a class="watch" href="#main">Watch the channel &#8595;</a></div>
-      </div>
-    </div>
+    <!-- The page opens on the player (Captain, 2026-12-05: "The top line could be removed entirely ...
+         We don't need that little Riah TV logo and on-air symbol" and "we could just start like this").
+         The top bar and the hero art came off in v0.6.7. #live stays, unseen: app.js keeps its live or
+         behind label current and TV mode (tv.js) reads it. -->
+    <span class="live" id="live" hidden><i aria-hidden="true"></i>Live</span>
 
     <main class="stage" id="main">
       <section class="stage-main" aria-label="Live channel">
@@ -114,17 +104,16 @@
         <p class="ticker" id="ticker">Now on Riah TV</p>
       </section>
 
-      <aside class="upnext" aria-labelledby="upnext-h">
+      <aside class="upnext" id="upnext" aria-labelledby="upnext-h">
         <h2 class="section-title" id="upnext-h">Up next</h2>
         <ol class="next-list" id="next-list"></ol>
-        <p class="mullet-note" id="mullet-note"></p>
       </aside>
     </main>
 
     <!-- The guide is always open, laid out like the Riah TV pages of the riahstudio.com magazine
          (Captain, 2026-12-05). The promo reel and the couch picture that sat above it came off
-         the same day ("that's just a copy of what was on before"); the studio link stays. -->
-    <section class="guide" aria-labelledby="guide-h">
+         the same day ("that's just a copy of what was on before"). -->
+    <section class="guide" id="guide" aria-labelledby="guide-h">
       <div class="guide-head">
         <h2 class="section-title" id="guide-h">Guide</h2>
         <p class="guide-note" id="guide-note">Next 6 hours</p>
@@ -133,10 +122,13 @@
       <ol class="guide-list" id="guide-list"></ol>
       <button class="btn more" id="guide-more" type="button" hidden>Show more</button>
     </section>
+  </div>
 
-    <a class="studio-door" href="https://riahstudio.com/">Riah Studio: games, tools and the rest &#8594;</a>
-
-    <details class="credits">
+  <div class="colorbars" aria-hidden="true"></div>
+  <!-- The footer: credits, a site map and the way back to Riah Studio (Captain, 2026-12-05). The
+       Riah Studio links are the homepage's own contents; hello@ is the address privacy.html uses. -->
+  <footer class="foot">
+    <details class="credits" id="credits">
       <summary>Credits</summary>
       <p class="credits-intro">Public domain, openly licensed, or our own. Each film plays from its home on the Internet Archive or Wikimedia Commons.</p>
       <h3>Programs</h3>
@@ -144,20 +136,54 @@
       <h3>Music</h3>
       <ul id="credits-music"></ul>
     </details>
-  </div>
-
-  <div class="colorbars" aria-hidden="true"></div>
-  <footer class="foot">
-    <span class="mark">Riah TV</span>
-    <p class="fine" id="foot-version"></p>
-    <a class="fine foot-link" href="privacy.html">Privacy</a>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <p class="foot-name">Riah TV</p>
+        <a class="studio-door" href="https://riahstudio.com/">Back to Riah Studio &#8594;</a>
+      </div>
+      <nav class="foot-map" aria-label="Site map">
+        <div>
+          <h2>Riah TV</h2>
+          <ul>
+            <li><a href="#main">Watch live</a></li>
+            <li><a href="#upnext">Up next</a></li>
+            <li><a href="#guide">Guide</a></li>
+            <li><a href="#credits">Credits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Riah Studio</h2>
+          <ul>
+            <li><a href="https://riahstudio.com/">Home</a></li>
+            <li><a href="https://riahstudio.com/#shows">Shows &amp; games</a></li>
+            <li><a href="https://riahstudio.com/#tools">Classifieds</a></li>
+            <li><a href="https://riahstudio.com/#work">Work with us</a></li>
+            <li><a href="https://riahstudio.com/#about">Masthead</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Say hello</h2>
+          <ul>
+            <li><a href="mailto:hello@riahstudio.com">hello@riahstudio.com</a></li>
+            <li><a href="https://github.com/RiahStudio">GitHub</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <span>&copy; 2026 Riah Studio LLC &middot; Colorado Springs, Colorado</span>
+      <a href="privacy.html">Privacy</a>
+      <span class="fine" id="foot-version"></span>
+    </div>
   </footer>
 
-  <script type="module" src="app.js?v=0.6.6"></script>
+  <script type="module" src="app.js?v=0.6.7"></script>
   <!-- Anonymous view counts (Cloudflare Web Analytics, no cookies), split into people, the Fire TV app and agents. See count.mjs and privacy.html. -->
   <script type="module" src="count.mjs"></script>
   <script>
   (() => {
+    // A Credits link opens the credits it jumps to.
+    document.querySelectorAll('a[href="#credits"]').forEach((a) => a.addEventListener("click", () => { document.getElementById("credits").open = true; }));
     const tick = document.getElementById("ticker");
     if (tick) setInterval(() => {
       const t = document.getElementById("now-title"), n = document.querySelector("#next-list li");

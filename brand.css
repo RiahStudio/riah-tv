@@ -185,18 +185,15 @@ body::after {
 aside.upnext .section-title { color: #c9a24a; }
 
 /* --- 2026-11-29: one page at riahstudio.com/tv -------------------------------------- */
-/* the wordmark is the lit CRT screen off the key art (brand README: small marks use the screen version) */
-.mark-img { display: block; width: 70px; height: auto; border-radius: 9px; border: 1px solid rgba(201,162,74,.38);
-  box-shadow: 0 0 22px rgba(213,26,34,.28), inset 0 0 0 1px rgba(0,0,0,.6); }
-@media (max-width: 520px) { .mark-img { width: 60px; } }
+/* The little CRT mark in the top bar came off with the bar, 2026-12-05 (v0.6.7). */
 
 /* skip link: hidden until a keyboard lands on it */
 .skip { position: absolute; left: 12px; top: -60px; z-index: 50; padding: 10px 14px; border-radius: 8px;
   background: #f6ead1; color: #0b0609; font-weight: 700; text-decoration: none; }
 .skip:focus { top: 12px; }
 
-/* The studio band (promo reel and couch picture) came off 2026-12-05; its link to the studio stays,
-   under the guide. */
+/* The studio band (promo reel and couch picture) came off 2026-12-05; its link to the studio moved
+   into the footer the same day as "Back to Riah Studio". */
 .studio-door { width: fit-content; margin-top: 28px; color: #f6ead1; text-decoration: none; font: 700 12px/1 var(--riah-font-data);
   letter-spacing: .12em; text-transform: uppercase; padding: 14px 18px; min-height: 44px; display: flex; align-items: center;
   border: 1px solid var(--riah-rule-strong); border-radius: 10px; background: var(--riah-surface-raised); }

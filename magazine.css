@@ -20,21 +20,8 @@
   --t-mono: 'Space Mono', ui-monospace, monospace;
 }
 
-/* ---- hero: the magazine's boxed ON AIR plate and its red Watch button ---- */
-.hero .onair {
-  gap: 10px; padding: 10px 16px 9px; border: 2px solid var(--t-hot); border-radius: 4px;
-  background: rgba(11, 6, 9, .55);
-  font: 900 22px/1 var(--t-disp); letter-spacing: .26em; color: var(--t-hot);
-  text-shadow: 0 0 14px rgba(255, 38, 56, .55);
-  box-shadow: 0 0 26px -8px rgba(255, 38, 56, .7), inset 0 0 18px -8px rgba(255, 38, 56, .7);
-}
-.hero .onair .dot { width: 10px; height: 10px; background: var(--t-hot); box-shadow: 0 0 10px var(--t-hot); }
-.cta .watch {
-  min-height: 54px; padding: 0 24px; border: 0; border-radius: 6px; background: var(--t-crim);
-  font: 900 20px/1 var(--t-disp); letter-spacing: .1em;
-  box-shadow: 0 14px 34px -12px rgba(213, 26, 34, .75); transition: transform .15s, background .15s;
-}
-.cta .watch:hover { filter: none; background: var(--t-hot); transform: translateY(-2px); }
+/* The page opens on the player (Captain, 2026-12-05: "we could just start like this"); the top bar
+   and the hero art came off in v0.6.7. */
 
 /* ---- the player sits in the magazine's red-lit set ---- */
 .player { border-color: var(--t-line); box-shadow: 0 40px 90px -40px rgba(213, 26, 34, .7), 0 30px 70px rgba(0, 0, 0, .55); }
@@ -71,8 +58,7 @@ aside.upnext .section-title { color: var(--t-gold); font: 700 12px/1 var(--t-mon
 .next-list .what strong { font: 800 23px/1.05 var(--t-disp); letter-spacing: .02em; text-transform: uppercase; color: var(--t-cream); }
 .next-list .what span { display: block; margin-top: 4px; font: italic 400 18px/1.3 var(--t-id); color: var(--t-marble); }
 .next-list li.ours .what strong { color: var(--t-gold); }
-.mullet-note { margin: 6px 0 14px; padding-top: 12px; border-top: 1px solid var(--t-line); font: italic 400 18px/1.35 var(--t-id); color: var(--t-marble); }
-.mullet-note strong { font: 800 19px/1 var(--t-disp); font-style: normal; letter-spacing: .02em; text-transform: uppercase; color: var(--t-gold); }
+aside.upnext { padding-bottom: 10px; }
 
 /* ---- the guide: the magazine's boxed grid ---- */
 .guide {
@@ -138,15 +124,19 @@ aside.upnext .section-title { color: var(--t-gold); font: 700 12px/1 var(--t-mon
   }
   .tl-prog b {
     font: 800 19px/1.02 var(--t-disp); letter-spacing: .02em; text-transform: uppercase;
-    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: break-word;
   }
+  /* short films: smaller type over more lines, so the title still fits */
+  .tl-prog.slim { padding: 9px 8px; }
+  .tl-prog.slim b { font-size: 16px; line-height: 1.04; -webkit-line-clamp: 4; }
+  .tl-prog.slim small { font-size: 10px; }
   .tl-prog small { margin: 0; font: 700 11px/1 var(--t-mono); color: var(--t-crack); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .tl-prog.past { opacity: .45; }
   .tl-prog.is-now { background: linear-gradient(90deg, rgba(213, 26, 34, .52), rgba(213, 26, 34, .16)); border-color: var(--t-crim); box-shadow: none; }
   .tl-prog.is-now small { color: #ffc2c6; }
   .tl-prog.ours { background: var(--t-gold); border-color: var(--t-gold); color: var(--t-bg); }
   .tl-prog.ours small { color: rgba(11, 6, 9, .78); }
-  /* too short for a title: hatched, so it reads as a short film rather than a gap (title on hover) */
+  /* a sliver cut off at the left edge, too small for words: hatched (title on hover) */
   .tl-prog.narrow { padding: 0; background: repeating-linear-gradient(135deg, var(--t-s3) 0 6px, var(--t-s2) 6px 12px); }
   .tl-prog.narrow.is-now { background: repeating-linear-gradient(135deg, rgba(213, 26, 34, .5) 0 6px, rgba(213, 26, 34, .2) 6px 12px); }
   .tl-prog.narrow.ours { background: repeating-linear-gradient(135deg, var(--t-gold) 0 6px, #a87f2c 6px 12px); }
@@ -159,17 +149,41 @@ aside.upnext .section-title { color: var(--t-gold); font: 700 12px/1 var(--t-mon
   }
 }
 
-/* ---- credits and the studio link ---- */
-.credits { border-color: var(--t-line); background: var(--t-s1); }
+/* ---- the footer: credits, a site map and the way back to Riah Studio (Captain, 2026-12-05: "the
+   credits bit should be on the bottom, along with some sort of sitemap and a way to get back to
+   Riah Studio ... all the normal things that are at the bottom of a website") ---- */
+.colorbars { margin-top: 72px; }
+.foot { display: block; max-width: 1180px; padding-top: 34px; }
+.credits { margin: 0 0 40px; border-color: var(--t-line); background: var(--t-s1); scroll-margin-top: 24px; }
 .credits summary { font: 900 24px/1 var(--t-disp); letter-spacing: .02em; text-transform: uppercase; color: var(--t-cream); }
 .credits summary::after { border-color: var(--t-hot); }
 .credits h3 { color: var(--t-gold); }
-.studio-door { border-color: var(--t-line); background: var(--t-s2); color: var(--t-cream); font-family: var(--t-mono); }
+.foot-grid { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 2fr); gap: 32px 48px; align-items: start; }
+.foot-name { margin: 0 0 18px; font: 900 44px/.9 var(--t-disp); letter-spacing: .01em; text-transform: uppercase; color: var(--t-cream); }
+.studio-door { margin: 0; border-color: var(--t-line); background: var(--t-s2); color: var(--t-cream); font-family: var(--t-mono); }
 .studio-door:hover { border-color: var(--t-hot); }
+.foot-map { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.foot-map h2 { margin: 0 0 10px; font: 700 12px/1 var(--t-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--t-gold); }
+.foot-map ul { margin: 0; padding: 0; list-style: none; }
+.foot-map a {
+  display: inline-flex; align-items: center; min-height: 40px; color: var(--t-marble); text-decoration: none;
+  font: italic 400 19px/1.2 var(--t-id); overflow-wrap: anywhere;
+}
+.foot-map a:hover { color: var(--t-cream); text-decoration: underline; text-decoration-color: var(--t-hot); text-underline-offset: 4px; }
+.foot-map a:focus-visible, .foot-legal a:focus-visible { outline: 2px solid var(--t-gold); outline-offset: 3px; border-radius: 2px; }
+.foot-legal {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--t-line);
+  font: 700 11px/1.6 var(--t-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--t-crack);
+}
+.foot-legal .fine { color: var(--t-crack); }
+.foot-legal a { display: inline-flex; align-items: center; min-height: 40px; color: var(--t-marble); text-decoration: none; }
+.foot-legal a:hover { color: var(--t-cream); text-decoration: underline; }
+@media (max-width: 860px) {
+  .foot-grid { grid-template-columns: 1fr; }
+}
 
 @media (max-width: 600px) {
-  .hero .onair { padding: 7px 9px 6px; gap: 7px; font-size: 14px; letter-spacing: .2em; }
-  .hero .onair .dot { width: 8px; height: 8px; }
+  .page { padding-top: 14px; }
   .now-meta { font-size: 18px; }
   aside.upnext { padding: 14px 14px 4px; }
   .next-list li { grid-template-columns: 72px minmax(0, 1fr); }
@@ -181,9 +195,9 @@ aside.upnext .section-title { color: var(--t-gold); font: 700 12px/1 var(--t-mon
   .guide-note { margin-left: 0; flex-basis: 100%; }
   .guide-list li { grid-template-columns: 70px minmax(0, 1fr); }
   .guide-list .t { font-size: 12px; }
+  .colorbars { margin-top: 52px; }
+  .foot-name { font-size: 36px; }
+  .foot-map { grid-template-columns: 1fr 1fr; }
+  .foot-map > div:last-child { grid-column: 1 / -1; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .cta .watch { transition: none; }
-  .cta .watch:hover { transform: none; }
-}

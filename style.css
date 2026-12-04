@@ -84,11 +84,10 @@ a:hover { color: var(--ink); text-decoration-color: var(--ink); }
   background: radial-gradient(circle, #fff 0 10%, transparent 45%); filter: drop-shadow(0 0 8px #fff);
 }
 
-/* ---------- header ---------- */
-.top {
-  display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  padding: 22px 6px 20px; border-bottom: 1px solid var(--rule2);
-}
+/* ---------- the live label ----------
+   The top bar and the hero art came off 2026-12-05 (v0.6.7, Captain: "we could just start like
+   this"), so the page opens on the player. #live stays in the page, unseen, for TV mode. */
+.live[hidden] { display: none; }
 .live {
   display: inline-flex; align-items: center; gap: 9px;
   color: var(--ink); font: 700 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase;
@@ -98,38 +97,6 @@ a:hover { color: var(--ink); text-decoration-color: var(--ink); }
   box-shadow: 0 0 12px rgba(255, 38, 56, .9); animation: pulse 2.6s ease-in-out infinite;
 }
 @keyframes pulse { 50% { opacity: .3; } }
-
-/* ---------- hero: the /tv art as it was before 2026-11-29, full width ---------- */
-.hero {
-  position: relative; display: flex; align-items: flex-end; overflow: hidden;
-  width: 100vw; margin-left: calc(50% - 50vw); min-height: min(76vh, 700px);
-  border-bottom: 1px solid var(--rule2);
-}
-.hero .art { position: absolute; inset: 0; }
-.hero .art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 36%; }
-.hero .art::after {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(7, 6, 10, .6) 0%, rgba(7, 6, 10, .25) 36%, rgba(7, 6, 10, .9) 76%, var(--bg) 100%);
-}
-.hero .inner {
-  position: relative; width: 100%; max-width: 1180px; margin: 0 auto;
-  padding: 0 max(22px, env(safe-area-inset-right)) 52px max(22px, env(safe-area-inset-left));
-}
-.onair {
-  display: inline-flex; align-items: center; gap: 9px;
-  color: var(--ink); font: 700 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase;
-}
-.dot { width: 9px; height: 9px; border-radius: 99px; background: var(--red-hot); box-shadow: 0 0 12px rgba(255, 38, 56, .9); animation: pulse 2.6s ease-in-out infinite; }
-.cta { margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap; }
-.cta a {
-  display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 16px 20px;
-  border-radius: 8px; text-decoration: none;
-  font: 700 13px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase;
-}
-.cta .watch { background: var(--red); color: #fff; border: 1px solid var(--red-hot); box-shadow: 0 0 26px rgba(255, 38, 56, .4); }
-.cta .watch:hover { filter: brightness(1.1); }
-body.tv .hero { display: none; }
-@media (max-width: 760px) { .hero { min-height: 62vh; } }
 
 /* ---------- stage ---------- */
 .stage { display: grid; gap: 18px; margin-top: 22px; }
@@ -330,9 +297,6 @@ body.tv .paused-play, body.tv .pbar, body.tv .hit { display: none; }
 .what strong { display: block; color: var(--ink); font-weight: 500; overflow-wrap: anywhere; }
 .what span { font-size: 13px; color: var(--dim); }
 .empty { color: var(--dim); font-size: 13px; padding: 10px 0; }
-.mullet-note { margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--body); }
-.mullet-note:empty { display: none; }
-.mullet-note strong { color: var(--ink); font-weight: 700; }
 
 .guide { margin-top: 44px; }
 .guide-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-bottom: 12px; border-bottom: 1px solid var(--rule2); }
@@ -380,7 +344,6 @@ body.tv .paused-play, body.tv .pbar, body.tv .hit { display: none; }
 @media (min-width: 900px) {
   .page { padding: 0 32px 72px; }
   .foot { padding: 34px 32px 56px; }
-  .top { padding: 24px 6px 22px; }
   .stage { grid-template-columns: minmax(0, 1.8fr) minmax(280px, 1fr); gap: 24px; margin-top: 28px; }
   .timeline {
     display: block; position: relative; margin-top: 16px; overflow-x: auto;
@@ -412,7 +375,6 @@ body.tv .paused-play, body.tv .pbar, body.tv .hit { display: none; }
 
 /* ---------- phones ---------- */
 @media (max-width: 600px) {
-  .top { padding: 18px 6px 16px; }
   .mark { font-size: 19px; }
   .screen { padding: 12px 16px 18px; gap: 4px; overflow: auto; justify-content: safe center; }
   .screen-title { font-size: clamp(19px, 6vw, 28px); }
@@ -446,8 +408,8 @@ body.tv .screen-start svg { width: 5vh; height: 5vh; }
    "We should be able to work from .com and /tv"). Only the picture and its own player bar
    show, filling the frame. index.html adds the class before anything paints. */
 html.embed, html.embed body { background: #000; overflow: hidden; }
-html.embed .skip, html.embed .scan, html.embed .grain, html.embed .riah-marks, html.embed .riah-header,
-html.embed .hero, html.embed .now, html.embed .crew-band, html.embed .ticker, html.embed .upnext,
+html.embed .skip, html.embed .scan, html.embed .grain, html.embed .riah-marks,
+html.embed .now, html.embed .crew-band, html.embed .ticker, html.embed .upnext,
 html.embed .guide, html.embed .credits, html.embed .colorbars,
 html.embed .foot { display: none; }
 html.embed .page { max-width: none; margin: 0; padding: 0; }
