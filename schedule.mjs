@@ -117,6 +117,8 @@ export function dropInAt(p, block, dateKey) {
 // The Marx Brothers can air twice a day (Captain, 2026-12-01: "we can play the Marx Brothers even
 // more often"), but never twice in the same 8 hours (PROGRAMMING.md ground rules).
 const REPEAT_GAP = 8 * 60 * 60; // seconds, like every epoch here
+// Encore Canned Applause never plays twice inside an hour, so the random draw can't stack them up.
+export const LEAD_GAP = 60 * 60;
 
 /**
  * Fills [start, end) from the block's pool. `day` is shared across the day's
@@ -147,12 +149,27 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // A program with a Night Crew intro (lineup.bumpers, before: its id) gets the intro in place of
   // its up-next card; the intro ends on its own up-next card, so it does the same job.
   // A film under LISTED_MIN gets neither: it just plays.
-  const lead = (p) => introFor(lib, p.id)?.seconds || (p.seconds >= LISTED_MIN ? CARD : 0);
+  // About one listed show in ten also gets Encore Canned Applause (leadInFor). That show's own copy
+  // (leadFor: its id) ends on its own up-next card, so it plays in place of the card; a lead-in
+  // without leadFor plays in front of the card.
+  // lead() counts it whenever the draw says yes; air() still leaves it out within LEAD_GAP of the
+  // last one (the show gets its plain card), which can only make the stretch shorter, never run it
+  // past its end.
+  const drawn = (p) => leadInFor(lib, p, dateKey, plays.get(p.id) || 0);
+  const lead = (p) => {
+    if (introFor(lib, p.id)) return introFor(lib, p.id).seconds;
+    if (p.seconds < LISTED_MIN) return 0;
+    const li = drawn(p);
+    return li?.leadFor ? Math.max(li.seconds, CARD) : CARD + (li?.seconds || 0);
+  };
   const air = (p) => {
     lastAt.set(p.id, t);
     const intro = introFor(lib, p.id);
+    const li = !intro && drawn(p);
+    const encore = li && t - (day.leadAt ?? -Infinity) >= LEAD_GAP;
+    if (encore) { push('program', li.seconds, { id: li.id, bumper: true }); day.leadAt = t; }
     if (intro) push('program', intro.seconds, { id: intro.id, bumper: true });
-    else if (p.seconds >= LISTED_MIN) push('card', CARD, { next: p.id });
+    else if (p.seconds >= LISTED_MIN && !(encore && li.leadFor)) push('card', CARD, { next: p.id });
     push('program', p.seconds, { id: p.id });
     aired(p.id);
   };
@@ -227,7 +244,7 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
 }
 
 export function newDayState(prevId = null) {
-  return { recent: [prevId], plays: new Map(), lastAt: new Map() };
+  return { recent: [prevId], plays: new Map(), lastAt: new Map(), leadAt: -Infinity };
 }
 
 // ---------- days and lookups ----------
@@ -294,6 +311,24 @@ export function bumperFor(lib, specialId) {
 export function introFor(lib, programId) {
   if (lib.specials.some((s) => s.id === programId)) return null;
   return (lib.bumpers || []).find((b) => b.before === programId) || null;
+}
+
+/**
+ * The lead-in (a bumper with leadIn: its share, Encore Canned Applause) that plays before this airing
+ * of a listed show, in front of the show's own up-next card, or null. Captain, 2026-12-02: "Maybe
+ * every 10th movie or TV show at random, and just give different cards for each one ... whatever
+ * episode is next." Never before a show with its own intro, a drop-in or a film under LISTED_MIN.
+ * A lead-in with leadFor is one show's own copy (its up-next card names that show) and only plays
+ * before that show. The draw depends only on the day, the show and how often it has aired today, so
+ * every viewer gets the same answer.
+ */
+export function leadInFor(lib, p, dateKey, n = 0) {
+  if (p.seconds < LISTED_MIN || p.dropIn || introFor(lib, p.id)) return null;
+  for (const b of lib.bumpers || []) {
+    if (!b.leadIn || (b.leadFor && b.leadFor !== p.id)) continue;
+    if (rng(`${b.id}|${dateKey}|${p.id}|${n}`)() < b.leadIn) return b;
+  }
+  return null;
 }
 
 /** The next listed shows after an instant (skips cards, bumpers and films under LISTED_MIN). */

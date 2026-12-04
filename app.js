@@ -10,8 +10,8 @@ import { whatsOn, nextShows, itemsBetween, listed, lookup, musicAt, blockBounds,
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.6.3';
-const RELEASED = '2026-12-01';
+const VERSION = '0.6.4';
+const RELEASED = '2026-12-04';
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 const PX_PER_MIN = 40;
@@ -828,7 +828,9 @@ $('guide-more').addEventListener('click', () => { listLimit += LIST_PAGE; render
 // ---------- credits ----------
 function renderCredits() {
   const ul = $('credits-programs');
-  const all = [...lib.specials, ...(lib.bumpers || []), ...lib.programs].sort((a, b) => a.title.localeCompare(b.title));
+  // Encore's per-show copies (leadFor) share one credit, so it's listed once.
+  const bumpers = (lib.bumpers || []).filter((b, i, bs) => !b.leadFor || bs.findIndex((x) => x.leadFor && x.title === b.title) === i);
+  const all = [...lib.specials, ...bumpers, ...lib.programs].sort((a, b) => a.title.localeCompare(b.title));
   for (const p of all) {
     const li = el('li');
     li.append(el('strong', '', p.title), p.year ? ` (${p.year}). ` : '. ');

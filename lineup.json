@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-01",
+ "built": "2026-12-04",
  "programs": [
   {
    "id": "animal-crackers",
@@ -3792,6 +3792,1446 @@
    "rights": {
     "basis": "own-work",
     "proof": "https://riahstudio.github.io/riah-tv/clips/night-crew-b16.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-adventurer",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "adventurer",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-adventurer.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-adventurer.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-adventurer.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-cure",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "cure",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cure.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cure.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cure.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-one-am",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "one-am",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-one-am.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-one-am.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-one-am.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-easy-street",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "easy-street",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-easy-street.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-easy-street.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-easy-street.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-immigrant",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "immigrant",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-immigrant.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-immigrant.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-immigrant.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-rink",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "rink",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-rink.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-rink.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-rink.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-floorwalker",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "floorwalker",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-floorwalker.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-floorwalker.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-floorwalker.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-fireman",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "fireman",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-fireman.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-fireman.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-fireman.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-count",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "count",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-count.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-count.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-count.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-bank",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "bank",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-bank.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-bank.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-bank.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-champion",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "champion",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-champion.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-champion.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-champion.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-pay-day",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "pay-day",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-pay-day.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-pay-day.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-pay-day.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-police",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "police",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-police.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-police.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-police.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-shanghaied",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "shanghaied",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-shanghaied.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-shanghaied.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-shanghaied.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-our-hospitality",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "our-hospitality",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-our-hospitality.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-our-hospitality.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-our-hospitality.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-cameraman",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "cameraman",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cameraman.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cameraman.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cameraman.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-go-west",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "go-west",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-go-west.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-go-west.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-go-west.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-battling-butler",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "battling-butler",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-battling-butler.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-battling-butler.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-battling-butler.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-steamboat-bill-jr",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "steamboat-bill-jr",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-steamboat-bill-jr.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-steamboat-bill-jr.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-steamboat-bill-jr.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-boat",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "boat",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-boat.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-boat.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-boat.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-blacksmith",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "blacksmith",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-blacksmith.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-blacksmith.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-blacksmith.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-day-dreams",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "day-dreams",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-day-dreams.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-day-dreams.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-day-dreams.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-my-wifes-relations",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "my-wifes-relations",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-my-wifes-relations.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-my-wifes-relations.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-my-wifes-relations.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-balloonatic",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "balloonatic",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-balloonatic.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-balloonatic.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-balloonatic.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-love-nest",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "love-nest",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-love-nest.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-love-nest.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-love-nest.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-high-sign",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "high-sign",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-high-sign.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-high-sign.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-high-sign.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-convict-13",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "convict-13",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-convict-13.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-convict-13.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-convict-13.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-goat",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "goat",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-goat.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-goat.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-goat.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-butcher-boy",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "butcher-boy",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-butcher-boy.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-butcher-boy.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-butcher-boy.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-cook",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "cook",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cook.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cook.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cook.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-garage",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "garage",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-garage.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-garage.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-garage.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-cops",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "cops",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cops.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cops.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-cops.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-scarecrow",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "scarecrow",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-scarecrow.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-scarecrow.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-scarecrow.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-electric-house",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "electric-house",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-electric-house.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-electric-house.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-electric-house.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-neighbors",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "neighbors",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-neighbors.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-neighbors.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-neighbors.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-kid-brother",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "kid-brother",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-kid-brother.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-kid-brother.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-kid-brother.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-freshman",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "freshman",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-freshman.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-freshman.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-freshman.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-girl-shy",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "girl-shy",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-girl-shy.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-girl-shy.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-girl-shy.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-speedy",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "speedy",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-speedy.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-speedy.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-speedy.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-never-weaken",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "never-weaken",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-never-weaken.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-never-weaken.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-never-weaken.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-high-and-dizzy",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "high-and-dizzy",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-high-and-dizzy.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-high-and-dizzy.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-high-and-dizzy.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-now-or-never",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "now-or-never",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-now-or-never.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-now-or-never.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-now-or-never.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-i-do",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "i-do",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-i-do.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-i-do.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-i-do.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-hog-wild",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "hog-wild",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-hog-wild.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-hog-wild.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-hog-wild.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-perfect-day",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "perfect-day",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-perfect-day.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-perfect-day.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-perfect-day.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-brats",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "brats",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-brats.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-brats.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-brats.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-putting-pants-on-philip",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "putting-pants-on-philip",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-putting-pants-on-philip.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-putting-pants-on-philip.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-putting-pants-on-philip.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-second-hundred-years",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "second-hundred-years",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-second-hundred-years.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-second-hundred-years.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-second-hundred-years.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-do-detectives-think",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "do-detectives-think",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-do-detectives-think.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-do-detectives-think.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-do-detectives-think.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-mechanical-cow",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "mechanical-cow",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-mechanical-cow.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-mechanical-cow.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-mechanical-cow.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-plane-crazy",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "plane-crazy",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-plane-crazy.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-plane-crazy.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-plane-crazy.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-great-guns",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "great-guns",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-great-guns.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-great-guns.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-great-guns.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-dizzy-dishes",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "dizzy-dishes",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-dizzy-dishes.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-dizzy-dishes.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-dizzy-dishes.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-steamboat-willie-1928",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "steamboat-willie-1928",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-steamboat-willie-1928.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-steamboat-willie-1928.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-steamboat-willie-1928.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-felix-astronomeous",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "felix-astronomeous",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-felix-astronomeous.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-felix-astronomeous.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-felix-astronomeous.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-spring",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "spring",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-spring.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-spring.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-spring.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-voyage-lune-1902",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "voyage-lune-1902",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-voyage-lune-1902.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-voyage-lune-1902.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-voyage-lune-1902.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-voyage-impossible-1904",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "voyage-impossible-1904",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-voyage-impossible-1904.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-voyage-impossible-1904.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-voyage-impossible-1904.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-conquete-pole-1912",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "conquete-pole-1912",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-conquete-pole-1912.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-conquete-pole-1912.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-conquete-pole-1912.mp4"
+   }
+  },
+  {
+   "id": "encore-canned-applause-royaume-fees-1903",
+   "title": "Encore Canned Applause",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadFor": "royaume-fees-1903",
+   "seconds": 50,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-royaume-fees-1903.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-royaume-fees-1903.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-royaume-fees-1903.mp4"
    }
   }
  ],
