@@ -3,18 +3,18 @@
 // lives (Internet Archive, Wikimedia Commons, or YouTube for Captain Mullet).
 // The channel plays the moment the page opens, with sound when the browser allows it.
 // A browser that blocks sound until the viewer interacts gets the picture muted and a
-// small "Tap for sound" hint; their first tap, click or key anywhere turns sound on.
+// small "Tap for sound" hint; their first tap, click or key on the player turns sound on.
 // ?quiet=1 keeps it muted. TV mode (?tv=1, used by the Fire TV app) fills the screen
 // and runs on the remote. See tv.js.
 import { whatsOn, nextShows, itemsBetween, listed, lookup, musicAt, blockBounds, channelDate, GRID, TZ } from './schedule.mjs';
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.6.5';
-const RELEASED = '2026-12-05';
+const VERSION = '0.6.6';
+const RELEASED = '2026-12-05'; // v0.6.6 same day: sound from the player only, guide open
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
-const PX_PER_MIN = 40;
+const PX_PER_MIN = 8; // the guide grid's scale, near the riahstudio.com magazine's (v0.6.6)
 const LIST_PAGE = 12;
 const DRIFT = 4;           // seconds off the clock before we seek back into sync
 const STUCK = 20;          // seconds without progress before trying another copy
@@ -364,7 +364,7 @@ function setSound(on) {
   const hint = $('sound-hint'), hide = soundOn || !soundHeld || !wantSound;
   if (hide && document.activeElement === hint) b.focus(); // keep keyboard focus on the player controls
   hint.hidden = hide;
-  setText($('sound-status'), hide ? '' : `Sound is off until you ${document.body.classList.contains('tv') ? 'press a button' : 'tap or press a key'}.`);
+  setText($('sound-status'), hide ? '' : `Sound is off until you ${document.body.classList.contains('tv') ? 'press a button' : 'tap the picture'}.`);
   document.dispatchEvent(new CustomEvent('riahtv:sound', { detail: soundOn }));
   applySound();
 }
@@ -390,11 +390,15 @@ function toggleSound() {
 }
 $('sound').addEventListener('click', toggleSound);
 
-// The first tap, click or key anywhere turns sound on, unless the viewer pressed Mute.
+// The first tap, click or key on the player turns sound on, unless the viewer pressed Mute.
+// Only the player: a click anywhere else on the page never starts sound (Captain,
+// 2026-12-05: "shouldn't start when I click on anything on the site. It should just be the
+// player"). In TV mode the whole screen is the player.
 // Only inside a real interaction: unmuting outside one makes the browser stop the video.
 let autoSoundAt = -1e9;    // when that last happened, so the same click doesn't also pause
 function soundOnFirstTouch(e) {
   if (!wantSound || soundOn || !lib) return;
+  if (!document.body.classList.contains('tv') && !(e.target instanceof Element && e.target.closest('#player'))) return;
   if (navigator.userActivation) { if (!navigator.userActivation.isActive) return; }
   else if (e.type === 'pointerdown' && e.pointerType !== 'mouse') return; // a finger going down isn't a go-ahead yet; touchend is
   if (e.target instanceof Element && e.target.closest('#sound, #tv-sound')) return; // those buttons do it themselves
@@ -740,6 +744,7 @@ function renderNext() {
   for (const it of nextShows(lib, t, 5)) {
     const p = lookup(lib, it.id);
     const li = el('li');
+    if (it.kind === 'special') li.className = 'ours';
     li.append(el('span', 't', clock(it.start)));
     const what = el('span', 'what');
     what.append(el('strong', '', p.title), el('span', '', [p.year, runtime(p.seconds)].filter(Boolean).join(' · ')));
@@ -761,19 +766,18 @@ function renderGuide() {
   const t = viewNow();
   const from = t, to = t + GUIDE_HOURS * 3600;
   const progs = itemsBetween(lib, from, to).filter(listed);
-  const d0 = channelDate(from);
-  const blocks = [...blockBounds(d0), ...blockBounds(addDays(d0, 1))].filter((b) => b.endEpoch > from && b.startEpoch < to);
   const tzName = new Intl.DateTimeFormat([], { timeZoneName: 'short' }).formatToParts(new Date()).find((x) => x.type === 'timeZoneName')?.value || '';
   setText($('guide-note'), `Next ${GUIDE_HOURS} hours · ${tzName}`);
 
-  // Phones: a list grouped by block.
+  // Phones: a list grouped by block, each block's name on its own row.
   const ol = $('guide-list');
   ol.replaceChildren();
   let lastBlock = null;
   for (const it of progs.slice(0, listLimit)) {
     const p = lookup(lib, it.id);
+    if (it.block !== lastBlock) { ol.append(el('li', 'block-name', blockName(it.block))); lastBlock = it.block; }
     const li = el('li');
-    if (it.block !== lastBlock) { li.className = 'block-start'; li.append(el('span', 'block-name', blockName(it.block))); lastBlock = it.block; }
+    if (it.kind === 'special') li.classList.add('ours');
     if (it.start <= t && t < it.end) li.classList.add('is-now');
     li.append(el('span', 't', clock(it.start)));
     const what = el('span', 'what');
@@ -785,39 +789,46 @@ function renderGuide() {
   more.hidden = progs.length <= listLimit;
   more.textContent = `Show more (${progs.length - listLimit} left)`;
 
-  // Desktop: a timeline that scrolls sideways.
+  // Desktop: a timeline that scrolls sideways. Like the magazine's guide it opens on the half hour at
+  // least ten minutes back, so the now line sits inside the grid and what already aired shows dimmed.
   const tl = $('timeline');
+  const tlFrom = Math.floor((t - 600) / 1800) * 1800;
+  const tlProgs = itemsBetween(lib, tlFrom, to).filter(listed);
+  const tlBlocks = [...blockBounds(channelDate(tlFrom)), ...blockBounds(addDays(channelDate(tlFrom), 1))].filter((b) => b.endEpoch > tlFrom && b.startEpoch < to);
   const scroll = tl.scrollLeft;
   tl.replaceChildren();
   const inner = el('div', 'tl-inner');
-  const x = (epoch) => Math.max(0, ((epoch - from) / 60) * PX_PER_MIN);
-  inner.style.width = `${GUIDE_HOURS * 60 * PX_PER_MIN}px`;
-  for (let tk = Math.ceil(from / 1800) * 1800; tk < to; tk += 1800) {
+  const x = (epoch) => Math.max(0, ((epoch - tlFrom) / 60) * PX_PER_MIN);
+  inner.style.width = `${x(to)}px`;
+  for (let tk = tlFrom; tk < to; tk += 1800) {
     const tick = el('div', 'tl-tick', clock(tk));
     tick.style.left = `${x(tk)}px`;
     inner.append(tick);
   }
-  for (const b of blocks) {
+  for (const b of tlBlocks) {
     const e = el('div', 'tl-block', b.name);
     e.style.left = `${x(b.startEpoch)}px`;
     e.style.width = `${x(Math.min(b.endEpoch, to)) - x(b.startEpoch)}px`;
     inner.append(e);
   }
-  for (const it of progs) {
+  for (const it of tlProgs) {
     const p = lookup(lib, it.id);
     const left = x(it.start), width = x(Math.min(it.end, to)) - left;
     const e = el('div', 'tl-prog');
     e.style.left = `${left}px`;
-    e.style.width = `${Math.max(2, width - 2)}px`;
+    e.style.width = `${Math.max(2, width - 4)}px`;
     const label = `${p.title}, ${clock(it.start)} to ${clock(it.end)}`;
     e.title = label;
-    if (width < 90) { e.classList.add('narrow'); e.setAttribute('role', 'group'); e.setAttribute('aria-label', label); }
+    if (width < 70) { e.classList.add('narrow'); e.setAttribute('role', 'group'); e.setAttribute('aria-label', label); }
+    if (it.kind === 'special') e.classList.add('ours');
     if (it.start <= t && t < it.end) e.classList.add('is-now');
-    e.append(document.createTextNode(p.title), el('small', '', `${clock(it.start)} · ${runtime(p.seconds)}`));
+    else if (it.end <= t) e.classList.add('past');
+    e.append(el('b', '', p.title), el('small', '', `${clock(it.start)} · ${runtime(p.seconds)}`));
     inner.append(e);
   }
   const line = el('div', 'tl-now');
   line.style.left = `${x(t)}px`;
+  line.dataset.t = clock(t);
   line.setAttribute('aria-hidden', 'true');
   inner.append(line);
   tl.append(inner);
