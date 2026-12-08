@@ -99,20 +99,47 @@ export const LISTED_MIN = 6 * 60;
 /** True for what the guide lists: specials, and programs of 6 minutes or more (never bumpers). */
 export const listed = (it) => it.kind === 'special' || (it.kind === 'program' && !it.bumper && it.seconds >= LISTED_MIN);
 /**
- * A drop-in (lineup.json `dropIn: { block, perWeek }`, set by tools/build-lineup.mjs) stays out of
- * every pool and airs only on its own: on `perWeek` random nights of each Monday-to-Sunday week, at
- * a random minute inside its block. "He Ghosted Me?" is the first (Captain, 2026-12-02: "add it in
- * somewhere random... maybe like at various times early in the morning or something. Maybe 3 times
- * a week for now"). Returns the epoch it starts at on this channel day, or null on its nights off.
+ * A drop-in (lineup.json `dropIn: { blocks, perWeek | perDay }`, set by tools/build-lineup.mjs from
+ * the clip registry and Captain's dials in programming.json) stays out of every pool and airs only on
+ * its own, at random minutes inside its blocks. With `perWeek` it airs on that many random nights of
+ * each Monday-to-Sunday week; with `perDay: [lo, hi]` it airs lo to hi times every channel day, spread
+ * across its blocks. "He Ghosted Me?" is the first (Captain, 2026-12-02: 3 nights a week; 2026-12-08:
+ * "once or twice a day, and in the overnight slot"). Returns the epochs it starts at in this block on
+ * this channel day, in order (empty on its days off).
  */
-export function dropInAt(p, block, dateKey) {
-  if (!p.dropIn || p.dropIn.block !== block.id) return null;
-  const n = Math.floor(Date.UTC(+dateKey.slice(0, 4), +dateKey.slice(5, 7) - 1, +dateKey.slice(8, 10)) / 86400000) + 3;
-  const nights = shuffle([0, 1, 2, 3, 4, 5, 6], rng(`${p.id}|week|${Math.floor(n / 7)}`)).slice(0, p.dropIn.perWeek);
-  if (!nights.includes(n % 7)) return null;
-  const minutes = Math.floor((block.endEpoch - block.startEpoch - p.seconds) / 60);
-  if (minutes < 0) return null;
-  return block.startEpoch + Math.floor(rng(`${p.id}|${dateKey}`)() * (minutes + 1)) * 60;
+export function dropInTimes(p, block, dateKey) {
+  const d = p.dropIn;
+  if (!d || p.shelved) return [];
+  const blocks = d.blocks || [d.block];
+  if (!blocks.includes(block.id)) return [];
+  let count;
+  if (d.perDay) {
+    const [lo, hi] = Array.isArray(d.perDay) ? d.perDay : [d.perDay, d.perDay];
+    count = lo + Math.floor(rng(`${p.id}|count|${dateKey}`)() * (hi - lo + 1));
+  } else {
+    const n = Math.floor(Date.UTC(+dateKey.slice(0, 4), +dateKey.slice(5, 7) - 1, +dateKey.slice(8, 10)) / 86400000) + 3;
+    const nights = shuffle([0, 1, 2, 3, 4, 5, 6], rng(`${p.id}|week|${Math.floor(n / 7)}`)).slice(0, d.perWeek || 0);
+    count = nights.includes(n % 7) ? 1 : 0;
+  }
+  // Each airing lands in one of its blocks; those in this block share it out in equal slices, one
+  // airing at a random minute in each, so two never come back to back.
+  const here = [];
+  for (let i = 0; i < count; i++) {
+    const b = blocks.length === 1 ? blocks[0] : blocks[Math.floor(rng(`${p.id}|${dateKey}|${i}|block`)() * blocks.length)];
+    if (b === block.id) here.push(i);
+  }
+  const slice = Math.floor((block.endEpoch - block.startEpoch) / Math.max(here.length, 1));
+  const out = [];
+  here.forEach((i, j) => {
+    // One airing may land anywhere in the block; with more, each keeps a tenth of its slice clear at both ends.
+    const edge = here.length > 1 ? Math.ceil(slice / 10) : 0;
+    const from = block.startEpoch + j * slice + edge;
+    const minutes = Math.floor((slice - 2 * edge - p.seconds) / 60);
+    if (minutes < 0) return;
+    const seed = here.length === 1 && i === 0 ? `${p.id}|${dateKey}` : `${p.id}|${dateKey}|${i}`;
+    out.push(from + Math.floor(rng(seed)() * (minutes + 1)) * 60);
+  });
+  return out;
 }
 // The Marx Brothers can air twice a day (Captain, 2026-12-01: "we can play the Marx Brothers even
 // more often"), but never twice in the same 8 hours (PROGRAMMING.md ground rules).
@@ -138,6 +165,9 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // REPEAT_GAP after it last started.
   const lastAt = day.lastAt || (day.lastAt = new Map());
   const again = new Set(lib.programs.filter((p) => p.perDay > 1).map((p) => p.id));
+  // A feature airs once a day unless it may air more (perDay). A drop-in splits its block into short
+  // stretches, and a short stretch must not pull back a feature that already aired today.
+  for (const p of lib.programs) if (p.kind === 'feature' && !(p.perDay > 1)) once.add(p.id);
   const seen = (id) => recent.includes(id) || (once.has(id) && plays.has(id))
     || (again.has(id) && lastAt.has(id) && t - lastAt.get(id) < REPEAT_GAP);
   const aired = (id) => { recent.push(id); if (recent.length > 2) recent.shift(); plays.set(id, (plays.get(id) || 0) + 1); };
@@ -193,7 +223,9 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // Shelved titles stay in the lineup for the record but have no pools, so they never air,
   // not even in the "all" block (Overnight aired Man with a Movie Camera before 2026-11-29).
   // Titles on a rest cycle (everyDays) sit out the days that aren't theirs.
-  const onAir = lib.programs.filter((p) => p.pools.length && !p.shelved && !p.dropIn && restDayOk(p, dateKey));
+  // A title Captain kept to certain blocks (onlyBlocks, from programming.json) sits out the rest.
+  const onAir = lib.programs.filter((p) => p.pools.length && !p.shelved && !p.dropIn && restDayOk(p, dateKey)
+    && (!p.onlyBlocks || p.onlyBlocks.includes(block.id)));
   const pool = block.pool === 'all' ? onAir : onAir.filter((p) => p.pools.includes(block.pool));
   const fillers = onAir.filter((p) => p.seconds <= FILLER_MAX && (block.pool === 'all' || p.pools.includes(block.pool) || p.pools.includes('shorts')));
 
@@ -233,8 +265,8 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
     }
   };
   // Drop-ins tonight: the block fills up to each one's minute, it plays, and the fill carries on.
-  const drops = lib.programs.map((p) => ({ p, at: dropInAt(p, { ...block, endEpoch: end }, dateKey) }))
-    .filter((d) => d.at !== null).sort((a, b) => a.at - b.at);
+  const drops = lib.programs.flatMap((p) => dropInTimes(p, { ...block, endEpoch: end }, dateKey).map((at) => ({ p, at })))
+    .sort((a, b) => a.at - b.at);
   for (const d of drops) {
     if (d.at > t) fill(d.at);
     if (t + d.p.seconds <= end) air(d.p);

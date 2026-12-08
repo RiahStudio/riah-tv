@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-04",
+ "built": "2026-12-08",
  "programs": [
   {
    "id": "animal-crackers",
@@ -3520,8 +3520,13 @@
    "seconds": 60,
    "pools": [],
    "dropIn": {
-    "block": "overnight",
-    "perWeek": 3
+    "blocks": [
+     "overnight"
+    ],
+    "perDay": [
+     1,
+     2
+    ]
    },
    "silent": false,
    "funny": null,
