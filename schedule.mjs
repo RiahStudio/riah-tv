@@ -121,6 +121,18 @@ export function dropInTimes(p, block, dateKey) {
     const nights = shuffle([0, 1, 2, 3, 4, 5, 6], rng(`${p.id}|week|${Math.floor(n / 7)}`)).slice(0, d.perWeek || 0);
     count = nights.includes(n % 7) ? 1 : 0;
   }
+  // A drop-in with a set time (`at`, Denver "HH:MM") airs at exactly that minute on its days, once,
+  // in whichever of its blocks holds the minute. The Up All Night Shopping bumper airs at 2:00 AM,
+  // the first thing in Overnight (Captain, 2026-12-09: "it should play at exactly 2am every day").
+  if (d.at) {
+    if (!count) return [];
+    const [h, m] = hm(d.at);
+    const [h0, m0] = hm(DAY_START);
+    const date = { y: +dateKey.slice(0, 4), mo: +dateKey.slice(5, 7), d: +dateKey.slice(8, 10) };
+    const cal = h * 60 + m < h0 * 60 + m0 ? addDays(date, 1) : date; // after midnight is the next calendar date
+    const at = zonedEpoch(cal.y, cal.mo, cal.d, h, m, TZ);
+    return at >= block.startEpoch && at + p.seconds <= block.endEpoch ? [at] : [];
+  }
   // A `between` drop-in puts each airing in a different block, in the first part of it (10% to 60%
   // in), so it still has room to wait for a show to end and two airings never bunch up.
   if (d.between) {

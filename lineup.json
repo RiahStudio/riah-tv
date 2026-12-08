@@ -3584,6 +3584,42 @@
    },
    "tier": "drop-in",
    "weight": 1
+  },
+  {
+   "id": "up-all-night-shopping",
+   "title": "Up All Night Shopping",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "short",
+   "seconds": 30,
+   "pools": [],
+   "dropIn": {
+    "blocks": [
+     "overnight"
+    ],
+    "perDay": [
+     1,
+     1
+    ],
+    "at": "02:00"
+   },
+   "silent": false,
+   "funny": null,
+   "sources": [
+    {
+     "url": "https://riahstudio.github.io/riah-tv/clips/up-all-night-shopping.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://riahstudio.github.io/riah-tv/clips/up-all-night-shopping.mp4",
+   "credit": "Up All Night Shopping by Riah Studio. Voices made with Kyutai Pocket TTS: javert (CC0), eponine and fantine from the VCTK corpus (CC BY 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://riahstudio.github.io/riah-tv/clips/up-all-night-shopping.mp4"
+   },
+   "tier": "drop-in",
+   "weight": 1
   }
  ],
  "specials": [
