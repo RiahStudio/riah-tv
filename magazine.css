@@ -223,3 +223,51 @@ aside.upnext { padding-bottom: 10px; }
   .studio-tab { min-height: 36px; padding: 0 12px; letter-spacing: .08em; }
 }
 body.tv .studio-tab, html.embed .studio-tab { display: none; }
+
+/* ---- viewer mail: "Write to the station" under Up next (Captain, 2026-12-08). Private, so it
+   reads like a letter to the station, not a chat. ---- */
+.side-col { min-width: 0; align-self: start; display: grid; gap: 18px; }
+.mailbag {
+  padding: 18px 20px 20px; border: 1px solid var(--t-line); border-top: 3px solid var(--t-gold); border-radius: 10px;
+  background: linear-gradient(180deg, var(--t-s2), var(--t-s1));
+}
+.mailbag .section-title { margin: 0; color: var(--t-cream); font: 900 28px/.95 var(--t-disp); letter-spacing: .01em; text-transform: uppercase; }
+.mb-lede { margin: 8px 0 0; color: var(--t-marble); font: italic 400 18px/1.3 var(--t-id); }
+.mb-about { margin: 16px 0 10px; color: var(--t-crack); font: 700 11px/1.4 var(--t-mono); letter-spacing: .14em; text-transform: uppercase; }
+.mb-about b { color: var(--t-gold); font-weight: 700; }
+.mb-kinds { display: flex; flex-wrap: wrap; gap: 8px; }
+.mb-kind {
+  min-height: 40px; padding: 0 14px; border: 1px solid var(--t-line); border-radius: 999px; background: rgba(244, 241, 232, .04);
+  color: var(--t-cream); font: 700 12px/1 var(--t-mono); letter-spacing: .06em; text-transform: uppercase; cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.mb-kind:hover { border-color: var(--t-gold); }
+.mb-kind[aria-pressed="true"] { background: var(--t-gold); border-color: var(--t-gold); color: var(--t-bg); }
+.mb-kind:active { transform: translateY(1px); }
+.mb-text {
+  display: block; width: 100%; margin-top: 12px; padding: 10px 12px; resize: vertical; min-height: 76px;
+  border: 1px solid var(--t-line); border-radius: 8px; background: rgba(0, 0, 0, .28);
+  color: var(--t-cream); font: 400 16px/1.4 var(--riah-font-ui);
+}
+.mb-text::placeholder { color: var(--t-crack); font-family: var(--t-id); font-style: italic; font-size: 17px; }
+.mb-text:focus-visible, .mb-kind:focus-visible, .mb-send:focus-visible, .mb-again:focus-visible { outline: 2px solid var(--t-gold); outline-offset: 2px; }
+.mb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.mb-row { display: flex; align-items: center; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+.mb-send {
+  min-height: 42px; padding: 0 22px; border: 0; border-radius: 8px; background: var(--t-crim); color: var(--t-cream);
+  font: 700 13px/1 var(--t-mono); letter-spacing: .14em; text-transform: uppercase; cursor: pointer; transition: background-color .15s ease;
+}
+.mb-send:hover:not(:disabled) { background: var(--t-hot); }
+.mb-send:disabled { background: rgba(244, 241, 232, .08); color: var(--t-crack); cursor: default; }
+.mb-status { margin: 0; flex: 1 1 140px; color: var(--t-marble); font: italic 400 16px/1.3 var(--t-id); }
+.mb-done { margin-top: 16px; }
+.mb-thanks { margin: 0; color: var(--t-cream); font: 800 23px/1.05 var(--t-disp); letter-spacing: .02em; text-transform: uppercase; }
+.mb-again {
+  margin-top: 10px; min-height: 40px; padding: 0; border: 0; background: none; color: var(--t-gold); cursor: pointer;
+  font: 700 12px/1 var(--t-mono); letter-spacing: .14em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 4px;
+}
+@media (max-width: 600px) {
+  .mailbag { padding: 14px 14px 16px; }
+  .mailbag .section-title { font-size: 26px; }
+}
+body.tv .mailbag, html.embed .mailbag { display: none; }

@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="style.css?v=0.6.7.1">
   <link rel="stylesheet" href="tv.css">
   <link rel="stylesheet" href="brand.css?v=0.6.7.1">
-  <link rel="stylesheet" href="magazine.css?v=0.6.7.1">
+  <link rel="stylesheet" href="magazine.css?v=0.6.7.2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to the channel</a>
@@ -109,10 +109,40 @@
         <p class="ticker" id="ticker">Now on Riah TV</p>
       </section>
 
-      <aside class="upnext" id="upnext" aria-labelledby="upnext-h">
-        <h2 class="section-title" id="upnext-h">Up next</h2>
-        <ol class="next-list" id="next-list"></ol>
-      </aside>
+      <div class="side-col">
+        <aside class="upnext" id="upnext" aria-labelledby="upnext-h">
+          <h2 class="section-title" id="upnext-h">Up next</h2>
+          <ol class="next-list" id="next-list"></ol>
+        </aside>
+
+        <!-- Viewer mail (Captain, 2026-12-08: "if someone wants to complain about a show being on too
+             often or say 'good job' or something, I want all of that going"). Private on purpose: it
+             goes only to the studio (/api/tv-mail), so there's no public chat to moderate. -->
+        <section class="mailbag" id="mailbag" aria-labelledby="mailbag-h">
+          <h2 class="section-title" id="mailbag-h">Write to the station</h2>
+          <p class="mb-lede">On too much? Can't get enough? Tell us. It comes straight to the studio, and only we read it.</p>
+          <form class="mb-form" id="mb-form" novalidate>
+            <p class="mb-about">About <b id="mb-show">what's on now</b></p>
+            <div class="mb-kinds" role="group" aria-label="What do you want to tell us?">
+              <button class="mb-kind" type="button" data-kind="too-often" aria-pressed="false">On too much</button>
+              <button class="mb-kind" type="button" data-kind="more" aria-pressed="false">More like this</button>
+              <button class="mb-kind" type="button" data-kind="loved" aria-pressed="false">Loved it</button>
+              <button class="mb-kind" type="button" data-kind="other" aria-pressed="false">Something else</button>
+            </div>
+            <label class="sr" for="mb-text">Your note</label>
+            <textarea class="mb-text" id="mb-text" maxlength="1000" rows="3" placeholder="Anything to add? (optional)"></textarea>
+            <input class="mb-hp" id="mb-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="mb-row">
+              <button class="mb-send" id="mb-send" type="submit" disabled>Send</button>
+              <p class="mb-status" id="mb-status" role="status"></p>
+            </div>
+          </form>
+          <div class="mb-done" id="mb-done" hidden>
+            <p class="mb-thanks">Got it. Thanks for watching.</p>
+            <button class="mb-again" id="mb-again" type="button">Write another</button>
+          </div>
+        </section>
+      </div>
     </main>
 
     <!-- The guide is always open, laid out like the Riah TV pages of the riahstudio.com magazine
@@ -196,6 +226,59 @@
       if (t && t.textContent) tick.textContent = "Now \u00b7 " + t.textContent.trim() +
         (nt && nw ? "   \u2022   Next \u00b7 " + nt.textContent.trim() + " \u00b7 " + nw.textContent.trim() : "");
     }, 4000);
+  })();
+  </script>
+  <script>
+  // Viewer mail: one note to the studio, about the show on now. riahstudio.com serves /tv, so the
+  // mailbox is same-origin. TV mode and the homepage embed hide the box (magazine.css).
+  (() => {
+    const box = document.getElementById("mailbag");
+    if (!box) return;
+    const form = document.getElementById("mb-form"), text = document.getElementById("mb-text");
+    const send = document.getElementById("mb-send"), status = document.getElementById("mb-status");
+    const show = document.getElementById("mb-show"), done = document.getElementById("mb-done");
+    const kinds = [...box.querySelectorAll(".mb-kind")];
+    const nowTitle = () => (document.getElementById("now-title")?.textContent || "").trim();
+    const newId = () => (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10));
+    let kind = "", id = newId(), about = "", busy = false;
+
+    const ready = () => { send.disabled = busy || !kind || (kind === "other" && !text.value.trim()); };
+    const showNow = () => { const t = nowTitle(); if (t && !/^Tuning in/.test(t)) { about = t; show.textContent = t; } };
+    showNow(); setInterval(() => { if (!kind) showNow(); }, 5000);
+
+    kinds.forEach((b) => b.addEventListener("click", () => {
+      kind = b.dataset.kind;
+      kinds.forEach((k) => k.setAttribute("aria-pressed", String(k === b)));
+      text.placeholder = kind === "other" ? "What's on your mind?" : "Anything to add? (optional)";
+      if (kind === "other") text.focus();
+      status.textContent = ""; ready();
+    }));
+    text.addEventListener("input", ready);
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      ready(); if (send.disabled) return;
+      busy = true; ready(); status.textContent = "Sending…";
+      try {
+        const r = await fetch("/api/tv-mail", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id, kind, message: text.value.trim().slice(0, 1000), show: { title: about.slice(0, 160) },
+            at: new Date().toISOString(), website: document.getElementById("mb-hp").value }),
+        });
+        if (!r.ok) throw new Error(r.status === 429 ? "busy" : "http");
+        form.hidden = true; done.hidden = false; status.textContent = "";
+        document.getElementById("mb-again").focus();
+      } catch (err) {
+        status.textContent = err.message === "busy" ? "That's a lot of mail at once. Try again in a few minutes." : "That didn't go through. Try again in a minute.";
+      } finally { busy = false; ready(); }
+    });
+
+    document.getElementById("mb-again").addEventListener("click", () => {
+      kind = ""; id = newId(); text.value = ""; text.placeholder = "Anything to add? (optional)";
+      kinds.forEach((k) => k.setAttribute("aria-pressed", "false"));
+      done.hidden = true; form.hidden = false; showNow(); ready(); kinds[0].focus();
+    });
   })();
   </script>
 </body>
