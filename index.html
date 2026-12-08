@@ -26,10 +26,10 @@
   <link rel="apple-touch-icon" href="riah-video-128.png">
   <link rel="preload" href="fonts/archivo-black-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=0.6.7">
+  <link rel="stylesheet" href="style.css?v=0.6.7.1">
   <link rel="stylesheet" href="tv.css">
-  <link rel="stylesheet" href="brand.css?v=0.6.7">
-  <link rel="stylesheet" href="magazine.css?v=0.6.7">
+  <link rel="stylesheet" href="brand.css?v=0.6.7.1">
+  <link rel="stylesheet" href="magazine.css?v=0.6.7.1">
 </head>
 <body>
   <a class="skip" href="#main">Skip to the channel</a>
@@ -86,7 +86,12 @@
         </div>
 
         <article class="now" id="now">
-          <p class="now-eyebrow" id="now-eyebrow">Now on Riah TV</p>
+          <!-- The way back to the studio sits up here, in the first view on every screen (Captain,
+               2026-12-08: "a somewhat prominent link back to the studio"). The footer keeps its own. -->
+          <div class="now-top">
+            <p class="now-eyebrow" id="now-eyebrow">Now on Riah TV</p>
+            <a class="studio-tab" href="https://riahstudio.com/">&#8592; Riah Studio</a>
+          </div>
           <div aria-live="polite" aria-atomic="true">
             <h1 class="now-title" id="now-title">Tuning in&hellip;</h1>
           </div>

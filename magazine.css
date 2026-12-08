@@ -201,3 +201,25 @@ aside.upnext { padding-bottom: 10px; }
   .foot-map > div:last-child { grid-column: 1 / -1; }
 }
 
+
+/* ---- the way back to the studio (Captain, 2026-12-08: "a somewhat prominent link back to the
+   studio"). A gold pill on the Now card's top line, so it's in the first view on desktop and
+   phone. TV mode and the homepage embed hide the Now card, and this with it. ---- */
+.now-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.now-top .now-eyebrow { flex: 1 1 auto; min-width: 0; }
+.studio-tab {
+  flex: none; display: inline-flex; align-items: center; min-height: 38px; padding: 0 16px;
+  border: 1px solid var(--t-gold); border-radius: 999px; background: rgba(200, 155, 60, .1);
+  color: var(--t-cream); text-decoration: none; white-space: nowrap;
+  font: 700 12px/1 var(--t-mono); letter-spacing: .14em; text-transform: uppercase;
+  transition: background-color .15s ease, color .15s ease;
+}
+.studio-tab:hover { background: var(--t-gold); color: var(--t-bg); }
+.studio-tab:active { transform: translateY(1px); }
+.studio-tab:focus-visible { outline: 2px solid var(--t-gold); outline-offset: 3px; }
+@media (max-width: 600px) {
+  .now-top { gap: 10px; }
+  .now-top .now-eyebrow { letter-spacing: .12em; }
+  .studio-tab { min-height: 36px; padding: 0 12px; letter-spacing: .08em; }
+}
+body.tv .studio-tab, html.embed .studio-tab { display: none; }
