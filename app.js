@@ -10,8 +10,8 @@ import { whatsOn, nextShows, itemsBetween, listed, lookup, musicAt, blockBounds,
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.6.8';
-const RELEASED = '2026-12-08'; // v0.6.8: He Ghosted Me? airs once or twice a night, 2 to 6 AM (Captain’s call); programming desk dials
+const VERSION = '0.6.9';
+const RELEASED = '2026-12-08'; // v0.6.9: He Ghosted Me? back to 3 nights a week, overnight (Captain’s call)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

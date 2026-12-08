@@ -3523,10 +3523,7 @@
     "blocks": [
      "overnight"
     ],
-    "perDay": [
-     1,
-     2
-    ]
+    "perWeek": 3
    },
    "silent": false,
    "funny": null,
