@@ -10,8 +10,8 @@ import { whatsOn, nextShows, itemsBetween, listed, lookup, musicAt, blockBounds,
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.6.12';
-const RELEASED = '2026-12-08'; // v0.6.12: Up All Night Shopping (the 30 s bumper, ending J) on the air at exactly 2:00 AM Mountain every night, the first thing in Overnight; drop-ins
+const VERSION = '0.6.13';
+const RELEASED = '2026-12-08'; // v0.6.13: Stream files for Up All Night Shopping and Forecast Everywhere are made, so the stream link plays them in their slots instead of the standby
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
