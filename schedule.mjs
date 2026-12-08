@@ -121,6 +121,16 @@ export function dropInTimes(p, block, dateKey) {
     const nights = shuffle([0, 1, 2, 3, 4, 5, 6], rng(`${p.id}|week|${Math.floor(n / 7)}`)).slice(0, d.perWeek || 0);
     count = nights.includes(n % 7) ? 1 : 0;
   }
+  // A `between` drop-in puts each airing in a different block, in the first part of it (10% to 60%
+  // in), so it still has room to wait for a show to end and two airings never bunch up.
+  if (d.between) {
+    const picked = shuffle([...blocks], rng(`${p.id}|${dateKey}|blocks`)).slice(0, count);
+    if (!picked.includes(block.id)) return [];
+    const len = block.endEpoch - block.startEpoch;
+    const minutes = Math.floor((len * 0.5 - p.seconds) / 60);
+    if (minutes < 0) return [];
+    return [block.startEpoch + Math.ceil(len / 10) + Math.floor(rng(`${p.id}|${dateKey}|${block.id}|at`)() * (minutes + 1)) * 60];
+  }
   // Each airing lands in one of its blocks; those in this block share it out in equal slices, one
   // airing at a random minute in each, so two never come back to back.
   const here = [];
@@ -146,6 +156,8 @@ export function dropInTimes(p, block, dateKey) {
 const REPEAT_GAP = 8 * 60 * 60; // seconds, like every epoch here
 // Encore Canned Applause never plays twice inside an hour, so the random draw can't stack them up.
 export const LEAD_GAP = 60 * 60;
+// A `between` drop-in never airs twice inside an hour.
+export const DROP_GAP = 60 * 60;
 
 /**
  * Fills [start, end) from the block's pool. `day` is shared across the day's
@@ -248,9 +260,10 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   let features = 0;
   let lastFeatureEnd = -Infinity;
   // Fills [t, stop) as one stretch; the block's feature count carries across stretches.
-  const fill = (stop) => {
+  // With `after`, it stops at the first show boundary at or past that time (a `between` drop-in).
+  const fill = (stop, after = Infinity) => {
     until = stop;
-    while (until - t > 0) {
+    while (until - t > 0 && t < after) {
       const ok = pool.filter(fits);
       if (!ok.length) { fillGap(until - t); break; }
       // Anchor the block with its features, spaced at least half an hour apart.
@@ -267,10 +280,20 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // Drop-ins tonight: the block fills up to each one's minute, it plays, and the fill carries on.
   const drops = lib.programs.flatMap((p) => dropInTimes(p, { ...block, endEpoch: end }, dateKey).map((at) => ({ p, at })))
     .sort((a, b) => a.at - b.at);
-  for (const d of drops) {
-    if (d.at > t) fill(d.at);
+  // A `between` drop-in (Forecast Everywhere, Captain 2026-12-09: "randomly between shows") doesn't
+  // cut the block at its minute: the block fills as usual and it plays when the show running at its
+  // minute ends, so features keep their :00 and :30 starts. It never comes back within an hour
+  // (across blocks too), and it never pushes a fixed drop-in (He Ghosted Me?) off its minute.
+  drops.forEach((d, i) => {
+    if (d.p.dropIn.between) {
+      const after = Math.max(d.at, (day.dropAt?.get(d.p.id) ?? -Infinity) + DROP_GAP);
+      const fixed = drops.slice(i + 1).find((x) => !x.p.dropIn.between)?.at ?? end;
+      if (after > t) fill(Math.min(end, fixed) - d.p.seconds, after);
+      if (t + d.p.seconds > Math.min(end, fixed)) return;
+      (day.dropAt || (day.dropAt = new Map())).set(d.p.id, t);
+    } else if (d.at > t) fill(d.at);
     if (t + d.p.seconds <= end) air(d.p);
-  }
+  });
   fill(end);
   return items;
 }
