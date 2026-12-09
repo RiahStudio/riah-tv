@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-08",
+ "built": "2026-12-09",
  "programs": [
   {
    "id": "animal-crackers",
@@ -31,7 +31,16 @@
    },
    "tier": "marx",
    "weight": 4,
-   "perDay": 2
+   "perDay": 2,
+   "breakPoints": [
+    810,
+    1480,
+    2340,
+    2960,
+    3610,
+    4330,
+    5080
+   ]
   },
   {
    "id": "cocoanuts",
@@ -62,7 +71,15 @@
    },
    "tier": "marx",
    "weight": 4,
-   "perDay": 2
+   "perDay": 2,
+   "breakPoints": [
+    870,
+    1490,
+    2390,
+    3200,
+    4000,
+    4820
+   ]
   },
   {
    "id": "gold-rush",
@@ -92,7 +109,15 @@
     "proof": "https://archive.org/details/the-gold-rush-film-1925"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    750,
+    1510,
+    2230,
+    2950,
+    3730,
+    4430
+   ]
   },
   {
    "id": "adventurer",
@@ -147,7 +172,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Adventurer_(1917).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    680
+   ]
   },
   {
    "id": "cure",
@@ -202,7 +230,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Cure_(1917).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    780
+   ]
   },
   {
    "id": "one-am",
@@ -251,7 +282,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:One_A.M._(1916).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    750
+   ]
   },
   {
    "id": "easy-street",
@@ -300,7 +334,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Easy_Street_(1917).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    770
+   ]
   },
   {
    "id": "immigrant",
@@ -349,7 +386,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Immigrant_(1917).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    680
+   ]
   },
   {
    "id": "rink",
@@ -398,7 +438,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Rink_(1916).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    630
+   ]
   },
   {
    "id": "floorwalker",
@@ -447,7 +490,11 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Floorwalker_(1916)_by_Charlie_Chaplin.webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    670,
+    1210
+   ]
   },
   {
    "id": "fireman",
@@ -496,7 +543,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Fireman_(1916)_by_Charlie_Chaplin.webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    770
+   ]
   },
   {
    "id": "count",
@@ -539,7 +589,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Count_(1916)_by_Charlie_Chaplin.webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    650
+   ]
   },
   {
    "id": "bank",
@@ -588,7 +641,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Bank_(Charlie_Chaplin,_1915).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    780
+   ]
   },
   {
    "id": "champion",
@@ -637,7 +693,11 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Champion_(1915).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    630,
+    1290
+   ]
   },
   {
    "id": "pay-day",
@@ -680,7 +740,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Pay_Day_(1922)_by_Charlie_Chaplin.webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    650
+   ]
   },
   {
    "id": "police",
@@ -729,7 +792,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Police_(Charlie_Chaplin,_1916).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    830
+   ]
   },
   {
    "id": "shanghaied",
@@ -778,7 +844,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Shanghaied_(Charlie_Chaplin,_1915).webm"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    850
+   ]
   },
   {
    "id": "general",
@@ -826,7 +895,14 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_General_(1926).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    660,
+    1500,
+    2280,
+    3140,
+    3820
+   ]
   },
   {
    "id": "sherlock-jr",
@@ -880,7 +956,12 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr._(1924).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    630,
+    1350,
+    2020
+   ]
   },
   {
    "id": "our-hospitality",
@@ -922,7 +1003,14 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Our_Hospitality_(1923)_by_Buster_Keaton_and_John_G._Blystone.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    680,
+    1580,
+    2300,
+    3030,
+    3720
+   ]
   },
   {
    "id": "cameraman",
@@ -970,7 +1058,13 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Cameraman_(1928).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    830,
+    1600,
+    2530,
+    3360
+   ]
   },
   {
    "id": "go-west",
@@ -1018,7 +1112,13 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Go_West_(1925).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    770,
+    1530,
+    2410,
+    3320
+   ]
   },
   {
    "id": "battling-butler",
@@ -1066,7 +1166,14 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Battling_Butler_(1926).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    750,
+    1520,
+    2310,
+    3020,
+    3800
+   ]
   },
   {
    "id": "steamboat-bill-jr",
@@ -1114,7 +1221,14 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Steamboat_Bill_Jr._(1928)_by_Charles_Riesner.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    780,
+    1410,
+    2130,
+    2790,
+    3520
+   ]
   },
   {
    "id": "boat",
@@ -1163,7 +1277,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Boat_(1921)_by_Buster_Keaton_and_Edward_F._Cline.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    870
+   ]
   },
   {
    "id": "blacksmith",
@@ -1212,7 +1329,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Blacksmith_(Buster_Keaton_and_Malcolm_St._Clair,_1922).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    670
+   ]
   },
   {
    "id": "day-dreams",
@@ -1261,7 +1381,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Day_Dreams_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    690
+   ]
   },
   {
    "id": "my-wifes-relations",
@@ -1310,7 +1433,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:My_Wife%27s_Relations_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    900
+   ]
   },
   {
    "id": "balloonatic",
@@ -1359,7 +1485,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Balloonatic_(Edward_F._Cline_and_Buster_Keaton,_1923).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    880
+   ]
   },
   {
    "id": "love-nest",
@@ -1408,7 +1537,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Love_Nest_(1923).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    680
+   ]
   },
   {
    "id": "high-sign",
@@ -1457,7 +1589,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_High_Sign_(Edward_F._Cline_and_Buster_Keaton,_1921).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    590
+   ]
   },
   {
    "id": "convict-13",
@@ -1506,7 +1641,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Convict_13_(Edward_F._Cline_and_Buster_Keaton,_1920).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    640
+   ]
   },
   {
    "id": "goat",
@@ -1555,7 +1693,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Goat_(1921)_by_Buster_Keaton_and_Malcolm_St._Clair.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    680
+   ]
   },
   {
    "id": "butcher-boy",
@@ -1604,7 +1745,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Butcher_Boy_(1917)_by_Roscoe_Arbuckle.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    730
+   ]
   },
   {
    "id": "cook",
@@ -1653,7 +1797,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Cook_(1918)_by_Roscoe_Arbuckle.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    600
+   ]
   },
   {
    "id": "garage",
@@ -1702,7 +1849,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Garage_(1920).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    660
+   ]
   },
   {
    "id": "one-week",
@@ -1751,7 +1901,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:One_Week_(1920)_by_Eddie_Cline_and_Buster_Keaton.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    740
+   ]
   },
   {
    "id": "cops",
@@ -1806,7 +1959,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Cops_(1922).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    490
+   ]
   },
   {
    "id": "scarecrow",
@@ -1861,7 +2017,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Scarecrow_(1920).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    530
+   ]
   },
   {
    "id": "electric-house",
@@ -1910,7 +2069,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Electric_House_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    670
+   ]
   },
   {
    "id": "neighbors",
@@ -1965,7 +2127,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Neighbors_(1920).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    480
+   ]
   },
   {
    "id": "safety-last",
@@ -2013,7 +2178,14 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Safety_Last!_(1923)_by_Fred_C._Newmeyer.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    720,
+    1570,
+    2190,
+    2880,
+    3690
+   ]
   },
   {
    "id": "kid-brother",
@@ -2061,7 +2233,14 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Kid_Brother_(1927).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    900,
+    1530,
+    2420,
+    3270,
+    4100
+   ]
   },
   {
    "id": "freshman",
@@ -2109,7 +2288,14 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Freshman.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    720,
+    1570,
+    2290,
+    3010,
+    3810
+   ]
   },
   {
    "id": "girl-shy",
@@ -2151,7 +2337,15 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Girl_Shy_(1924).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    830,
+    1620,
+    2280,
+    3060,
+    3740,
+    4570
+   ]
   },
   {
    "id": "speedy",
@@ -2193,7 +2387,15 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Speedy_(1928).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    680,
+    1480,
+    2280,
+    2900,
+    3580,
+    4420
+   ]
   },
   {
    "id": "never-weaken",
@@ -2242,7 +2444,11 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Never_Weaken_(1921).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    540,
+    1150
+   ]
   },
   {
    "id": "high-and-dizzy",
@@ -2273,7 +2479,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:High_and_Dizzy_(1920).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    760
+   ]
   },
   {
    "id": "now-or-never",
@@ -2322,7 +2531,11 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Now_or_Never_(1921).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    620,
+    1400
+   ]
   },
   {
    "id": "i-do",
@@ -2365,7 +2578,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:I_Do_(1921).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    810
+   ]
   },
   {
    "id": "hog-wild",
@@ -2396,7 +2612,10 @@
     "proof": "https://archive.org/details/hog-wild_1930"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "breakPoints": [
+    600
+   ]
   },
   {
    "id": "perfect-day",
@@ -2427,7 +2646,10 @@
     "proof": "https://archive.org/details/perfect-day_1929"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "breakPoints": [
+    660
+   ]
   },
   {
    "id": "brats",
@@ -2458,7 +2680,10 @@
     "proof": "https://archive.org/details/brats_1930"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "breakPoints": [
+    580
+   ]
   },
   {
    "id": "putting-pants-on-philip",
@@ -2507,7 +2732,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Putting_Pants_on_Phillip_(1927)_-_16mm_-_Flat_-_Silent_-_UHD.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    650
+   ]
   },
   {
    "id": "second-hundred-years",
@@ -2550,7 +2778,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Second_Hundred_Years_(1927).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    730
+   ]
   },
   {
    "id": "do-detectives-think",
@@ -2593,7 +2824,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Do_Detectives_Think_(1927).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    790
+   ]
   },
   {
    "id": "trolley-troubles",
@@ -3363,7 +3597,10 @@
    "tier": "silent",
    "weight": 1,
    "everyDays": 4,
-   "restDay": 1
+   "restDay": 1,
+   "breakPoints": [
+    570
+   ]
   },
   {
    "id": "conquete-pole-1912",
@@ -3461,7 +3698,10 @@
    "tier": "silent",
    "weight": 1,
    "everyDays": 4,
-   "restDay": 3
+   "restDay": 3,
+   "breakPoints": [
+    470
+   ]
   },
   {
    "id": "lost-world-1925",
@@ -3509,7 +3749,16 @@
     "proof": "https://commons.wikimedia.org/wiki/File:The_Lost_World_(1925).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    850,
+    1430,
+    2280,
+    3180,
+    3850,
+    4720,
+    5400
+   ]
   },
   {
    "id": "he-ghosted-me",
@@ -3565,7 +3814,8 @@
      3,
      3
     ],
-    "between": true
+    "between": true,
+    "inBreaks": true
    },
    "silent": false,
    "funny": null,

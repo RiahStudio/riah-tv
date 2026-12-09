@@ -97,7 +97,55 @@ const FILLER_MAX = 8 * 60; // shorts this long or less can pad a gap
 // anything under 6 minutes on the schedule").
 export const LISTED_MIN = 6 * 60;
 /** True for what the guide lists: specials, and programs of 6 minutes or more (never bumpers). */
-export const listed = (it) => it.kind === 'special' || (it.kind === 'program' && !it.bumper && it.seconds >= LISTED_MIN);
+export const listed = (it) => it.kind === 'special' || (it.kind === 'program' && !it.bumper && !it.show && (!it.parts || it.folded) && it.seconds >= LISTED_MIN);
+
+// ---------- breaks: show, break, show (../PLAYLIST.md) ----------
+// A title with break points (lineup.json `breaks`, seconds into the film on 10-second marks, found by
+// tools/find-breaks.mjs) airs as segments with a break ("pod") between them, like a real playout
+// playlist (Captain, 2026-12-09: "it goes chunk of show, promos and commercials, chunk of show").
+// Each segment is a program item with `from` (where in the film it starts), `part`/`parts`, and the
+// airing's `airStart`/`airEnd`. Each pod item carries `show` (the title coming back), `brk` (which
+// break), `airStart`/`airEnd` and `resume` (when the show comes back). A title without break points
+// airs whole, as before.
+// A break runs 60 to 90 seconds, in 10-second steps: short, because until there are sponsor spots it's
+// mostly "coming up" cards, and five cards in a row reads as filler, not a break.
+export const POD_MIN = 60;
+export const POD_MAX = 90;
+const POD_CARDS = 3;             // at most three "coming up" cards in a break, each a different show
+
+/** A title's break points that can be used: inside the film, on 10-second marks, in order. */
+export function breaksOf(p) {
+  if (!Array.isArray(p?.breaks)) return [];
+  return p.breaks.filter((b) => Number.isInteger(b) && b % 10 === 0 && b > 0 && b < p.seconds).sort((a, b) => a - b);
+}
+/** How long break k (1, 2 ...) of this airing (the title's n-th today, from 0) runs. Depends on nothing else. */
+export function podSeconds(p, dateKey, n, k) {
+  const steps = (POD_MAX - POD_MIN) / 10 + 1;
+  return POD_MIN + 10 * Math.floor(rng(`pod|${dateKey}|${p.id}|${n}|${k}`)() * steps);
+}
+/** A title's air time: the film plus its breaks. The block fill uses this. */
+export function airSeconds(p, dateKey, n = 0) {
+  return p.seconds + breaksOf(p).reduce((sum, _, i) => sum + podSeconds(p, dateKey, n, i + 1), 0);
+}
+/**
+ * Folds each airing back into one show: its segments and breaks become one program item from the
+ * start of part 1 to the end of the last part (`folded: true`). Everything else passes through. Every
+ * outlet that lists shows (guides, up next, feeds) reads the schedule through this.
+ */
+export function foldAirings(items) {
+  const out = [];
+  const seen = new Set();
+  for (const it of items) {
+    if (it.airStart == null) { out.push(it); continue; }
+    const id = it.show || it.id;
+    const key = `${id}|${it.airStart}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({ kind: 'program', id, start: it.airStart, end: it.airEnd, seconds: it.airEnd - it.airStart, block: it.block,
+      airStart: it.airStart, airEnd: it.airEnd, parts: it.parts, folded: true });
+  }
+  return out;
+}
 /**
  * A drop-in (lineup.json `dropIn: { blocks, perWeek | perDay }`, set by tools/build-lineup.mjs from
  * the clip registry and Captain's dials in programming.json) stays out of every pool and airs only on
@@ -216,6 +264,39 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
     const li = drawn(p);
     return li?.leadFor ? Math.max(li.seconds, CARD) : CARD + (li?.seconds || 0);
   };
+  // A title's air time today: the film plus its breaks (the same answer the airing below gives).
+  const airTime = (p) => airSeconds(p, dateKey, plays.get(p.id) || 0);
+  // One break: a promo whose minute has come (Forecast Everywhere, held for a break by the drop-in
+  // loop below as day.promoWant), then "coming up" cards for shows later today (buildDay fills in
+  // which shows) for the rest of the break's fixed length.
+  const pushPod = (p, n, k, tag) => {
+    const len = podSeconds(p, dateKey, n, k);
+    const pod = { ...tag, brk: k, resume: t + len };
+    let left = len;
+    for (const [id, w] of day.promoWant || []) {
+      if (w.taken || t < w.at || w.p.seconds + CARD > left) continue;
+      w.taken = true;
+      (day.dropAt || (day.dropAt = new Map())).set(id, t);
+      push('program', w.p.seconds, { id, bumper: true, promo: true, ...pod });
+      left -= w.p.seconds;
+    }
+    // The rest of the break is split evenly over up to POD_CARDS cards of at least CARD seconds.
+    const cards = Math.max(1, Math.min(POD_CARDS, Math.floor(left / CARD)));
+    const each = Math.floor(left / cards);
+    for (let j = 0; j < cards; j++) push('card', j < cards - 1 ? each : left - each * (cards - 1), { next: null, later: true, ...pod });
+  };
+  // The film itself: whole, or part, break, part ... when it has break points.
+  const pushFilm = (p) => {
+    const bs = breaksOf(p);
+    if (!bs.length) { push('program', p.seconds, { id: p.id }); return; }
+    const n = plays.get(p.id) || 0;
+    const tag = { airStart: t, airEnd: t + airSeconds(p, dateKey, n), parts: bs.length + 1 };
+    const cuts = [0, ...bs, p.seconds];
+    for (let k = 0; k < tag.parts; k++) {
+      push('program', cuts[k + 1] - cuts[k], { id: p.id, from: cuts[k], part: k + 1, ...tag });
+      if (k < tag.parts - 1) pushPod(p, n, k + 1, { show: p.id, ...tag });
+    }
+  };
   const air = (p) => {
     lastAt.set(p.id, t);
     const intro = introFor(lib, p.id);
@@ -224,7 +305,7 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
     if (encore) { push('program', li.seconds, { id: li.id, bumper: true }); day.leadAt = t; }
     if (intro) push('program', intro.seconds, { id: intro.id, bumper: true });
     else if (p.seconds >= LISTED_MIN && !(encore && li.leadFor)) push('card', CARD, { next: p.id });
-    push('program', p.seconds, { id: p.id });
+    pushFilm(p);
     aired(p.id);
   };
 
@@ -257,7 +338,7 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   const fillGap = (gap) => {
     const stop = t + gap;
     for (;;) {
-      const fits = fillers.filter((p) => lead(p) + p.seconds <= stop - t && !seen(p.id));
+      const fits = fillers.filter((p) => lead(p) + airTime(p) <= stop - t && !seen(p.id));
       if (!fits.length) break;
       air(best(fits));
     }
@@ -267,7 +348,7 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // Features start on :00 or :30 (their up-next card, or intro, begins on the mark).
   const padFor = (p) => (p.kind === 'feature' ? Math.ceil(t / HALF_HOUR) * HALF_HOUR - t : 0);
   let until = end;
-  const fits = (p) => !seen(p.id) && padFor(p) + lead(p) + p.seconds <= until - t;
+  const fits = (p) => !seen(p.id) && padFor(p) + lead(p) + airTime(p) <= until - t;
 
   let features = 0;
   let lastFeatureEnd = -Infinity;
@@ -296,11 +377,18 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // cut the block at its minute: the block fills as usual and it plays when the show running at its
   // minute ends, so features keep their :00 and :30 starts. It never comes back within an hour
   // (across blocks too), and it never pushes a fixed drop-in (He Ghosted Me?) off its minute.
+  // A `between` drop-in that may play in breaks (dropIn.inBreaks, Forecast Everywhere) is held for
+  // the first break at or after its minute while the show running at its minute airs; when that show
+  // has no break after its minute, it plays between shows as before. Either way it airs once per
+  // minute drawn, so its daily count and its hour's gap stay as its dials say.
   drops.forEach((d, i) => {
     if (d.p.dropIn.between) {
       const after = Math.max(d.at, (day.dropAt?.get(d.p.id) ?? -Infinity) + DROP_GAP);
       const fixed = drops.slice(i + 1).find((x) => !x.p.dropIn.between)?.at ?? end;
+      const held = d.p.dropIn.inBreaks && { at: after, p: d.p, taken: false };
+      if (held) (day.promoWant || (day.promoWant = new Map())).set(d.p.id, held);
       if (after > t) fill(Math.min(end, fixed) - d.p.seconds, after);
+      if (held) { day.promoWant.delete(d.p.id); if (held.taken) return; }
       if (t + d.p.seconds > Math.min(end, fixed)) return;
       (day.dropAt || (day.dropAt = new Map())).set(d.p.id, t);
     } else if (d.at > t) fill(d.at);
@@ -333,12 +421,37 @@ export function buildDay(lib, date) {
     items.push(...buildBlock(lib, { ...b, endEpoch: end }, key, state));
     if (bump) items.push({ kind: 'program', start: end, end: b.endEpoch, seconds: bump.seconds, block: b.id, id: bump.id, bumper: true });
   });
+  laterCards(items, key);
   const day = { date: key, blocks, items };
   if (!dayCache.has(lib)) dayCache.set(lib, new Map());
   const m = dayCache.get(lib);
   m.set(key, day);
   if (m.size > 8) m.delete(m.keys().next().value);
   return day;
+}
+
+/**
+ * Fills in the "coming up" cards in each break: listed shows later today (after the break, never the
+ * show that's coming back), a different one on each card of a break, drawn from the next few. With
+ * nothing later today (the last show of the night) the card just says the show is coming back.
+ */
+function laterCards(items, dateKey) {
+  const shows = foldAirings(items).filter(listed);
+  const pods = new Map();
+  for (const it of items) if (it.kind === 'card' && it.later) {
+    const k = `${it.show}|${it.airStart}|${it.brk}`;
+    if (!pods.has(k)) pods.set(k, []);
+    pods.get(k).push(it);
+  }
+  for (const [k, cards] of pods) {
+    const { show, resume } = cards[0];
+    const pick = shuffle(shows.filter((s) => s.start >= resume && s.id !== show).slice(0, 4), rng(`later|${dateKey}|${k}`));
+    cards.forEach((c, j) => {
+      const s = pick.length ? pick[j % pick.length] : null;
+      c.next = s ? s.id : null;
+      c.at = s ? s.start : null;
+    });
+  }
 }
 
 /** Items overlapping [from, to), across channel days. */
@@ -398,10 +511,15 @@ export function leadInFor(lib, p, dateKey, n = 0) {
   return null;
 }
 
-/** The next listed shows after an instant (skips cards, bumpers and films under LISTED_MIN). */
+/** Listed shows overlapping [from, to), each airing folded into one item (what a guide lists). */
+export function showsBetween(lib, from, to) {
+  return foldAirings(itemsBetween(lib, from, to)).filter(listed);
+}
+
+/** The next listed shows after an instant (skips cards, bumpers, breaks and films under LISTED_MIN). */
 export function nextShows(lib, epoch, count) {
   const out = [];
-  for (const it of itemsBetween(lib, epoch, epoch + 12 * 3600)) {
+  for (const it of foldAirings(itemsBetween(lib, epoch, epoch + 12 * 3600))) {
     if (listed(it) && it.start > epoch) out.push(it);
     if (out.length >= count) break;
   }
@@ -409,19 +527,24 @@ export function nextShows(lib, epoch, count) {
 }
 
 // ---------- music under silent films ----------
-/** Which accompaniment track plays at an instant during a silent program, and where in it. */
+/**
+ * Which accompaniment track plays at an instant during a silent program, and where in it. The
+ * track list is drawn once per airing (keyed off airStart) and runs on the film's own clock, so
+ * after a break the music carries on where the film does.
+ */
 export function musicAt(lib, item, epoch) {
   if (!lib.music?.length) return null;
   const late = item.block === 'late' || item.block === 'overnight';
   // No spooky music, late night included (Captain, 2026-11-29: "horror type stuff we need to remove all of that").
   const moods = late ? ['gentle', 'upbeat', 'gentle', 'upbeat'] : ['upbeat', 'upbeat', 'gentle', 'upbeat'];
-  const rand = rng(`music|${item.start}|${item.id}`);
+  const rand = rng(`music|${item.airStart ?? item.start}|${item.id}`);
   const byMood = Object.fromEntries(['upbeat', 'gentle', 'spooky'].map((m) => [m, shuffle(lib.music.filter((t) => t.mood === m), rand)]));
-  let t = item.start;
+  const at = (item.from || 0) + (epoch - item.start); // the film's clock
+  let t = 0;
   for (let i = 0; i < 500; i++) {
     const list = byMood[moods[i % moods.length]];
     const track = list.length ? list[Math.floor(i / moods.length) % list.length] : lib.music[i % lib.music.length];
-    if (epoch < t + track.seconds) return { track, offset: epoch - t };
+    if (at < t + track.seconds) return { track, offset: at - t };
     t += track.seconds;
   }
   return null;

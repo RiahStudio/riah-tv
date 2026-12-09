@@ -6,12 +6,12 @@
 // small "Tap for sound" hint; their first tap, click or key on the player turns sound on.
 // ?quiet=1 keeps it muted. TV mode (?tv=1, used by the Fire TV app) fills the screen
 // and runs on the remote. See tv.js.
-import { whatsOn, nextShows, itemsBetween, listed, lookup, musicAt, blockBounds, channelDate, GRID, TZ } from './schedule.mjs';
+import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDate, GRID, TZ } from './schedule.mjs';
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.6.13';
-const RELEASED = '2026-12-08'; // v0.6.13: Stream files for Up All Night Shopping and Forecast Everywhere are made, so the stream link plays them in their slots instead of the standby
+const VERSION = '0.7.1';
+const RELEASED = '2026-12-09'; // v0.7.1: New channel code: master control (playlist, break points, spots) built with show breaks switched off, so every show still plays whole
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
@@ -86,6 +86,11 @@ function pickSources(p) {
       || (fits(a) ? (b.height || 0) - (a.height || 0) : (a.height || 0) - (b.height || 0)));
 }
 
+// Where in its file the item on now should be: a part after a break starts partway in
+// (item.from), so the film's own clock is from + (now - start).
+const filmClock = (it = cur.item) => (it.from || 0) + viewNow() - it.start;
+let preloadFrom = 0;       // where a copy loaded ahead of time (during a card or break) should wait
+
 function loadCopy(p) {
   const s = sources[srcIndex];
   setCaptions(p);
@@ -95,12 +100,14 @@ function loadCopy(p) {
   video.src = s.url;
   video.addEventListener('loadedmetadata', () => {
     if (cur?.prog?.id === p.id && cur.item.kind === 'program') { seekToClock(); tryPlay(video); }
-    else video.currentTime = 0;
+    else video.currentTime = preloadFrom;
   }, { once: true });
 }
 
-function prepare(p) {
-  if (!p || !p.sources || loadedFor === p.id) return;
+function prepare(p, from = 0) {
+  preloadFrom = from;
+  if (!p || !p.sources) return;
+  if (loadedFor === p.id) { if (video.readyState >= 1 && Math.abs(video.currentTime - from) > DRIFT) video.currentTime = from; return; }
   sources = pickSources(p);
   srcIndex = 0;
   if (sources.length) loadCopy(p, false);
@@ -141,7 +148,7 @@ video.addEventListener('loadedmetadata', showCaptions); // a new copy can reset 
 showCaptions();
 
 function seekToClock() {
-  const want = viewNow() - cur.item.start;
+  const want = filmClock();
   const end = Number.isFinite(video.duration) ? video.duration - 0.5 : Infinity;
   video.currentTime = Math.max(0, Math.min(want, end));
 }
@@ -489,12 +496,17 @@ function enter(on, force) {
     stopYouTube();
     const after = it.kind === 'card' ? null : nextShows(lib, it.start, 1)[0]; // the next listed show
     const nx = it.kind === 'card' ? lookup(lib, it.next) : lookup(lib, after?.id);
-    if (it.kind === 'card') showScreen('Up next', nx?.title, nx ? metaOf(nx) : '');
+    // A card in a break names a show later today, and says the show we're in is coming back.
+    const back = it.show && lookup(lib, it.show);
+    if (back && nx) showScreen('Coming up later', nx.title, `${clock(it.at)} · ${back.title} is coming right back`);
+    else if (back) showScreen("We'll be right back", back.title, 'After the break');
+    else if (it.kind === 'card') showScreen('Up next', nx?.title, nx ? metaOf(nx) : '');
     else showScreen('Intermission', 'Riah TV', nx ? `Back with ${nx.title} at ${clock(after.start)}.` : '');
-    // Load what actually plays next: after an intermission, a short may come before the listed show.
-    const first = whatsOn(lib, it.end)?.item;
-    const p = first?.id && (first.kind === 'program' || first.kind === 'special') ? lookup(lib, first.id) : nx;
-    if (p?.youtube) loadYouTube(); else prepare(p);
+    // Load what actually plays next: after an intermission, a short may come before the listed show;
+    // after a break, the show's next part, partway into its file.
+    const first = whatsOn(lib, back ? it.resume : it.end)?.item;
+    const p = first?.id && (first.kind === 'program' || first.kind === 'special') ? lookup(lib, first.id) : (back ? null : nx);
+    if (p?.youtube) loadYouTube(); else prepare(p, first?.id === p?.id ? first.from || 0 : 0);
   } else if (it.kind === 'special') {
     playSpecial(it, cur.prog);
   } else {
@@ -517,7 +529,7 @@ function enter(on, force) {
 
 function keepInSync() {
   if (!cur || needsTap || isPaused()) return;
-  const want = viewNow() - cur.item.start;
+  const want = filmClock();
   if (cur.item.kind === 'program' && $('screen').hidden) {
     if (video.readyState >= 1 && !video.seeking) {
       const end = Number.isFinite(video.duration) ? video.duration - 1 : Infinity;
@@ -699,7 +711,20 @@ function renderNow(on) {
   setText($('now-eyebrow'), onMountainTime() && on.block?.name ? `Now · ${on.block.name}` : 'Now on Riah TV');
   const credit = $('now-credit');
   let p = cur.prog;
-  let start = it.start, end = it.end;
+  // A film with breaks runs from the start of its first part to the end of its last.
+  let start = it.airStart ?? it.start, end = it.airEnd ?? it.end;
+  if (it.show) {
+    // In a break: the show we're in is coming back.
+    p = lookup(lib, it.show);
+    setText($('now-title'), p.title);
+    setText($('now-meta'), `Break · back at ${clock(it.resume)}`);
+    const pct = Math.min(100, Math.max(0, ((t - start) / (end - start)) * 100));
+    $('bar-fill').style.width = `${pct}%`;
+    $('bar').setAttribute('aria-valuenow', String(Math.round(pct)));
+    setText($('now-ends'), `Ends ${clock(end)}`);
+    setText($('now-left'), `Back in ${mmss(it.resume - t)}`);
+    return;
+  }
   if (it.kind === 'card' || it.kind === 'intermission') {
     const nxItem = nextShows(lib, it.start, 1)[0];
     p = nxItem && lookup(lib, nxItem.id);
@@ -750,7 +775,7 @@ function renderNext() {
 function renderGuide() {
   const t = viewNow();
   const from = t, to = t + GUIDE_HOURS * 3600;
-  const progs = itemsBetween(lib, from, to).filter(listed);
+  const progs = showsBetween(lib, from, to);
   const tzName = new Intl.DateTimeFormat([], { timeZoneName: 'short' }).formatToParts(new Date()).find((x) => x.type === 'timeZoneName')?.value || '';
   setText($('guide-note'), `Next ${GUIDE_HOURS} hours · ${tzName}`);
 
@@ -778,7 +803,7 @@ function renderGuide() {
   // least ten minutes back, so the now line sits inside the grid and what already aired shows dimmed.
   const tl = $('timeline');
   const tlFrom = Math.floor((t - 600) / 1800) * 1800;
-  const tlProgs = itemsBetween(lib, tlFrom, to).filter(listed);
+  const tlProgs = showsBetween(lib, tlFrom, to);
   const tlBlocks = [...blockBounds(channelDate(tlFrom)), ...blockBounds(addDays(channelDate(tlFrom), 1))].filter((b) => b.endEpoch > tlFrom && b.startEpoch < to);
   const scroll = tl.scrollLeft;
   tl.replaceChildren();
