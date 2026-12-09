@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.1';
-const RELEASED = '2026-12-09'; // v0.7.1: New channel code: master control (playlist, break points, spots) built with show breaks switched off, so every show still plays whole
+const VERSION = '0.7.2';
+const RELEASED = '2026-12-09'; // v0.7.2: Desk: date windows (a title can air only between two dates, for holiday films and premieres) and the as-run log; nothing changes on air toda
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

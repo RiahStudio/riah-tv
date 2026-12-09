@@ -29,11 +29,20 @@ function hash(str) {
   return h >>> 0;
 }
 /**
- * True on the days a title may air. A title with `everyDays: n` (lineup.json) airs one day in n.
+ * True on the channel days inside a title's date window: lineup.json `airFrom` / `airUntil`
+ * (YYYY-MM-DD, both days included; the desk's dates dial, like a holiday film or a premiere date).
+ * A title with neither has no window.
+ */
+export function inDates(p, dateKey) {
+  return !(p.airFrom && dateKey < p.airFrom) && !(p.airUntil && dateKey > p.airUntil);
+}
+/**
+ * True on the days a title may air (inside its date window, see inDates). A title with `everyDays: n` (lineup.json) airs one day in n.
  * Its day is `restDay` when build-lineup.mjs set one (titles on one cycle each get their own day,
  * so they never compete for the same slot), else a day fixed by its id.
  */
 export function restDayOk(p, dateKey) {
+  if (!inDates(p, dateKey)) return false;
   if (!(p.everyDays > 1)) return true;
   const n = Math.floor(Date.UTC(+dateKey.slice(0, 4), +dateKey.slice(5, 7) - 1, +dateKey.slice(8, 10)) / 86400000);
   const day = Number.isInteger(p.restDay) ? p.restDay : hash(p.id);
@@ -157,7 +166,7 @@ export function foldAirings(items) {
  */
 export function dropInTimes(p, block, dateKey) {
   const d = p.dropIn;
-  if (!d || p.shelved) return [];
+  if (!d || p.shelved || !inDates(p, dateKey)) return [];
   const blocks = d.blocks || [d.block];
   if (!blocks.includes(block.id)) return [];
   let count;
