@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-09",
+ "built": "2026-12-14",
  "programs": [
   {
    "id": "animal-crackers",
@@ -4125,6 +4125,29 @@
    }
   },
   {
+   "id": "night-crew-b19",
+   "title": "The Night Crew: Up Next, The Love Nest",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "before": "love-nest",
+   "seconds": 30,
+   "silent": false,
+   "sources": [
+    {
+     "url": "clips/night-crew-b19.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://riahstudio.github.io/riah-tv/clips/night-crew-b19.mp4",
+   "credit": "The Night Crew by Riah Studio. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), azelma from the VCTK corpus (CC BY 4.0), javert (CC0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://riahstudio.github.io/riah-tv/clips/night-crew-b19.mp4"
+   }
+  },
+  {
    "id": "encore-canned-applause-adventurer",
    "title": "Encore Canned Applause",
    "year": 2026,
@@ -4698,30 +4721,6 @@
    "rights": {
     "basis": "own-work",
     "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-balloonatic.mp4"
-   }
-  },
-  {
-   "id": "encore-canned-applause-love-nest",
-   "title": "Encore Canned Applause",
-   "year": 2026,
-   "group": "Riah Originals",
-   "kind": "bumper",
-   "leadIn": 0.13,
-   "leadFor": "love-nest",
-   "seconds": 50,
-   "silent": false,
-   "sources": [
-    {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-love-nest.mp4",
-     "type": "video/mp4",
-     "height": 720
-    }
-   ],
-   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-love-nest.mp4",
-   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
-   "rights": {
-    "basis": "own-work",
-    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-love-nest.mp4"
    }
   },
   {
