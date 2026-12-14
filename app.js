@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.3';
-const RELEASED = '2026-12-14'; // v0.7.3: Night Crew intro for The Love Nest goes live (Captain, 2026-12-14: Love Nest is funny, that can go live)
+const VERSION = '0.7.4';
+const RELEASED = '2026-12-14'; // v0.7.4: Upload The Love Nest’s Night Crew intro (ship now sends new bumpers too)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

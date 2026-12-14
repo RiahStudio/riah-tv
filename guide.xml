@@ -5,14 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20261214162942 +0000" stop="20261214164954 +0000" channel="RiahTV.us">
-    <title lang="en">The High Sign</title>
-    <desc lang="en">1921 · Public domain · from commons.wikimedia.org</desc>
-    <date>1921</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261214164954 +0000" stop="20261214170000 +0000" channel="RiahTV.us">
+  <programme start="20261214165734 +0000" stop="20261214170000 +0000" channel="RiahTV.us">
     <title lang="en">Dizzy Dishes</title>
     <desc lang="en">1930 · Public domain · from archive.org</desc>
     <date>1930</date>
