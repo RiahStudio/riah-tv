@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-14",
+ "built": "2026-12-16",
  "programs": [
   {
    "id": "animal-crackers",
@@ -125,7 +125,7 @@
    "year": 1917,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1555,
+   "seconds": 1370,
    "pools": [
     "comedy",
     "shorts",
@@ -135,46 +135,22 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/adventurer.mp4",
-     "type": "video/mp4",
-     "height": 720,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d1/The_Adventurer_%281917%29.webm/The_Adventurer_%281917%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d1/The_Adventurer_%281917%29.webm/The_Adventurer_%281917%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/adventurer-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d1/The_Adventurer_%281917%29.webm/The_Adventurer_%281917%29.webm.240p.vp9.webm",
-     "type": "video/webm",
-     "height": 240,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Adventurer_%281917%29.webm",
-     "type": "video/webm",
-     "height": 720,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Adventurer_(1917).webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Adventurer_(1917).webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    680
+    690
    ]
   },
   {
@@ -241,7 +217,7 @@
    "year": 1916,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1595,
+   "seconds": 1230,
    "pools": [
     "comedy",
     "shorts",
@@ -251,40 +227,22 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/one-am.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/one-am-clean.mp4",
      "type": "video/mp4",
-     "height": 720,
+     "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/00/One_A.M._%281916%29.webm/One_A.M._%281916%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/00/One_A.M._%281916%29.webm/One_A.M._%281916%29.webm.240p.vp9.webm",
-     "type": "video/webm",
-     "height": 240,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/One_A.M._%281916%29.webm",
-     "type": "video/webm",
-     "height": 720,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:One_A.M._(1916).webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:One_A.M._(1916).webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    750
+    580
    ]
   },
   {
@@ -345,7 +303,7 @@
    "year": 1917,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1243,
+   "seconds": 1437,
    "pools": [
     "comedy",
     "shorts",
@@ -355,40 +313,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/immigrant.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/immigrant-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8d/The_Immigrant_%281917%29.webm/The_Immigrant_%281917%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8d/The_Immigrant_%281917%29.webm/The_Immigrant_%281917%29.webm.240p.vp9.webm",
-     "type": "video/webm",
-     "height": 240,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_Immigrant_%281917%29.webm",
-     "type": "video/webm",
-     "height": 360,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Immigrant_(1917).webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Immigrant_(1917).webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    680
+    830
    ]
   },
   {
@@ -449,7 +389,7 @@
    "year": 1916,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1709,
+   "seconds": 1426,
    "pools": [
     "comedy",
     "shorts",
@@ -459,41 +399,22 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/66/The_Floorwalker_%281916%29_by_Charlie_Chaplin.webm/The_Floorwalker_%281916%29_by_Charlie_Chaplin.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/66/The_Floorwalker_%281916%29_by_Charlie_Chaplin.webm/The_Floorwalker_%281916%29_by_Charlie_Chaplin.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/66/The_Floorwalker_%281916%29_by_Charlie_Chaplin.webm/The_Floorwalker_%281916%29_by_Charlie_Chaplin.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/floorwalker-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/The_Floorwalker_%281916%29_by_Charlie_Chaplin.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Floorwalker_(1916)_by_Charlie_Chaplin.webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Floorwalker_(1916)_by_Charlie_Chaplin.webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    670,
-    1210
+    740
    ]
   },
   {
@@ -502,7 +423,7 @@
    "year": 1916,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1526,
+   "seconds": 1464,
    "pools": [
     "comedy",
     "shorts",
@@ -512,40 +433,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/The_Fireman_%281916%29_by_Charlie_Chaplin.webm/The_Fireman_%281916%29_by_Charlie_Chaplin.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/The_Fireman_%281916%29_by_Charlie_Chaplin.webm/The_Fireman_%281916%29_by_Charlie_Chaplin.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/The_Fireman_%281916%29_by_Charlie_Chaplin.webm/The_Fireman_%281916%29_by_Charlie_Chaplin.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/fireman-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/The_Fireman_%281916%29_by_Charlie_Chaplin.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Fireman_(1916)_by_Charlie_Chaplin.webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Fireman_(1916)_by_Charlie_Chaplin.webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    770
+    730
    ]
   },
   {
@@ -554,7 +457,7 @@
    "year": 1916,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1514,
+   "seconds": 1452,
    "pools": [
     "comedy",
     "shorts",
@@ -564,34 +467,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/46/The_Count_%281916%29_by_Charlie_Chaplin.webm/The_Count_%281916%29_by_Charlie_Chaplin.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/46/The_Count_%281916%29_by_Charlie_Chaplin.webm/The_Count_%281916%29_by_Charlie_Chaplin.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/count-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/The_Count_%281916%29_by_Charlie_Chaplin.webm",
-     "type": "video/webm",
-     "height": 1072,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Count_(1916)_by_Charlie_Chaplin.webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Count_(1916)_by_Charlie_Chaplin.webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    650
+    710
    ]
   },
   {
@@ -600,7 +491,7 @@
    "year": 1915,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1496,
+   "seconds": 872,
    "pools": [
     "comedy",
     "shorts",
@@ -610,40 +501,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/The_Bank_%28Charlie_Chaplin%2C_1915%29.webm/The_Bank_%28Charlie_Chaplin%2C_1915%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/The_Bank_%28Charlie_Chaplin%2C_1915%29.webm/The_Bank_%28Charlie_Chaplin%2C_1915%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/The_Bank_%28Charlie_Chaplin%2C_1915%29.webm/The_Bank_%28Charlie_Chaplin%2C_1915%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/bank-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/The_Bank_%28Charlie_Chaplin%2C_1915%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Bank_(Charlie_Chaplin,_1915).webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Bank_(Charlie_Chaplin,_1915).webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    780
+    460
    ]
   },
   {
@@ -651,8 +524,8 @@
    "title": "The Champion",
    "year": 1915,
    "group": "Chaplin",
-   "kind": "feature",
-   "seconds": 1848,
+   "kind": "short",
+   "seconds": 1359,
    "pools": [
     "comedy",
     "shorts",
@@ -662,41 +535,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/The_Champion_%281915%29.webm/The_Champion_%281915%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/The_Champion_%281915%29.webm/The_Champion_%281915%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/The_Champion_%281915%29.webm/The_Champion_%281915%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/champion-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Champion_%281915%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Champion_(1915).webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Champion_(1915).webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    630,
-    1290
+    680
    ]
   },
   {
@@ -803,7 +657,7 @@
    "year": 1915,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1640,
+   "seconds": 1040,
    "pools": [
     "comedy",
     "shorts",
@@ -813,40 +667,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/75/Shanghaied_%28Charlie_Chaplin%2C_1915%29.webm/Shanghaied_%28Charlie_Chaplin%2C_1915%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/75/Shanghaied_%28Charlie_Chaplin%2C_1915%29.webm/Shanghaied_%28Charlie_Chaplin%2C_1915%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/75/Shanghaied_%28Charlie_Chaplin%2C_1915%29.webm/Shanghaied_%28Charlie_Chaplin%2C_1915%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/shanghaied-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Shanghaied_%28Charlie_Chaplin%2C_1915%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Shanghaied_(Charlie_Chaplin,_1915).webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Shanghaied_(Charlie_Chaplin,_1915).webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    850
+    590
    ]
   },
   {
@@ -2872,7 +2708,7 @@
    "year": 1927,
    "group": "Cartoons",
    "kind": "short",
-   "seconds": 367,
+   "seconds": 360,
    "pools": [
     "shorts",
     "comedy",
@@ -2882,35 +2718,17 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/The_Mechanical_Cow_%281927%29.webm/The_Mechanical_Cow_%281927%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/The_Mechanical_Cow_%281927%29.webm/The_Mechanical_Cow_%281927%29.webm.480p.vp9.webm",
-     "type": "video/webm",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/mechanical-cow-clean.mp4",
+     "type": "video/mp4",
      "height": 480,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/The_Mechanical_Cow_%281927%29.webm/The_Mechanical_Cow_%281927%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Mechanical_Cow_%281927%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Mechanical_Cow_(1927).webm",
+   "page": "https://archive.org/details/kid-pics-seven-dwarfs-amvest",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Mechanical_Cow_(1927).webm"
+    "proof": "https://archive.org/details/kid-pics-seven-dwarfs-amvest"
    },
    "tier": "silent",
    "weight": 1
@@ -2995,7 +2813,7 @@
    "year": 1930,
    "group": "Cartoons",
    "kind": "short",
-   "seconds": 376,
+   "seconds": 365,
    "pools": [
     "shorts",
     "comedy",
@@ -3005,17 +2823,17 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://archive.org/download/dizzy-dishes_1930/dizzy-dishes_1930.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/dizzy-dishes-clean.mp4",
      "type": "video/mp4",
-     "height": 720,
+     "height": 480,
      "original": false
     }
    ],
-   "page": "https://archive.org/details/dizzy-dishes_1930",
+   "page": "https://archive.org/details/DizzyDishes1930Talkartoon",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://archive.org/details/dizzy-dishes_1930"
+    "proof": "https://archive.org/details/DizzyDishes1930Talkartoon"
    },
    "tier": "sound",
    "weight": 2
@@ -3026,7 +2844,7 @@
    "year": 1928,
    "group": "Cartoons",
    "kind": "short",
-   "seconds": 461,
+   "seconds": 423,
    "pools": [
     "shorts",
     "comedy",
@@ -3036,41 +2854,17 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/steamboat-willie-1928.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/steamboat-willie-1928-clean-crop.mp4",
      "type": "video/mp4",
-     "height": 1080,
+     "height": 366,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm/Steamboat_Willie_%281928%29_by_Walt_Disney.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm/Steamboat_Willie_%281928%29_by_Walt_Disney.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm/Steamboat_Willie_%281928%29_by_Walt_Disney.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Steamboat_Willie_%281928%29_by_Walt_Disney.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm",
+   "page": "https://archive.org/details/steamboat-willie-16mm-film-scan-4k-lossless",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Steamboat_Willie_(1928)_by_Walt_Disney.webm"
+    "proof": "https://archive.org/details/steamboat-willie-16mm-film-scan-4k-lossless"
    },
    "tier": "sound",
    "weight": 2
@@ -3507,7 +3301,7 @@
    "year": 1902,
    "group": "Méliès",
    "kind": "short",
-   "seconds": 766,
+   "seconds": 697,
    "pools": [
     "makers"
    ],
@@ -3515,35 +3309,17 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Le_Voyage_dans_la_Lune_%281902%29.webm/Le_Voyage_dans_la_Lune_%281902%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Le_Voyage_dans_la_Lune_%281902%29.webm/Le_Voyage_dans_la_Lune_%281902%29.webm.480p.vp9.webm",
-     "type": "video/webm",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/voyage-lune-1902-clean.mp4",
+     "type": "video/mp4",
      "height": 480,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Le_Voyage_dans_la_Lune_%281902%29.webm/Le_Voyage_dans_la_Lune_%281902%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Le_Voyage_dans_la_Lune_%281902%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm",
+   "page": "https://archive.org/details/Levoyagedanslalune",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
+    "proof": "https://archive.org/details/Levoyagedanslalune"
    },
    "tier": "silent",
    "weight": 1,
@@ -3709,7 +3485,7 @@
    "year": 1925,
    "group": "Silent Adventure",
    "kind": "feature",
-   "seconds": 6150,
+   "seconds": 4083,
    "pools": [
     "late",
     "makers"
@@ -3718,46 +3494,25 @@
    "funny": 2,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/The_Lost_World_%281925%29.webm/The_Lost_World_%281925%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/The_Lost_World_%281925%29.webm/The_Lost_World_%281925%29.webm.480p.vp9.webm",
-     "type": "video/webm",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/lost-world-1925-clean.mp4",
+     "type": "video/mp4",
      "height": 480,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/The_Lost_World_%281925%29.webm/The_Lost_World_%281925%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/The_Lost_World_%281925%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Lost_World_(1925).webm",
+   "page": "https://archive.org/details/lost_world",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Lost_World_(1925).webm"
+    "proof": "https://archive.org/details/lost_world"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    850,
-    1430,
-    2280,
-    3180,
-    3850,
-    4720,
-    5400
+    820,
+    1630,
+    2470,
+    3240
    ]
   },
   {
