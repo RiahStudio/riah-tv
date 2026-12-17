@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "programs": [
   {
    "id": "animal-crackers",
@@ -3622,6 +3622,49 @@
    "rights": {
     "basis": "own-work",
     "proof": "https://riahstudio.github.io/riah-tv/clips/up-all-night-shopping.mp4"
+   },
+   "tier": "drop-in",
+   "weight": 1
+  },
+  {
+   "id": "coachs-story-time",
+   "title": "Coach's Story Time",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "short",
+   "seconds": 50,
+   "pools": [],
+   "dropIn": {
+    "blocks": [
+     "morning",
+     "showcase",
+     "makers",
+     "cinema",
+     "prime",
+     "late",
+     "overnight"
+    ],
+    "perDay": [
+     3,
+     3
+    ],
+    "between": true,
+    "inBreaks": true
+   },
+   "silent": false,
+   "funny": null,
+   "sources": [
+    {
+     "url": "https://riahstudio.github.io/riah-tv/clips/coachs-story-time.mp4",
+     "type": "video/mp4",
+     "height": 1080
+    }
+   ],
+   "page": "https://riahstudio.github.io/riah-tv/clips/coachs-story-time.mp4",
+   "credit": "Coach's Story Time by Riah Studio. Voices made with Kyutai Pocket TTS: javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://riahstudio.github.io/riah-tv/clips/coachs-story-time.mp4"
    },
    "tier": "drop-in",
    "weight": 1
