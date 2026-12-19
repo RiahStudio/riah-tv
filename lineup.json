@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "programs": [
   {
    "id": "animal-crackers",
@@ -251,7 +251,7 @@
    "year": 1917,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1401,
+   "seconds": 1135,
    "pools": [
     "comedy",
     "shorts",
@@ -261,40 +261,22 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/easy-street.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/easy-street-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/Easy_Street_%281917%29.webm/Easy_Street_%281917%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/Easy_Street_%281917%29.webm/Easy_Street_%281917%29.webm.240p.vp9.webm",
-     "type": "video/webm",
-     "height": 240,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Easy_Street_%281917%29.webm",
-     "type": "video/webm",
-     "height": 360,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Easy_Street_(1917).webm",
+   "page": "https://archive.org/details/EasyStreet1917_201708",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Easy_Street_(1917).webm"
+    "proof": "https://archive.org/details/EasyStreet1917_201708"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    770
+    610
    ]
   },
   {
@@ -605,7 +587,7 @@
    "year": 1916,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1538,
+   "seconds": 1480,
    "pools": [
     "comedy",
     "shorts",
@@ -615,40 +597,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9a/Police_%28Charlie_Chaplin%2C_1916%29.webm/Police_%28Charlie_Chaplin%2C_1916%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9a/Police_%28Charlie_Chaplin%2C_1916%29.webm/Police_%28Charlie_Chaplin%2C_1916%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9a/Police_%28Charlie_Chaplin%2C_1916%29.webm/Police_%28Charlie_Chaplin%2C_1916%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/police-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Police_%28Charlie_Chaplin%2C_1916%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Police_(Charlie_Chaplin,_1916).webm",
+   "page": "https://archive.org/details/chaplin-the-collection-ii-madacy-1997",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Police_(Charlie_Chaplin,_1916).webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-ii-madacy-1997"
    },
    "tier": "chaplin",
    "weight": 3,
    "breakPoints": [
-    830
+    720
    ]
   },
   {
@@ -1072,7 +1036,7 @@
    "year": 1921,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1615,
+   "seconds": 1608,
    "pools": [
     "comedy",
     "shorts",
@@ -1082,35 +1046,17 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/boat-clean.mp4",
      "type": "video/mp4",
-     "height": 360,
+     "height": 448,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Boat_%281921%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Boat_(1921)_by_Buster_Keaton_and_Edward_F._Cline.webm",
+   "page": "https://archive.org/details/TheBoat",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Boat_(1921)_by_Buster_Keaton_and_Edward_F._Cline.webm"
+    "proof": "https://archive.org/details/TheBoat"
    },
    "tier": "silent",
    "weight": 1,
@@ -1176,7 +1122,7 @@
    "year": 1922,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1460,
+   "seconds": 1088,
    "pools": [
     "comedy",
     "shorts",
@@ -1186,40 +1132,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b8/Day_Dreams_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/Day_Dreams_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b8/Day_Dreams_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/Day_Dreams_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b8/Day_Dreams_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/Day_Dreams_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/day-dreams-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Day_Dreams_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Day_Dreams_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm",
+   "page": "https://archive.org/details/Daydreams_784",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Day_Dreams_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
+    "proof": "https://archive.org/details/Daydreams_784"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    690
+    550
    ]
   },
   {
@@ -1228,7 +1156,7 @@
    "year": 1922,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1587,
+   "seconds": 1327,
    "pools": [
     "comedy",
     "shorts",
@@ -1238,40 +1166,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/My_Wife%27s_Relations_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/My_Wife%27s_Relations_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/My_Wife%27s_Relations_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/My_Wife%27s_Relations_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.480p.vp9.webm",
-     "type": "video/webm",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/my-wifes-relations-clean.mp4",
+     "type": "video/mp4",
      "height": 480,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/My_Wife%27s_Relations_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/My_Wife%27s_Relations_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/My_Wife%27s_Relations_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:My_Wife%27s_Relations_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm",
+   "page": "https://archive.org/details/HisWifesRelations",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:My_Wife%27s_Relations_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
+    "proof": "https://archive.org/details/HisWifesRelations"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    900
+    710
    ]
   },
   {
@@ -1280,7 +1190,7 @@
    "year": 1923,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1570,
+   "seconds": 1318,
    "pools": [
     "comedy",
     "shorts",
@@ -1290,40 +1200,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/The_Balloonatic_%28Edward_F._Cline_and_Buster_Keaton%2C_1923%29.webm/The_Balloonatic_%28Edward_F._Cline_and_Buster_Keaton%2C_1923%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/The_Balloonatic_%28Edward_F._Cline_and_Buster_Keaton%2C_1923%29.webm/The_Balloonatic_%28Edward_F._Cline_and_Buster_Keaton%2C_1923%29.webm.480p.vp9.webm",
-     "type": "video/webm",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/balloonatic-clean.mp4",
+     "type": "video/mp4",
      "height": 480,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/The_Balloonatic_%28Edward_F._Cline_and_Buster_Keaton%2C_1923%29.webm/The_Balloonatic_%28Edward_F._Cline_and_Buster_Keaton%2C_1923%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_Balloonatic_%28Edward_F._Cline_and_Buster_Keaton%2C_1923%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Balloonatic_(Edward_F._Cline_and_Buster_Keaton,_1923).webm",
+   "page": "https://archive.org/details/TheBalloonatic_697",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Balloonatic_(Edward_F._Cline_and_Buster_Keaton,_1923).webm"
+    "proof": "https://archive.org/details/TheBalloonatic_697"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    880
+    650
    ]
   },
   {
@@ -1748,7 +1640,7 @@
    "year": 1922,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1095,
+   "seconds": 915,
    "pools": [
     "comedy",
     "shorts",
@@ -1758,46 +1650,22 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/cops.mp4",
-     "type": "video/mp4",
-     "height": 720,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Cops_%281922%29.webm/Cops_%281922%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Cops_%281922%29.webm/Cops_%281922%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/cops-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Cops_%281922%29.webm/Cops_%281922%29.webm.240p.vp9.webm",
-     "type": "video/webm",
-     "height": 240,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Cops_%281922%29.webm",
-     "type": "video/webm",
-     "height": 720,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Cops_(1922).webm",
+   "page": "https://archive.org/details/cops-busterkeaton",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Cops_(1922).webm"
+    "proof": "https://archive.org/details/cops-busterkeaton"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    490
+    470
    ]
   },
   {

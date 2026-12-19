@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.6';
-const RELEASED = '2026-12-17'; // v0.7.6: Put approved Coach’s Story Time psycho edit into interstitial rotation (3x/day between shows)
+const VERSION = '0.7.7';
+const RELEASED = '2026-12-20'; // v0.7.7: Batch 3 (7 films swapped to clean older prints with hand-checked captions + Coach's Story Time stream)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
