@@ -1276,7 +1276,7 @@
    "year": 1921,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1246,
+   "seconds": 1231,
    "pools": [
     "comedy",
     "shorts",
@@ -1286,40 +1286,22 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm.480p.vp9.webm",
-     "type": "video/webm",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/high-sign-clean.mp4",
+     "type": "video/mp4",
      "height": 480,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/The_High_Sign_%28Edward_F._Cline_and_Buster_Keaton%2C_1921%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_High_Sign_(Edward_F._Cline_and_Buster_Keaton,_1921).webm",
+   "page": "https://archive.org/details/TheHighSign",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_High_Sign_(Edward_F._Cline_and_Buster_Keaton,_1921).webm"
+    "proof": "https://archive.org/details/TheHighSign"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    590
+    660
    ]
   },
   {
@@ -1328,7 +1310,7 @@
    "year": 1920,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1302,
+   "seconds": 1219,
    "pools": [
     "comedy",
     "shorts",
@@ -1338,40 +1320,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Convict_13_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm/Convict_13_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Convict_13_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm/Convict_13_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Convict_13_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm/Convict_13_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/convict-13-clean.mp4",
      "type": "video/mp4",
-     "height": 360,
+     "height": 576,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Convict_13_%28Edward_F._Cline_and_Buster_Keaton%2C_1920%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Convict_13_(Edward_F._Cline_and_Buster_Keaton,_1920).webm",
+   "page": "https://archive.org/details/Convict13",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Convict_13_(Edward_F._Cline_and_Buster_Keaton,_1920).webm"
+    "proof": "https://archive.org/details/Convict13"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    640
+    520
    ]
   },
   {
@@ -1380,7 +1344,7 @@
    "year": 1921,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1403,
+   "seconds": 1375,
    "pools": [
     "comedy",
     "shorts",
@@ -1390,40 +1354,22 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/goat-clean.mp4",
      "type": "video/mp4",
-     "height": 360,
+     "height": 576,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/The_Goat_%281921%29_by_Buster_Keaton_and_Malcolm_St._Clair.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Goat_(1921)_by_Buster_Keaton_and_Malcolm_St._Clair.webm",
+   "page": "https://archive.org/details/TheGoat",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Goat_(1921)_by_Buster_Keaton_and_Malcolm_St._Clair.webm"
+    "proof": "https://archive.org/details/TheGoat"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    680
+    650
    ]
   },
   {
@@ -1588,7 +1534,7 @@
    "year": 1920,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1337,
+   "seconds": 1331,
    "pools": [
     "comedy",
     "shorts",
@@ -1598,40 +1544,22 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/One_Week_%281920%29_by_Eddie_Cline_and_Buster_Keaton.webm/One_Week_%281920%29_by_Eddie_Cline_and_Buster_Keaton.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/One_Week_%281920%29_by_Eddie_Cline_and_Buster_Keaton.webm/One_Week_%281920%29_by_Eddie_Cline_and_Buster_Keaton.webm.480p.vp9.webm",
-     "type": "video/webm",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/one-week-clean.mp4",
+     "type": "video/mp4",
      "height": 480,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/One_Week_%281920%29_by_Eddie_Cline_and_Buster_Keaton.webm/One_Week_%281920%29_by_Eddie_Cline_and_Buster_Keaton.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/One_Week_%281920%29_by_Eddie_Cline_and_Buster_Keaton.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:One_Week_(1920)_by_Eddie_Cline_and_Buster_Keaton.webm",
+   "page": "https://archive.org/details/one_week_1920",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:One_Week_(1920)_by_Eddie_Cline_and_Buster_Keaton.webm"
+    "proof": "https://archive.org/details/one_week_1920"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    740
+    660
    ]
   },
   {
@@ -1732,7 +1660,7 @@
    "year": 1922,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1359,
+   "seconds": 1218,
    "pools": [
     "comedy",
     "shorts",
@@ -1742,40 +1670,22 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/electric-house-clean.mp4",
      "type": "video/mp4",
-     "height": 360,
+     "height": 352,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/The_Electric_House_%281922%29_by_Buster_Keaton_and_Edward_F._Cline.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Electric_House_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm",
+   "page": "https://archive.org/details/TheElectricHouse",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Electric_House_(1922)_by_Buster_Keaton_and_Edward_F._Cline.webm"
+    "proof": "https://archive.org/details/TheElectricHouse"
    },
    "tier": "silent",
    "weight": 1,
    "breakPoints": [
-    670
+    560
    ]
   },
   {
