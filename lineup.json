@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-19",
+ "built": "2026-12-20",
  "programs": [
   {
    "id": "animal-crackers",
@@ -159,7 +159,7 @@
    "year": 1917,
    "group": "Chaplin",
    "kind": "short",
-   "seconds": 1525,
+   "seconds": 1381,
    "pools": [
     "comedy",
     "shorts",
@@ -169,47 +169,20 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/cure.mp4",
-     "type": "video/mp4",
-     "height": 720,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/The_Cure_%281917%29.webm/The_Cure_%281917%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/The_Cure_%281917%29.webm/The_Cure_%281917%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/cure-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/The_Cure_%281917%29.webm/The_Cure_%281917%29.webm.240p.vp9.webm",
-     "type": "video/webm",
-     "height": 240,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Cure_%281917%29.webm",
-     "type": "video/webm",
-     "height": 720,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Cure_(1917).webm",
+   "page": "https://archive.org/details/chaplin-the-collection-madacy-1993",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Cure_(1917).webm"
+    "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
-   "weight": 3,
-   "breakPoints": [
-    780
-   ]
+   "weight": 3
   },
   {
    "id": "one-am",
@@ -1224,7 +1197,7 @@
    "year": 1923,
    "group": "Keaton",
    "kind": "short",
-   "seconds": 1413,
+   "seconds": 1161,
    "pools": [
     "comedy",
     "shorts",
@@ -1234,41 +1207,20 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/The_Love_Nest_%281923%29.webm/The_Love_Nest_%281923%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/The_Love_Nest_%281923%29.webm/The_Love_Nest_%281923%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/The_Love_Nest_%281923%29.webm/The_Love_Nest_%281923%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/love-nest-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/The_Love_Nest_%281923%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Love_Nest_(1923).webm",
+   "page": "https://archive.org/details/yorkmba99_hotmail_Tln",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Love_Nest_(1923).webm"
+    "proof": "https://archive.org/details/yorkmba99_hotmail_Tln"
    },
    "tier": "silent",
-   "weight": 1,
-   "breakPoints": [
-    680
-   ]
+   "weight": 1
   },
   {
    "id": "high-sign",
@@ -1862,7 +1814,7 @@
    "year": 1925,
    "group": "Harold Lloyd",
    "kind": "feature",
-   "seconds": 4523,
+   "seconds": 4080,
    "pools": [
     "comedy",
     "late"
@@ -1871,45 +1823,20 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/The_Freshman.webm/The_Freshman.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/The_Freshman.webm/The_Freshman.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/The_Freshman.webm/The_Freshman.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/freshman-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/The_Freshman.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:The_Freshman.webm",
+   "page": "https://archive.org/details/thefreshmanpart1",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:The_Freshman.webm"
+    "proof": "https://archive.org/details/thefreshmanpart1"
    },
    "tier": "silent",
-   "weight": 1,
-   "breakPoints": [
-    720,
-    1570,
-    2290,
-    3010,
-    3810
-   ]
+   "weight": 1
   },
   {
    "id": "girl-shy",
@@ -1917,7 +1844,7 @@
    "year": 1924,
    "group": "Harold Lloyd",
    "kind": "feature",
-   "seconds": 5340,
+   "seconds": 3784,
    "pools": [
     "comedy",
     "late"
@@ -1926,40 +1853,20 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Girl_Shy_%281924%29.webm/Girl_Shy_%281924%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Girl_Shy_%281924%29.webm/Girl_Shy_%281924%29.webm.360p.mpeg4.mov",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/girl-shy-clean.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Girl_Shy_%281924%29.webm",
-     "type": "video/webm",
-     "height": 720,
-     "original": true
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:Girl_Shy_(1924).webm",
+   "page": "https://archive.org/details/girlshy",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:Girl_Shy_(1924).webm"
+    "proof": "https://archive.org/details/girlshy"
    },
    "tier": "silent",
-   "weight": 1,
-   "breakPoints": [
-    830,
-    1620,
-    2280,
-    3060,
-    3740,
-    4570
-   ]
+   "weight": 1
   },
   {
    "id": "speedy",
@@ -2070,7 +1977,7 @@
    "year": 1920,
    "group": "Harold Lloyd",
    "kind": "short",
-   "seconds": 1594,
+   "seconds": 1523,
    "pools": [
     "comedy",
     "shorts",
@@ -2080,23 +1987,20 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/High_and_Dizzy_%281920%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/high-and-dizzy-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
     }
    ],
-   "page": "https://commons.wikimedia.org/wiki/File:High_and_Dizzy_(1920).webm",
+   "page": "https://archive.org/details/BillSpragueCollectionHIGHANDDIZZYHAROLDLLOYD",
    "credit": "",
    "rights": {
     "basis": "pd-by-age",
-    "proof": "https://commons.wikimedia.org/wiki/File:High_and_Dizzy_(1920).webm"
+    "proof": "https://archive.org/details/BillSpragueCollectionHIGHANDDIZZYHAROLDLLOYD"
    },
    "tier": "silent",
-   "weight": 1,
-   "breakPoints": [
-    760
-   ]
+   "weight": 1
   },
   {
    "id": "now-or-never",
