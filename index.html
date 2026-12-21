@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b0609">
-  <meta name="description" content="Riah TV: classic comedy, cartoons and cool short films, on all day. Free.">
+  <meta name="description" content="Riah TV — Weapons-grade nonsense. Free 24/7 comedy blending wild old-school pioneers with brand-new experimental shorts.">
   <title>Riah TV</title>
   <link rel="canonical" href="https://riahstudio.com/tv/">
   <meta property="og:title" content="Riah TV">
   <meta property="og:url" content="https://riahstudio.com/tv/">
-  <meta property="og:description" content="Classic comedy, cartoons and cool short films, on all day. Free.">
+  <meta property="og:description" content="Weapons-grade nonsense. Free 24/7 comedy blending wild old-school pioneers with brand-new experimental shorts.">
   <meta property="og:image" content="https://riahstudio.com/tv/mascots-lineup-1600.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <script>
@@ -157,6 +157,15 @@
       <ol class="guide-list" id="guide-list"></ol>
       <button class="btn more" id="guide-more" type="button" hidden>Show more</button>
     </section>
+
+    <section class="mailbag uhf-passport" id="uhf-passport" aria-labelledby="uhf-h" style="margin-top:24px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
+        <h2 class="section-title" id="uhf-h" style="margin:0;font-size:1.15rem">UHF Viewer Passport</h2>
+        <span id="uhf-rank" style="font:700 0.78rem/1.2 monospace;letter-spacing:.08em;text-transform:uppercase;opacity:.85">UHF Newbie</span>
+      </div>
+      <p id="uhf-sub" style="margin:6px 0 12px;font-size:.88rem;opacity:.8">Tune in across the clock to stamp your card. Stored only in this browser.</p>
+      <div id="uhf-stamps" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+    </section>
   </div>
 
   <div class="colorbars" aria-hidden="true"></div>
@@ -174,6 +183,7 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <p class="foot-name">Riah TV</p>
+        <p style="margin:4px 0 12px;color:var(--marble,#cfc8ba);font-style:italic">Weapons-grade nonsense.</p>
         <a class="studio-door" href="https://riahstudio.com/">Back to Riah Studio &#8594;</a>
       </div>
       <nav class="foot-map" aria-label="Site map">
@@ -269,6 +279,7 @@
         });
         if (!r.ok) throw new Error(r.status === 429 ? "busy" : "http");
         form.hidden = true; done.hidden = false; status.textContent = "";
+        if (window.__uhfNoteMail) window.__uhfNoteMail();
         document.getElementById("mb-again").focus();
       } catch (err) {
         status.textContent = err.message === "busy" ? "That's a lot of mail at once. Try again in a few minutes." : "That didn't go through. Try again in a minute.";
@@ -280,6 +291,73 @@
       kinds.forEach((k) => k.setAttribute("aria-pressed", "false"));
       done.hidden = true; form.hidden = false; showNow(); ready(); kinds[0].focus();
     });
+  })();
+  </script>
+  <script>
+  // Late-Night UHF Viewer Passport (local-only viewer metagame: stamps slots, shows, and mailbag notes)
+  (() => {
+    const box = document.getElementById("uhf-passport");
+    if (!box || /[?&](tv|embed)=1(&|$)/.test(location.search)) { if (box) box.hidden = true; return; }
+    const KEY = "riahtv_uhf_passport_v1";
+    const STAMPS = [
+      { id: "first_tune", name: "Tuned In", desc: "Caught a live broadcast" },
+      { id: "morning", name: "Morning Static", desc: "Watched 6 AM–Noon" },
+      { id: "prime", name: "Prime Time", desc: "Watched 6–10 PM" },
+      { id: "late_night", name: "Late Night", desc: "Watched 10 PM–2 AM" },
+      { id: "graveyard", name: "2 AM Owl", desc: "Watched 2–6 AM" },
+      { id: "five_shows", name: "Channel Surfer", desc: "Caught 5 different shows" },
+      { id: "fifteen_shows", name: "Couch Regular", desc: "Caught 15 different shows" },
+      { id: "mailbag", name: "Studio Mail", desc: "Sent a note to the studio" },
+    ];
+    const RANKS = [
+      [0, "UHF Newbie"], [2, "Channel Surfer"], [4, "Late-Night Regular"],
+      [6, "Prime-Time Patron"], [8, "Founding Shareholder"],
+    ];
+    const load = () => {
+      try {
+        const d = JSON.parse(localStorage.getItem(KEY) || "{}");
+        return { shows: Array.isArray(d.shows) ? d.shows : [], stamps: d.stamps || {} };
+      } catch { return { shows: [], stamps: {} }; }
+    };
+    const save = (d) => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch {} };
+    const rankOf = (n) => { let r = RANKS[0][1]; for (const [k, v] of RANKS) if (n >= k) r = v; return r; };
+    const paint = (d) => {
+      const got = Object.keys(d.stamps).length;
+      const rk = document.getElementById("uhf-rank");
+      const sub = document.getElementById("uhf-sub");
+      const grid = document.getElementById("uhf-stamps");
+      if (rk) rk.textContent = `${rankOf(got)} · ${got}/${STAMPS.length}`;
+      if (sub) sub.textContent = `${d.shows.length} show${d.shows.length === 1 ? "" : "s"} logged in this browser. No account needed.`;
+      if (grid) {
+        grid.innerHTML = STAMPS.map((s) => {
+          const on = !!d.stamps[s.id];
+          return `<span title="${s.desc}" style="padding:5px 9px;border-radius:6px;border:1px ${on ? "solid" : "dashed"} rgba(255,255,255,${on ? ".42" : ".18"});font:700 .74rem/1.2 monospace;opacity:${on ? "1" : ".5"}">${on ? "✓ " : "○ "}${s.name}</span>`;
+        }).join("");
+      }
+    };
+    const stampNow = () => {
+      const d = load();
+      let changed = false;
+      const mark = (id) => { if (!d.stamps[id]) { d.stamps[id] = Date.now(); changed = true; } };
+      mark("first_tune");
+      const h = new Date().getHours();
+      if (h >= 6 && h < 12) mark("morning");
+      else if (h >= 18 && h < 22) mark("prime");
+      else if (h >= 22 || h < 2) mark("late_night");
+      else if (h >= 2 && h < 6) mark("graveyard");
+      const title = (document.getElementById("now-title")?.textContent || "").trim();
+      if (title && !/^Tuning in/i.test(title) && !d.shows.includes(title)) {
+        d.shows = d.shows.concat([title]).slice(-120);
+        changed = true;
+      }
+      if (d.shows.length >= 5) mark("five_shows");
+      if (d.shows.length >= 15) mark("fifteen_shows");
+      if (changed) save(d);
+      paint(d);
+    };
+    window.__uhfNoteMail = () => { const d = load(); d.stamps.mailbag = Date.now(); save(d); paint(d); };
+    stampNow();
+    setInterval(stampNow, 20000);
   })();
   </script>
 </body>
