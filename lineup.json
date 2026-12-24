@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-20",
+ "built": "2026-12-24",
  "programs": [
   {
    "id": "animal-crackers",
@@ -40,7 +40,10 @@
     3610,
     4330,
     5080
-   ]
+   ],
+   "line": "The guest of honor says he can't stay. He stays. Another guest is taking the silverware.",
+   "about": "The Marx Brothers are loose at a rich lady's house party when a famous painting goes missing. It was their second film, taken from their own Broadway show.",
+   "with": "Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont"
   },
   {
    "id": "cocoanuts",
@@ -79,7 +82,10 @@
     3200,
     4000,
     4820
-   ]
+   ],
+   "line": "Two men check into a hotel with an empty suitcase and plan to leave with a full one.",
+   "about": "Groucho Marx runs a Florida hotel with hardly any paying guests and at least two thieves. It was the Marx Brothers' first feature film, shot by day while they were on Broadway at night.",
+   "with": "Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont"
   },
   {
    "id": "gold-rush",
@@ -117,7 +123,10 @@
     2950,
     3730,
     4430
-   ]
+   ],
+   "line": "Snowed in with nothing to eat, he cooks his shoe and carves it at the table.",
+   "about": "Charlie Chaplin looks for gold in the frozen north and falls for a dance hall girl. He said it was the film he most wanted to be remembered for.",
+   "with": "Charlie Chaplin, Georgia Hale, Mack Swain"
   },
   {
    "id": "adventurer",
@@ -151,7 +160,10 @@
    "weight": 3,
    "breakPoints": [
     690
-   ]
+   ],
+   "line": "An escaped convict is at a party. His photo's in the paper, so he draws a beard on it.",
+   "about": "Charlie Chaplin breaks out of prison, saves a rich family from drowning and is taken home as their guest. It was the last of twelve short comedies he made in about a year and a half.",
+   "with": "Charlie Chaplin, Edna Purviance, Eric Campbell"
   },
   {
    "id": "cure",
@@ -182,7 +194,13 @@
     "proof": "https://archive.org/details/chaplin-the-collection-madacy-1993"
    },
    "tier": "chaplin",
-   "weight": 3
+   "weight": 3,
+   "breakPoints": [
+    730
+   ],
+   "line": "A man brings a trunk of liquor to a health spa. It ends up in the water everyone drinks.",
+   "about": "Charlie Chaplin checks into a spa that is supposed to stop him drinking. It was made in 1917, while America was arguing about banning alcohol.",
+   "with": "Charlie Chaplin, Edna Purviance, Eric Campbell"
   },
   {
    "id": "one-am",
@@ -216,7 +234,10 @@
    "weight": 3,
    "breakPoints": [
     580
-   ]
+   ],
+   "line": "A man comes home and tries to go to bed. It takes him the whole film.",
+   "about": "Charlie Chaplin comes in late and loses to the rugs, the stairs and a folding bed. Apart from a taxi driver at the start, he is the only person in it.",
+   "with": "Charlie Chaplin"
   },
   {
    "id": "easy-street",
@@ -250,7 +271,10 @@
    "weight": 3,
    "breakPoints": [
     610
-   ]
+   ],
+   "line": "The police keep losing to one street, so they send the new guy. Alone.",
+   "about": "Charlie Chaplin joins the police and is given the roughest street in town, which belongs to one enormous bully. The street may be based on one from Chaplin's London childhood.",
+   "with": "Charlie Chaplin, Edna Purviance, Eric Campbell"
   },
   {
    "id": "immigrant",
@@ -284,7 +308,10 @@
    "weight": 3,
    "breakPoints": [
     830
-   ]
+   ],
+   "line": "He orders dinner, then finds the hole in his pocket where a coin was. The waiter is huge.",
+   "about": "Charlie Chaplin sails to America with nothing and meets a woman in the same trouble. It is on the Library of Congress list of American films worth keeping forever.",
+   "with": "Charlie Chaplin, Edna Purviance, Eric Campbell"
   },
   {
    "id": "rink",
@@ -336,7 +363,10 @@
    "weight": 3,
    "breakPoints": [
     630
-   ]
+   ],
+   "line": "This waiter works out the bill from the food on your shirt. He's better on skates.",
+   "about": "Charlie Chaplin is a terrible waiter who spends his breaks at the roller rink. The skating is all him: he had done a skating act on stage before he was in films.",
+   "with": "Charlie Chaplin, Edna Purviance, Eric Campbell"
   },
   {
    "id": "floorwalker",
@@ -370,7 +400,10 @@
    "weight": 3,
    "breakPoints": [
     740
-   ]
+   ],
+   "line": "The manager chases him down an escalator. It only goes up.",
+   "about": "A department store manager and his assistant are emptying the safe, and the assistant looks exactly like Charlie Chaplin. It is known as the first film to use an escalator for laughs.",
+   "with": "Charlie Chaplin, Eric Campbell, Lloyd Bacon"
   },
   {
    "id": "fireman",
@@ -404,7 +437,10 @@
    "weight": 3,
    "breakPoints": [
     730
-   ]
+   ],
+   "line": "A man's house is on fire. The fire department is in the middle of a game of checkers.",
+   "about": "Charlie Chaplin is the worst fireman at the station. Some of it was filmed backwards on purpose, so the horses gallop in reverse.",
+   "with": "Charlie Chaplin, Edna Purviance, Eric Campbell"
   },
   {
    "id": "count",
@@ -438,7 +474,10 @@
    "weight": 3,
    "breakPoints": [
     710
-   ]
+   ],
+   "line": "Two men at this party are pretending to be the count. The real count is on his way.",
+   "about": "Charlie Chaplin is visiting the cook when he finds the man who fired him upstairs, posing as a count. So he joins in. Watch what he does with the watermelon.",
+   "with": "Charlie Chaplin, Eric Campbell, Edna Purviance"
   },
   {
    "id": "bank",
@@ -472,7 +511,10 @@
    "weight": 3,
    "breakPoints": [
     460
-   ]
+   ],
+   "line": "Every morning he opens the giant steel vault. It's where he keeps his mop.",
+   "about": "Charlie Chaplin is a bank janitor who leaves flowers for the secretary. She thinks they are from the cashier, who is also named Charles.",
+   "with": "Charlie Chaplin, Edna Purviance"
   },
   {
    "id": "champion",
@@ -506,7 +548,10 @@
    "weight": 3,
    "breakPoints": [
     680
-   ]
+   ],
+   "line": "The other boxer is twice his size. His dog has noticed, and is getting in the ring.",
+   "about": "Charlie Chaplin and his bulldog wander into a boxing camp, and a horseshoe in his glove gets him a title fight. He boxed on film again sixteen years later, in City Lights.",
+   "with": "Charlie Chaplin, Edna Purviance, Bud Jamison"
   },
   {
    "id": "pay-day",
@@ -552,7 +597,10 @@
    "weight": 3,
    "breakPoints": [
     650
-   ]
+   ],
+   "line": "He gets home at five in the morning, just in time to pretend he's getting up.",
+   "about": "Charlie Chaplin works on a building site, hides some of his pay from his wife and stays out all night. It was his last two-reel comedy, the twenty-minute kind that made him famous.",
+   "with": "Charlie Chaplin, Phyllis Allen, Mack Swain"
   },
   {
    "id": "police",
@@ -586,7 +634,10 @@
    "weight": 3,
    "breakPoints": [
     720
-   ]
+   ],
+   "line": "A burglar puts his ear to the lock and turns the dial. He's breaking into the oven.",
+   "about": "Fresh out of prison, Charlie Chaplin runs into his old cellmate, who knows a house they could rob. The young woman who lives there offers them supper.",
+   "with": "Charlie Chaplin, Edna Purviance, Wesley Ruggles"
   },
   {
    "id": "shanghaied",
@@ -620,7 +671,10 @@
    "weight": 3,
    "breakPoints": [
     590
-   ]
+   ],
+   "line": "He helps kidnap a crew for a ship. Then somebody kidnaps him for it too.",
+   "about": "Charlie Chaplin wakes up at sea, where he has to serve dinner in a storm. The owner is planning to blow up the ship for the insurance money.",
+   "with": "Charlie Chaplin, Edna Purviance, Wesley Ruggles"
   },
   {
    "id": "general",
@@ -675,7 +729,10 @@
     2280,
     3140,
     3820
-   ]
+   ],
+   "line": "Someone stole his train, and his girlfriend was on it. He's chasing them on a bicycle.",
+   "about": "Buster Keaton is a Southern railroad engineer in the Civil War, going after the spies who took his engine. The train that falls through the burning bridge is a real train.",
+   "with": "Buster Keaton, Marion Mack"
   },
   {
    "id": "sherlock-jr",
@@ -734,7 +791,10 @@
     630,
     1350,
     2020
-   ]
+   ],
+   "line": "He walks into a movie and sits down on a bench. The movie cuts to a street. No bench.",
+   "about": "Buster Keaton runs the projector in a small town and dreams he is a great detective. He broke his neck doing one of the stunts and only found out years later.",
+   "with": "Buster Keaton, Kathryn McGuire, Ward Crane"
   },
   {
    "id": "our-hospitality",
@@ -783,7 +843,10 @@
     2300,
     3030,
     3720
-   ]
+   ],
+   "line": "This family wants to shoot him, but never while he's a guest. He's decided to stay over.",
+   "about": "Buster Keaton goes home to claim his inheritance and walks into an old family feud. He nearly drowned filming the river scenes.",
+   "with": "Buster Keaton, Natalie Talmadge, Joe Roberts"
   },
   {
    "id": "cameraman",
@@ -837,7 +900,10 @@
     1600,
     2530,
     3360
-   ]
+   ],
+   "line": "He buys a movie camera to impress a girl. A monkey turns out to be better at it.",
+   "about": "Buster Keaton tries to become a newsreel cameraman to be near a woman in the office. It was his first film for MGM, and he later called moving there the worst mistake of his career.",
+   "with": "Buster Keaton, Marceline Day"
   },
   {
    "id": "go-west",
@@ -891,7 +957,10 @@
     1530,
     2410,
     3320
-   ]
+   ],
+   "line": "His only friend out west is a cow, and they're about to sell her.",
+   "about": "Buster Keaton finds work on a ranch and gets attached to a cow named Brown Eyes. It ends with a whole herd loose in downtown Los Angeles.",
+   "with": "Buster Keaton, and Brown Eyes the cow"
   },
   {
    "id": "battling-butler",
@@ -946,7 +1015,10 @@
     2310,
     3020,
     3800
-   ]
+   ],
+   "line": "He lets a girl think he's a champion boxer. The champion has heard about it.",
+   "about": "Buster Keaton is a rich young man with the same name as a prizefighter, so he has to train for a fight he can't win. It is based on a stage musical.",
+   "with": "Buster Keaton, Sally O'Neil, Snitz Edwards"
   },
   {
    "id": "steamboat-bill-jr",
@@ -1001,7 +1073,10 @@
     2130,
     2790,
     3520
-   ]
+   ],
+   "line": "It's windy. A house falls on him. He happens to be standing where the window is.",
+   "about": "Buster Keaton is a riverboat captain's disappointing son, until a cyclone comes through. The falling wall was real, and he stood under it himself.",
+   "with": "Buster Keaton, Ernest Torrence, Marion Byron"
   },
   {
    "id": "boat",
@@ -1035,7 +1110,10 @@
    "weight": 1,
    "breakPoints": [
     870
-   ]
+   ],
+   "line": "The boat he built in the basement is bigger than the door. He takes it out anyway.",
+   "about": "Buster Keaton takes his wife and two small boys to sea in a homemade boat called the Damfino. When the Coast Guard asks who is calling, the name does not help.",
+   "with": "Buster Keaton, Sybil Seely"
   },
   {
    "id": "blacksmith",
@@ -1087,7 +1165,10 @@
    "weight": 1,
    "breakPoints": [
     670
-   ]
+   ],
+   "line": "A horse comes in for new shoes. She tries on a few pairs and checks them in the mirror.",
+   "about": "Buster Keaton helps out at a blacksmith's shop, shoeing horses and wrecking cars. In 2013 a film collector found a second version with a different ending.",
+   "with": "Buster Keaton, Joe Roberts, Virginia Fox"
   },
   {
    "id": "day-dreams",
@@ -1121,7 +1202,10 @@
    "weight": 1,
    "breakPoints": [
     550
-   ]
+   ],
+   "line": "He writes home that he's cleaning up on Wall Street. He's the street sweeper.",
+   "about": "Buster Keaton goes to the city to earn enough to marry his girl, and writes to her about each new job. It is best known for the scene where he runs inside a ferry's paddle wheel.",
+   "with": "Buster Keaton, Renée Adorée"
   },
   {
    "id": "my-wifes-relations",
@@ -1155,7 +1239,10 @@
    "weight": 1,
    "breakPoints": [
     710
-   ]
+   ],
+   "line": "He goes to court about a broken window and comes out married. She has four brothers.",
+   "about": "A judge who only speaks Polish marries Buster Keaton to a stranger by mistake. Her family treats him badly until they decide he must be rich.",
+   "with": "Buster Keaton, Kate Price, Joe Roberts"
   },
   {
    "id": "balloonatic",
@@ -1189,7 +1276,10 @@
    "weight": 1,
    "breakPoints": [
     650
-   ]
+   ],
+   "line": "The balloon took off while he was on top of it, putting up the flag.",
+   "about": "Buster Keaton lands in the wilderness and meets a young woman who is much better at camping than he is. It is one of his last silent shorts.",
+   "with": "Buster Keaton, Phyllis Haver"
   },
   {
    "id": "love-nest",
@@ -1220,7 +1310,13 @@
     "proof": "https://archive.org/details/yorkmba99_hotmail_Tln"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    470
+   ],
+   "line": "This captain throws men overboard, then a wreath. The new guy brings his own wreath.",
+   "about": "Buster Keaton sails off to forget a girl and is picked up by the wrong ship. It was the last short film from his own studio before he moved on to features.",
+   "with": "Buster Keaton, Joe Roberts, Virginia Fox"
   },
   {
    "id": "high-sign",
@@ -1254,7 +1350,10 @@
    "weight": 1,
    "breakPoints": [
     660
-   ]
+   ],
+   "line": "He's hired to protect a man and to kill the same man. He takes both jobs.",
+   "about": "Buster Keaton bluffs his way into a job at a shooting gallery run by a gang. It was the first short he made on his own, and he kept it on the shelf for a year.",
+   "with": "Buster Keaton, Bartine Burkett"
   },
   {
    "id": "convict-13",
@@ -1288,7 +1387,10 @@
    "weight": 1,
    "breakPoints": [
     520
-   ]
+   ],
+   "line": "Knocked out by his own golf ball, he wakes up dressed as a prisoner.",
+   "about": "An escaped prisoner trades clothes with Buster Keaton on a golf course, and the guards are not far behind. Joe Roberts plays the biggest prisoner in the place.",
+   "with": "Buster Keaton, Sybil Seely, Joe Roberts"
   },
   {
    "id": "goat",
@@ -1322,7 +1424,10 @@
    "weight": 1,
    "breakPoints": [
     650
-   ]
+   ],
+   "line": "The man on the wanted poster is having dinner at the police chief's house.",
+   "about": "Buster Keaton is mistaken for a killer named Dead Shot Dan. Look for the train that drives straight up to the camera with him sitting on the front.",
+   "with": "Buster Keaton, Virginia Fox, Joe Roberts"
   },
   {
    "id": "butcher-boy",
@@ -1374,7 +1479,10 @@
    "weight": 1,
    "breakPoints": [
     730
-   ]
+   ],
+   "line": "He came in to buy molasses. It's in his hat, and his foot is stuck to the floor.",
+   "about": "This is the first film Buster Keaton was ever in. He plays a customer. The butcher is Roscoe Arbuckle, who later sneaks into his girlfriend's boarding school.",
+   "with": "Roscoe Arbuckle, Buster Keaton, Al St. John"
   },
   {
    "id": "cook",
@@ -1426,7 +1534,10 @@
    "weight": 1,
    "breakPoints": [
     600
-   ]
+   ],
+   "line": "The cook throws the food. The waiter catches it. Nobody here knows how spaghetti works.",
+   "about": "Roscoe Arbuckle cooks and Buster Keaton waits tables. The film was lost for decades, until a copy turned up in Norway in 1998.",
+   "with": "Roscoe Arbuckle, Buster Keaton, Al St. John"
   },
   {
    "id": "garage",
@@ -1478,7 +1589,10 @@
    "weight": 1,
    "breakPoints": [
     660
-   ]
+   ],
+   "line": "This garage is also the fire station. It's also on fire.",
+   "about": "Roscoe Arbuckle and Buster Keaton fix cars and put out fires, not always in that order. It was the last short film they made as a team.",
+   "with": "Roscoe Arbuckle, Buster Keaton, Molly Malone"
   },
   {
    "id": "one-week",
@@ -1512,7 +1626,10 @@
    "weight": 1,
    "breakPoints": [
     660
-   ]
+   ],
+   "line": "Their new house came in numbered boxes, and somebody changed the numbers.",
+   "about": "Newlyweds Buster Keaton and Sybil Seely put the house up anyway. The house that spins in the storm was full size and sat on a turntable.",
+   "with": "Buster Keaton, Sybil Seely, Joe Roberts"
   },
   {
    "id": "cops",
@@ -1546,7 +1663,10 @@
    "weight": 1,
    "breakPoints": [
     470
-   ]
+   ],
+   "line": "He's moving a wagon of furniture. Every policeman in the city would like a word.",
+   "about": "Buster Keaton tries to go into business to win a girl, and drives into the yearly police parade. In 1997 the Library of Congress picked it as a film worth keeping forever.",
+   "with": "Buster Keaton, Virginia Fox, Joe Roberts"
   },
   {
    "id": "scarecrow",
@@ -1604,7 +1724,10 @@
    "weight": 1,
    "breakPoints": [
     530
-   ]
+   ],
+   "line": "In this house the record player is the stove, and the salt comes down on a string.",
+   "about": "Buster Keaton and his very large roommate both want to marry the farmer's daughter. Watch for Luke the dog, who chases him around the top of a wall.",
+   "with": "Buster Keaton, Joe Roberts, Sybil Seely"
   },
   {
    "id": "electric-house",
@@ -1638,7 +1761,10 @@
    "weight": 1,
    "breakPoints": [
     560
-   ]
+   ],
+   "line": "He got the wrong diploma, so he's an electrician now, and the stairs are moving.",
+   "about": "A rich man hires Buster Keaton to fill his house with gadgets, and the real electrician comes back to rewire them. Keaton broke his ankle on the stairs on the first try and had to start over.",
+   "with": "Buster Keaton, Virginia Fox, Joe Roberts"
   },
   {
    "id": "neighbors",
@@ -1696,7 +1822,10 @@
    "weight": 1,
    "breakPoints": [
     480
-   ]
+   ],
+   "line": "Her father said no. So he's at her window, standing on a man who's standing on a man.",
+   "about": "Buster Keaton and Virginia Fox are in love across a backyard fence, and their families are not. The men he stands on are real acrobats, the Flying Escalantes.",
+   "with": "Buster Keaton, Virginia Fox, Joe Roberts"
   },
   {
    "id": "safety-last",
@@ -1751,7 +1880,10 @@
     2190,
     2880,
     3690
-   ]
+   ],
+   "line": "His friend was going to climb the building. A cop is chasing his friend, so he climbs.",
+   "about": "Harold Lloyd works in a department store and plans a stunt to bring in customers. It ends with him hanging from the hands of a giant clock, high over the street.",
+   "with": "Harold Lloyd, Mildred Davis, Bill Strother"
   },
   {
    "id": "kid-brother",
@@ -1806,7 +1938,10 @@
     2420,
     3270,
     4100
-   ]
+   ],
+   "line": "As she walks away over the hill, he climbs higher and higher up a tree to keep waving.",
+   "about": "Harold Lloyd is the sheriff's youngest son, left out of everything until the town's money is stolen. Watch for the monkey wearing his shoes.",
+   "with": "Harold Lloyd, Jobyna Ralston"
   },
   {
    "id": "freshman",
@@ -1836,7 +1971,16 @@
     "proof": "https://archive.org/details/thefreshmanpart1"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    820,
+    1660,
+    2420,
+    3230
+   ],
+   "line": "His suit isn't finished, so he wears it to the dance and brings the tailor.",
+   "about": "Harold Lloyd arrives at college sure he'll be popular, and he is the only one who doesn't know he's the joke. It was the biggest hit of his silent films.",
+   "with": "Harold Lloyd, Jobyna Ralston"
   },
   {
    "id": "girl-shy",
@@ -1866,7 +2010,16 @@
     "proof": "https://archive.org/details/girlshy"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    850,
+    1510,
+    2250,
+    3020
+   ],
+   "line": "He's too shy to speak to women, so he has written a book about how to do it.",
+   "about": "Harold Lloyd is a tailor's helper with a stutter who falls for a rich young woman on a train. It ends in one long race across the city to stop her wedding.",
+   "with": "Harold Lloyd, Jobyna Ralston"
   },
   {
    "id": "speedy",
@@ -1916,7 +2069,10 @@
     2900,
     3580,
     4420
-   ]
+   ],
+   "line": "Babe Ruth gets into his taxi. A minute later, Babe Ruth would like to get out.",
+   "about": "Harold Lloyd can't keep a job, but he can try to save New York's last horse-drawn streetcar. Babe Ruth plays himself. It was Lloyd's last silent film.",
+   "with": "Harold Lloyd, Ann Christy, Babe Ruth"
   },
   {
    "id": "never-weaken",
@@ -1969,7 +2125,10 @@
    "breakPoints": [
     540,
     1150
-   ]
+   ],
+   "line": "A steel beam comes in through the office window and leaves with him and his chair.",
+   "about": "Harold Lloyd has a blindfold on when it happens, and decides he must be in heaven. He worked out his high-building comedy here, two years before Safety Last!",
+   "with": "Harold Lloyd, Mildred Davis"
   },
   {
    "id": "high-and-dizzy",
@@ -2000,7 +2159,13 @@
     "proof": "https://archive.org/details/BillSpragueCollectionHIGHANDDIZZYHAROLDLLOYD"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "breakPoints": [
+    760
+   ],
+   "line": "She sleepwalks onto a ledge. He goes out to get her. She goes in and shuts the window.",
+   "about": "Harold Lloyd is a new doctor, and she is his only patient. It is one of his first comedies set high up on the outside of a building.",
+   "with": "Harold Lloyd, Mildred Davis, Roy Brooks"
   },
   {
    "id": "now-or-never",
@@ -2053,7 +2218,10 @@
    "breakPoints": [
     620,
     1400
-   ]
+   ],
+   "line": "No ticket, so he's on the roof of the train. There's a tunnel coming.",
+   "about": "Harold Lloyd is minding a little girl who isn't his and hiding from the conductor. He also spends part of the trip underneath the train.",
+   "with": "Harold Lloyd, Mildred Davis, Anna Mae Bilson"
   },
   {
    "id": "i-do",
@@ -2099,7 +2267,10 @@
    "weight": 1,
    "breakPoints": [
     810
-   ]
+   ],
+   "line": "They're babysitting two boys, listed in the credits as The Disturbance and The Annoyance.",
+   "about": "Harold Lloyd and Mildred Davis look after her brother's kids for one night. The wedding at the start is a cartoon. The two stars got married for real two years later.",
+   "with": "Harold Lloyd, Mildred Davis, Noah Young"
   },
   {
    "id": "hog-wild",
@@ -2133,7 +2304,10 @@
    "weight": 2,
    "breakPoints": [
     600
-   ]
+   ],
+   "line": "Mrs. Hardy wants Japan on the radio. Step one is the antenna. Step two is the pond.",
+   "about": "Oliver Hardy goes up on the roof, and Stan Laurel has come over to help. It ends with a ladder standing up in a moving car.",
+   "with": "Stan Laurel, Oliver Hardy, Fay Holderness"
   },
   {
    "id": "perfect-day",
@@ -2167,7 +2341,10 @@
    "weight": 2,
    "breakPoints": [
     660
-   ]
+   ],
+   "line": "The neighbors have waved goodbye to this car several times. It hasn't moved.",
+   "about": "Laurel and Hardy are trying to leave for a picnic with their wives and an uncle with a sore foot. The film was going to reach the picnic, but the car was funnier.",
+   "with": "Stan Laurel, Oliver Hardy, Edgar Kennedy"
   },
   {
    "id": "brats",
@@ -2201,7 +2378,10 @@
    "weight": 2,
    "breakPoints": [
     580
-   ]
+   ],
+   "line": "Laurel and Hardy are home with the kids, who are also Laurel and Hardy.",
+   "about": "Stan Laurel and Oliver Hardy play two fathers and their own small sons. The boys' scenes were filmed on giant furniture.",
+   "with": "Stan Laurel, Oliver Hardy"
   },
   {
    "id": "putting-pants-on-philip",
@@ -2253,7 +2433,10 @@
    "weight": 1,
    "breakPoints": [
     650
-   ]
+   ],
+   "line": "His nephew arrives from Scotland in a kilt. The rest of the day is about pants.",
+   "about": "Oliver Hardy meets Stan Laurel off the boat and takes him straight to a tailor. It is often called their first official film as a team.",
+   "with": "Stan Laurel, Oliver Hardy"
   },
   {
    "id": "second-hundred-years",
@@ -2299,7 +2482,10 @@
    "weight": 1,
    "breakPoints": [
     730
-   ]
+   ],
+   "line": "Two escaped prisoners are dressed as painters. A cop is watching, so they have to paint.",
+   "about": "Laurel and Hardy break out of prison and end up as guests of honor at the governor's dinner. Their hair is that short because they shaved their heads for it.",
+   "with": "Stan Laurel, Oliver Hardy"
   },
   {
    "id": "do-detectives-think",
@@ -2345,7 +2531,10 @@
    "weight": 1,
    "breakPoints": [
     790
-   ]
+   ],
+   "line": "A judge needs brave detectives. He gets the worst in the world and the second worst.",
+   "about": "Laurel and Hardy are guarding a judge from an escaped killer, who is already in the house as the new butler. It is the first film where they wear the bowler hats.",
+   "with": "Stan Laurel, Oliver Hardy, James Finlayson"
   },
   {
    "id": "trolley-troubles",
@@ -2382,7 +2571,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Trolley_Troubles_(1927).webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "line": "The trolley is out of control. The driver is a rabbit, so he takes off his foot for luck.",
+   "about": "Oswald the Lucky Rabbit takes a full trolley up a very steep hill and then down it. It was the first Oswald cartoon in theaters, made by Walt Disney before there was a Mickey Mouse.",
+   "with": "Oswald the Lucky Rabbit"
   },
   {
    "id": "mechanical-cow",
@@ -2413,7 +2605,10 @@
     "proof": "https://archive.org/details/kid-pics-seven-dwarfs-amvest"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "line": "Before this rabbit can sell any milk, he has to get his robot cow out of bed.",
+   "about": "Oswald the Lucky Rabbit's milk route turns into a kidnapping. A year later Walt Disney lost the rights to Oswald and came up with a mouse instead.",
+   "with": "Oswald the Lucky Rabbit"
   },
   {
    "id": "plane-crazy",
@@ -2456,7 +2651,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Plane_Crazy_(1928),_no_sound.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "line": "Mickey Mouse builds an airplane at home. The engine is a dachshund.",
+   "about": "Mickey takes Minnie flying, and she does not enjoy it. It was the first Mickey Mouse cartoon made, though Steamboat Willie got to theaters first.",
+   "with": "Mickey Mouse, Minnie Mouse"
   },
   {
    "id": "great-guns",
@@ -2487,7 +2685,10 @@
     "proof": "https://commons.wikimedia.org/wiki/File:Great_Guns!_(1927)_silent_version.webm"
    },
    "tier": "silent",
-   "weight": 1
+   "weight": 1,
+   "line": "A cannonball hits the rabbit. The nurse pours him into a cocktail shaker and shakes.",
+   "about": "Oswald the Lucky Rabbit joins the army and is up against a mouse pilot and a very large bear. This is Walt Disney in 1927, the year before Mickey.",
+   "with": "Oswald the Lucky Rabbit"
   },
   {
    "id": "dizzy-dishes",
@@ -2518,7 +2719,10 @@
     "proof": "https://archive.org/details/DizzyDishes1930Talkartoon"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "A gorilla ordered the duck. The waiter is on stage, dancing with it.",
+   "about": "A waiter named Bimbo forgets his job when a singer comes on stage. She is Betty Boop in her first cartoon, back when she still had dog ears.",
+   "with": "Betty Boop, Bimbo"
   },
   {
    "id": "steamboat-willie-1928",
@@ -2549,7 +2753,10 @@
     "proof": "https://archive.org/details/steamboat-willie-16mm-film-scan-4k-lossless"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "A goat eats the sheet music. That's fine. Now they can play the goat.",
+   "about": "Mickey Mouse turns the animals on a riverboat into a band. It was the first Mickey cartoon in theaters, and one of the first cartoons where the sound matched the picture.",
+   "with": "Mickey Mouse, Minnie Mouse, Pete"
   },
   {
    "id": "felix-astronomeous",
@@ -2602,7 +2809,10 @@
     "proof": "https://archive.org/details/FelixAstronomeous1928"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "A cat shoots an arrow at Mars. It gives a man on Saturn a flat tire.",
+   "about": "Felix the Cat has promised a crowd of cats that they can all live on Mars, so he climbs up to check. He was a cartoon star years before Mickey Mouse.",
+   "with": "Felix the Cat"
   },
   {
    "id": "big-buck-bunny",
@@ -2661,7 +2871,10 @@
     "proof": "https://creativecommons.org/licenses/by/3.0/"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "Three bullies pick on the gentlest rabbit in the forest. He's sharpening sticks now.",
+   "about": "A very large rabbit gets even with a flying squirrel and two friends. The Blender Institute made it with free software and gave it away.",
+   "with": "a rabbit, a flying squirrel, a squirrel and a chinchilla"
   },
   {
    "id": "wing-it",
@@ -2714,7 +2927,10 @@
     "proof": "https://creativecommons.org/licenses/by/4.0/"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "The cat is still working through the checklist. The dog has found the launch button.",
+   "about": "A careful cat and an excited dog try to launch a homemade spaceship. Rik Schutte wrote and directed it at Blender Studio.",
+   "with": "a cat and a dog"
   },
   {
    "id": "caminandes-1",
@@ -2767,7 +2983,10 @@
     "proof": "https://creativecommons.org/licenses/by/3.0/"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "A llama puts one careful foot on the road. Here comes the truck.",
+   "about": "Koro the llama wants to get across one road in Patagonia. It is the first of three short cartoons directed by Pablo Vazquez.",
+   "with": "Koro the llama"
   },
   {
    "id": "caminandes-2",
@@ -2820,7 +3039,10 @@
     "proof": "https://creativecommons.org/licenses/by-sa/3.0/"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "The good food is behind an electric fence. The llama checks if it's on. He checks a lot.",
+   "about": "Koro the llama wants the bushes on the other side. It is the second Caminandes cartoon, directed by Pablo Vazquez.",
+   "with": "Koro the llama"
   },
   {
    "id": "caminandes-3",
@@ -2873,7 +3095,10 @@
     "proof": "https://creativecommons.org/licenses/by/3.0/"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "There's one berry left. A llama saw it first. So did a penguin.",
+   "about": "Koro the llama and a small penguin named Oti are after the last food of the winter. It is the third Caminandes cartoon, directed by Pablo Vazquez.",
+   "with": "Koro the llama, Oti the penguin"
   },
   {
    "id": "glass-half",
@@ -2924,7 +3149,10 @@
     "proof": "https://creativecommons.org/licenses/by/4.0/"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "Two strangers are arguing about art in a made-up language. There's one painting left.",
+   "about": "They have fought about every other picture in the gallery. Beorn Leonard directed it for the Blender Institute, and it was made in about seven weeks.",
+   "with": "two people with opinions"
   },
   {
    "id": "spring",
@@ -2975,7 +3203,10 @@
     "proof": "https://creativecommons.org/licenses/by/4.0/"
    },
    "tier": "sound",
-   "weight": 2
+   "weight": 2,
+   "line": "It's still winter. A girl and her dog go down into the forest to see about that.",
+   "about": "A young shepherd wakes the old spirits who have been freezing the forest. Andreas Goralczyk wrote and directed it for Blender Studio, and nobody says a word in it.",
+   "with": "a girl and her dog"
   },
   {
    "id": "voyage-lune-1902",
@@ -3006,7 +3237,10 @@
    "tier": "silent",
    "weight": 1,
    "everyDays": 4,
-   "restDay": 0
+   "restDay": 0,
+   "line": "Six professors get in a cannon and are fired at the moon. They hit it in the eye.",
+   "about": "Georges Méliès, a stage magician, plays the leader of the trip. It is one of the first science fiction films ever made.",
+   "with": "Georges Méliès, Bleuette Bernon"
   },
   {
    "id": "voyage-impossible-1904",
@@ -3058,7 +3292,10 @@
    "restDay": 1,
    "breakPoints": [
     570
-   ]
+   ],
+   "line": "A train drives off a mountain and keeps going up. The sun eats it. The sun is sorry.",
+   "about": "A travel club sets out to see the sun by car, train and submarine. Georges Méliès made it two years after A Trip to the Moon, and this copy was colored by hand.",
+   "with": "Georges Méliès, Fernande Albany"
   },
   {
    "id": "conquete-pole-1912",
@@ -3107,7 +3344,10 @@
    "tier": "silent",
    "weight": 1,
    "everyDays": 4,
-   "restDay": 2
+   "restDay": 2,
+   "line": "Explorers reach the North Pole. A giant lives there. He eats one, then gives him back.",
+   "about": "A professor flies his team to the Pole in a plane with a bird's head. Georges Méliès plays the professor. It is one of the last films he made.",
+   "with": "Georges Méliès"
   },
   {
    "id": "royaume-fees-1903",
@@ -3159,7 +3399,10 @@
    "restDay": 3,
    "breakPoints": [
     470
-   ]
+   ],
+   "line": "A witch takes the princess. The prince looks under the sea, then comes home by whale.",
+   "about": "A fairy tale with a flying chariot, a giant lobster and a sea king. Georges Méliès plays the prince, and this copy was colored by hand.",
+   "with": "Georges Méliès, Marguerite Thévenard, Bleuette Bernon"
   },
   {
    "id": "lost-world-1925",
@@ -3195,7 +3438,10 @@
     1630,
     2470,
     3240
-   ]
+   ],
+   "line": "A professor says he saw a dinosaur. Nobody believes him, so he brings it to London.",
+   "about": "Explorers find dinosaurs alive in South America. Willis O'Brien moved the models a tiny bit at a time, eight years before he did the same for King Kong.",
+   "with": "Wallace Beery, Bessie Love, Lloyd Hughes, Lewis Stone"
   },
   {
    "id": "he-ghosted-me",
@@ -3227,7 +3473,10 @@
     "proof": "https://riahstudio.github.io/riah-tv/clips/he-ghosted-me.mp4"
    },
    "tier": "drop-in",
-   "weight": 1
+   "weight": 1,
+   "line": "They've been together a year and she still hasn't seen his car. It's invisible.",
+   "about": "A one-minute love story inside a video game. Gary's blinkers are a cheat code that makes his car disappear. Made by Riah Studio.",
+   "with": "Gary and his date"
   },
   {
    "id": "forecast-everywhere",
@@ -3270,7 +3519,10 @@
     "proof": "https://riahstudio.github.io/riah-tv/clips/forecast-everywhere.mp4"
    },
    "tier": "drop-in",
-   "weight": 1
+   "weight": 1,
+   "line": "Here's the weather for the back of your couch. Then it's Skip, live in a bounce house.",
+   "about": "Dale has the forecast for places that never get one, including a church potluck. Made by Riah Studio.",
+   "with": "Dale and Skip"
   },
   {
    "id": "up-all-night-shopping",
@@ -3306,7 +3558,10 @@
     "proof": "https://riahstudio.github.io/riah-tv/clips/up-all-night-shopping.mp4"
    },
    "tier": "drop-in",
-   "weight": 1
+   "weight": 1,
+   "line": "At 2 a.m. they're selling a jar that saves your time on hold. Price: one minute.",
+   "about": "A very late infomercial for something you can't buy. Made by Riah Studio.",
+   "with": "Lonnie and Judy"
   },
   {
    "id": "coachs-story-time",
@@ -3349,7 +3604,10 @@
     "proof": "https://riahstudio.github.io/riah-tv/clips/coachs-story-time.mp4"
    },
    "tier": "drop-in",
-   "weight": 1
+   "weight": 1,
+   "line": "A football coach reads Goldilocks to some four-year-olds. He has drawn up plays.",
+   "about": "It's Goldilocks, told like halftime. The assistant coach would like to point out that the children are four years old. Made by Riah Studio.",
+   "with": "a coach, an assistant coach and some four-year-olds"
   }
  ],
  "specials": [
@@ -3370,7 +3628,10 @@
    "tv": {
     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/captain-mullet-pilot.mp4",
     "height": 1080
-   }
+   },
+   "line": "An 80s cartoon hero crash-lands on purpose and walks into every trap. It's working.",
+   "about": "Captain Mullet flies to MacGuffin Island to get the Sacred MacGuffin back from the Global Overlords of Super Evil. The first episode, by Bob Clark Dammit and Riah Reckless.",
+   "with": "Captain Mullet, Generico, Moxy"
   }
  ],
  "bumpers": [
