@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.10';
-const RELEASED = '2026-12-21'; // v0.7.10: Working slogan ("Weapons-grade nonsense.") + updated channel description metadata
+const VERSION = '0.7.11';
+const RELEASED = '2026-12-28'; // v0.7.11: Riah B-Roll commercial, once a day at different times (Captain, 2026-12-28)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

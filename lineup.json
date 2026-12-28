@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-24",
+ "built": "2026-12-28",
  "programs": [
   {
    "id": "animal-crackers",
@@ -3608,6 +3608,51 @@
    "line": "A football coach reads Goldilocks to some four-year-olds. He has drawn up plays.",
    "about": "It's Goldilocks, told like halftime. The assistant coach would like to point out that the children are four years old. Made by Riah Studio.",
    "with": "a coach, an assistant coach and some four-year-olds"
+  },
+  {
+   "id": "riah-b-roll-commercial",
+   "title": "Riah B-Roll",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "short",
+   "seconds": 30,
+   "pools": [],
+   "dropIn": {
+    "blocks": [
+     "morning",
+     "showcase",
+     "makers",
+     "cinema",
+     "prime",
+     "late",
+     "overnight"
+    ],
+    "perDay": [
+     1,
+     1
+    ],
+    "between": true
+   },
+   "silent": false,
+   "funny": null,
+   "sources": [
+    {
+     "url": "https://riahstudio.github.io/riah-tv/clips/riah-b-roll-commercial.mp4",
+     "type": "video/mp4",
+     "height": 1080
+    }
+   ],
+   "page": "https://riahstudio.github.io/riah-tv/clips/riah-b-roll-commercial.mp4",
+   "credit": "Riah B-Roll by Riah Studio",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://riahstudio.github.io/riah-tv/clips/riah-b-roll-commercial.mp4"
+   },
+   "tier": "drop-in",
+   "weight": 1,
+   "line": "Somewhere in years of phone videos, a man falls off a mechanical bull.",
+   "about": "A commercial for Riah B-Roll, an app that finds the shot you know you filmed. Made by Riah Studio.",
+   "with": "a man, a bull, a cat and a submarine"
   }
  ],
  "specials": [
