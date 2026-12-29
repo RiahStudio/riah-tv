@@ -95,7 +95,14 @@ export function blockBounds(date) {
   const next = addDays(date, 1);
   const [h0, m0] = hm(DAY_START);
   const dayEnd = zonedEpoch(next.y, next.mo, next.d, h0, m0, TZ);
-  return GRID.map((b, i) => ({ ...b, startEpoch: starts[i], endEpoch: i + 1 < GRID.length ? starts[i + 1] : dayEnd }));
+  const isFri = new Date(Date.UTC(date.y, date.mo - 1, date.d)).getUTCDay() === 5;
+  return GRID.map((b, i) => {
+    // Weekly isolated Comedy-Horror block (Captain, 2026-12-29: Friday late night only, comedy-first).
+    const fridayLate = isFri && b.id === 'late'
+      ? { name: 'Comedy-Horror Late Night', pool: 'comedy-horror', features: 2 }
+      : {};
+    return { ...b, ...fridayLate, startEpoch: starts[i], endEpoch: i + 1 < GRID.length ? starts[i + 1] : dayEnd };
+  });
 }
 
 // ---------- building a block ----------
@@ -340,8 +347,13 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   // A title Captain kept to certain blocks (onlyBlocks, from programming.json) sits out the rest.
   const onAir = lib.programs.filter((p) => p.pools.length && !p.shelved && !p.dropIn && restDayOk(p, dateKey)
     && (!p.onlyBlocks || p.onlyBlocks.includes(block.id)));
-  const pool = block.pool === 'all' ? onAir : onAir.filter((p) => p.pools.includes(block.pool));
-  const fillers = onAir.filter((p) => p.seconds <= FILLER_MAX && (block.pool === 'all' || p.pools.includes(block.pool) || p.pools.includes('shorts')));
+  // Comedy-horror titles stay isolated to the Friday Comedy-Horror Late Night block (Captain, 2026-12-29)
+  // and never leak into Overnight ('all'), daytime blocks, or gap fillers.
+  const horrorOnly = (p) => p.pools.length > 0 && p.pools.every((k) => k === 'comedy-horror');
+  const pool = block.pool === 'all' ? onAir.filter((p) => !horrorOnly(p)) : onAir.filter((p) => p.pools.includes(block.pool));
+  const fillers = onAir.filter((p) => (block.pool === 'comedy-horror'
+    ? p.kind !== 'feature' && p.pools.includes('comedy-horror')
+    : p.seconds <= FILLER_MAX && !horrorOnly(p) && (block.pool === 'all' || p.pools.includes(block.pool) || p.pools.includes('shorts'))));
 
   // Pads a gap with short programs, then an intermission card for what's left.
   const fillGap = (gap) => {
@@ -368,8 +380,8 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
     while (until - t > 0 && t < after) {
       const ok = pool.filter(fits);
       if (!ok.length) { fillGap(until - t); break; }
-      // Anchor the block with its features, spaced at least half an hour apart.
-      const wantFeature = features < (block.features || 0) && t - lastFeatureEnd >= HALF_HOUR;
+      // Anchor the block with its features, spaced at least half an hour apart (back-to-back allowed in the 3-hour Comedy-Horror block).
+      const wantFeature = features < (block.features || 0) && t - lastFeatureEnd >= (block.pool === 'comedy-horror' ? 0 : HALF_HOUR);
       const feats = ok.filter((p) => p.kind === 'feature');
       const shorts = ok.filter((p) => p.kind !== 'feature');
       const pick = wantFeature && feats.length ? best(feats) : best(shorts.length && (block.features || 0) > 0 ? shorts : ok);
@@ -393,10 +405,12 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
   drops.forEach((d, i) => {
     if (d.p.dropIn.between) {
       const after = Math.max(d.at, (day.dropAt?.get(d.p.id) ?? -Infinity) + DROP_GAP);
-      const fixed = drops.slice(i + 1).find((x) => !x.p.dropIn.between)?.at ?? end;
+      const fixedIdx = drops.findIndex((x, k) => k > i && !x.p.dropIn.between);
+      const fixed = fixedIdx >= 0 ? drops[fixedIdx].at : end;
+      const reserve = drops.slice(i, fixedIdx >= 0 ? fixedIdx : drops.length).reduce((n, x) => n + x.p.seconds, 0);
       const held = d.p.dropIn.inBreaks && { at: after, p: d.p, taken: false };
       if (held) (day.promoWant || (day.promoWant = new Map())).set(d.p.id, held);
-      if (after > t) fill(Math.min(end, fixed) - d.p.seconds, after);
+      if (after > t) fill(Math.min(end, fixed) - reserve, after);
       if (held) { day.promoWant.delete(d.p.id); if (held.taken) return; }
       if (t + d.p.seconds > Math.min(end, fixed)) return;
       (day.dropAt || (day.dropAt = new Map())).set(d.p.id, t);

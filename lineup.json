@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-28",
+ "built": "2026-12-29",
  "programs": [
   {
    "id": "animal-crackers",
@@ -2815,6 +2815,891 @@
    "with": "Felix the Cat"
   },
   {
+   "id": "meet-john-doe",
+   "title": "Meet John Doe",
+   "year": 1941,
+   "group": "Classic Comedy",
+   "kind": "feature",
+   "seconds": 7371,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/meet-john-doe-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/meet_john_doe",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/Meet_John_Doe"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A fired reporter invents a man threatening to jump off City Hall. Now she needs one.",
+   "about": "Barbara Stanwyck hires drifter Gary Cooper to play the fake everyman from her newspaper column, and half the country starts a club around him. Frank Capra directed it.",
+   "with": "Gary Cooper, Barbara Stanwyck, Edward Arnold, Walter Brennan"
+  },
+  {
+   "id": "cyrano-de-bergerac-1950",
+   "title": "Cyrano de Bergerac",
+   "year": 1950,
+   "group": "Classic Comedy",
+   "kind": "feature",
+   "seconds": 6773,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/cyrano-de-bergerac-1950-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/Cyrano_DeBergerac",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(1950_film)"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "He writes the love letters and whispers from the dark. Another man gets the kiss.",
+   "about": "Jose Ferrer plays the swordsman and poet with a huge nose and a bigger mouth, helping a handsome friend woo the woman he loves himself. Ferrer won the Oscar for the role.",
+   "with": "Jose Ferrer, Mala Powers, William Prince"
+  },
+  {
+   "id": "the-little-princess-1939",
+   "title": "The Little Princess",
+   "year": 1939,
+   "group": "Classic Comedy",
+   "kind": "feature",
+   "seconds": 5575,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://archive.org/download/TheLittlePrincess1939/The_Little_Princess.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/TheLittlePrincess1939",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/The_Little_Princess_(1939_film)"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "When her father goes missing at war, the boarding school puts her in the attic.",
+   "about": "Shirley Temple plays Sara Crewe, a rich girl turned scullery maid who refuses to give up on her father or her manners. It was her first feature filmed completely in Technicolor.",
+   "with": "Shirley Temple, Richard Greene, Anita Louise, Ian Hunter, Arthur Treacher"
+  },
+  {
+   "id": "the-flying-deuces",
+   "title": "The Flying Deuces",
+   "year": 1939,
+   "group": "Laurel & Hardy",
+   "kind": "feature",
+   "seconds": 4073,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 5,
+   "sources": [
+    {
+     "url": "https://archive.org/download/TheFlyingDeuces/The_Flying_Deuces.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/TheFlyingDeuces",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/The_Flying_Deuces"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "Ollie joins the Foreign Legion to forget a girl. Stan comes along to help him forget.",
+   "about": "Laurel and Hardy sign up in Paris after a waitress turns Oliver down, then spend the rest of the film trying to escape the fort. It ends with a runaway airplane.",
+   "with": "Stan Laurel, Oliver Hardy, Jean Parker, James Finlayson"
+  },
+  {
+   "id": "my-favorite-brunette",
+   "title": "My Favorite Brunette",
+   "year": 1947,
+   "group": "Screwball Comedy",
+   "kind": "feature",
+   "seconds": 5204,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/my-favorite-brunette-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/my_favorite_brunette",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/My_Favorite_Brunette"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A baby photographer watches the office next door and gets hired as a private eye.",
+   "about": "Bob Hope steps into a real murder and kidnapping case with Dorothy Lamour, Peter Lorre and Lon Chaney Jr. Look for surprise walk-ons by Bing Crosby and Alan Ladd.",
+   "with": "Bob Hope, Dorothy Lamour, Peter Lorre, Lon Chaney Jr"
+  },
+  {
+   "id": "the-great-rupert",
+   "title": "The Great Rupert",
+   "year": 1950,
+   "group": "Classic Comedy",
+   "kind": "feature",
+   "seconds": 5290,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://archive.org/download/the-great-rupert_202601/The%20Great%20Rupert.ia.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/the-great-rupert_202601",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/The_Great_Rupert"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A dancing squirrel hides in the ceiling, and cash starts floating down every week.",
+   "about": "Jimmy Durante plays an out-of-work vaudeville acrobat whose family moves into a house with a stingy landlord and a very busy squirrel. George Pal animated Rupert by hand.",
+   "with": "Jimmy Durante, Terry Moore, Tom Drake, Frank Orth"
+  },
+  {
+   "id": "the-sin-of-harold-diddlebock",
+   "title": "The Sin of Harold Diddlebock",
+   "year": 1947,
+   "group": "Harold Lloyd",
+   "kind": "feature",
+   "seconds": 5378,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://archive.org/download/the-sin-of-harold-diddlebock-1947/The%20Sin%20of%20Harold%20Diddlebock%20%281947%29.mp4",
+     "type": "video/mp4",
+     "height": 384,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/the-sin-of-harold-diddlebock-1947",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/The_Sin_of_Harold_Diddlebock"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "He worked the same desk for twenty-two years. His first drink buys a circus with a lion.",
+   "about": "Harold Lloyd picks up his college hero from The Freshman decades later, gets fired with a gold watch and goes on one wild afternoon bender. Preston Sturges wrote and directed it.",
+   "with": "Harold Lloyd, Frances Ramsden, Jimmy Conlin, Raymond Walburn"
+  },
+  {
+   "id": "the-golf-specialist",
+   "title": "The Golf Specialist",
+   "year": 1930,
+   "group": "W.C. Fields",
+   "kind": "short",
+   "seconds": 1231,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/the-golf-specialist-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/Golf_Specialist_1930",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/The_Golf_Specialist"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "He claims to be a golf pro. He spends twenty minutes never hitting the ball.",
+   "about": "W.C. Fields tries to give a lesson while a hotel detective looks for him and a caddy keeps opening a loud paper bag. It was his first talking comedy.",
+   "with": "W.C. Fields, Shirley Grey, John Dunsmure"
+  },
+  {
+   "id": "the-dentist-1932",
+   "title": "The Dentist",
+   "year": 1932,
+   "group": "W.C. Fields",
+   "kind": "short",
+   "seconds": 1278,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 5,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/the-dentist-1932-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/W.c.Fields-TheDentist",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/The_Dentist_(1932_film)"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "He leaves a golf game to pull teeth. The first patient has a beard he loses his tools in.",
+   "about": "W.C. Fields runs the worst dental office in town while his daughter tries to elope with the iceman. Mack Sennett produced it.",
+   "with": "W.C. Fields, Marjorie Kane, Babe Kane, Arnold Gray"
+  },
+  {
+   "id": "the-fatal-glass-of-beer-1933",
+   "title": "The Fatal Glass of Beer",
+   "year": 1933,
+   "group": "W.C. Fields",
+   "kind": "short",
+   "seconds": 1108,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 5,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/the-fatal-glass-of-beer-1933-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/fatal_glass_of_beer",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/The_Fatal_Glass_of_Beer_(1933_film)"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "Every time he opens the door and says it's a bad night out, snow hits him in the face.",
+   "about": "W.C. Fields sits in a Yukon cabin playing the dulcimer and waiting for his son to come home from prison. The whole short runs on one deadpan gag.",
+   "with": "W.C. Fields, Rosemary Theby, George Chandler"
+  },
+  {
+   "id": "a-corny-concerto-1943",
+   "title": "A Corny Concerto",
+   "year": 1943,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 474,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 5,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/a-corny-concerto-1943-clean.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/acornyconcerto1943_201909",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/A_Corny_Concerto"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A tuxedoed host introduces two grand waltzes. Both cartoons immediately fall apart.",
+   "about": "Bob Clampett spoofs concert-hall animation in two short segments set to Johann Strauss waltzes, with a hunting trip and a very small black duck.",
+   "with": "Mel Blanc, Arthur Q. Bryan, Bea Benaderet"
+  },
+  {
+   "id": "colonel-bleep-01",
+   "title": "Colonel Bleep: Arrival on Earth",
+   "year": 1957,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 257,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 3,
+   "sources": [
+    {
+     "url": "https://archive.org/download/colonelbleep_s1/s01e01_ColonelBleepsArrivalOnEarth.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/colonelbleep_s1",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Colonel_Bleep"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A tiny alien from Futura lands on Earth and recruits a caveman and a cowboy puppet.",
+   "about": "Colonel Bleep arrives on Zero Zero Island in the first episode of the first color cartoon series made for television.",
+   "with": "Noah Tyler"
+  },
+  {
+   "id": "colonel-bleep-11",
+   "title": "Colonel Bleep: Scratch and His Feathered Friend",
+   "year": 1957,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 278,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 3,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/colonel-bleep-11-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/colonelbleep_s1",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Colonel_Bleep"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A caveman finds a giant friendly bird on Zero Zero Island, and nobody else can handle it.",
+   "about": "Scratch makes a new feathered friend while Colonel Bleep and Squeek try to keep their island base in one piece.",
+   "with": "Noah Tyler"
+  },
+  {
+   "id": "colonel-bleep-14",
+   "title": "Colonel Bleep: Squeek and the Terrible Termite",
+   "year": 1957,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 249,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 3,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/colonel-bleep-14-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/colonelbleep_s1",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Colonel_Bleep"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A wooden cowboy puppet goes up against one very hungry termite.",
+   "about": "Squeek has to outsmart a termite that sees him as dinner in an early color TV cartoon short from 1957.",
+   "with": "Noah Tyler"
+  },
+  {
+   "id": "colonel-bleep-23",
+   "title": "Colonel Bleep: The Ingenious Invention",
+   "year": 1957,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 337,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 3,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/colonel-bleep-23-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/colonelbleep_s1",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Colonel_Bleep"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A villain builds a wild new gadget, and Colonel Bleep turns its own rules against it.",
+   "about": "Colonel Bleep, Squeek and Scratch tangle with an overcomplicated contraption in a five-minute color TV cartoon from the late fifties.",
+   "with": "Noah Tyler"
+  },
+  {
+   "id": "life-with-elizabeth-01",
+   "title": "Life with Elizabeth: The Patio Tree & the Drive-In",
+   "year": 1953,
+   "group": "Classic TV",
+   "kind": "short",
+   "seconds": 1513,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://archive.org/download/Life_with_Elizabeth/LifeWithElizabethMisc1.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/Life_with_Elizabeth",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Life_with_Elizabeth"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "She wants a tree in the patio, he tries to fix the TV, and a carhop scrambles dinner.",
+   "about": "Betty White and Del Moore star in three short domestic stories, ending at a drive-in where the waitress mixes up every order in the lot.",
+   "with": "Betty White, Del Moore, Jack Narz"
+  },
+  {
+   "id": "life-with-elizabeth-03",
+   "title": "Life with Elizabeth: The Missing Den & the Picnic",
+   "year": 1953,
+   "group": "Classic TV",
+   "kind": "short",
+   "seconds": 1518,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://archive.org/download/Life_With_Elizabeth_3/LifeWithElizabethMisc3.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/Life_With_Elizabeth_3",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Life_with_Elizabeth"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "While he does a crossword puzzle, she moves the entire den into another room.",
+   "about": "Betty White rearranges the house behind Del Moore's back, then a bicycle picnic runs out of bread, luck and open grass before they meet a nosy neighbor.",
+   "with": "Betty White, Del Moore, Jack Narz"
+  },
+  {
+   "id": "life-with-elizabeth-04",
+   "title": "Life with Elizabeth: Candid Camera & the Dentist",
+   "year": 1953,
+   "group": "Classic TV",
+   "kind": "short",
+   "seconds": 1525,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://archive.org/download/Life_With_Elizabeth_5/LifeWithElizabethMisc4.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/Life_With_Elizabeth_5",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Life_with_Elizabeth"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "He comes home numb from the dentist while her eyes are blurred from the eye doctor.",
+   "about": "Del Moore crawls under a glass table for art photography, rushes to work in a wet shirt, and greets a neighbor when neither spouse can see or feel their face.",
+   "with": "Betty White, Del Moore, Jack Narz"
+  },
+  {
+   "id": "life-with-elizabeth-05",
+   "title": "Life with Elizabeth: Nursery Rhymes & the Cabin Trip",
+   "year": 1953,
+   "group": "Classic TV",
+   "kind": "short",
+   "seconds": 1556,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://archive.org/download/Life_With_Elizabeth_6/LifeWithElizabethMisc5.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/Life_With_Elizabeth_6",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Life_with_Elizabeth"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "She packs portraits of herself for a fourteen-hour trip, then they camp by a dry lake.",
+   "about": "Del Moore loses his temper reading Mother Goose rhymes aloud, survives a tearful goodbye, and shares a mountain cabin with men who are terrified of spiders.",
+   "with": "Betty White, Del Moore, Jack Narz"
+  },
+  {
+   "id": "life-with-elizabeth-06",
+   "title": "Life with Elizabeth: The Antique Lamp & the Office Show",
+   "year": 1953,
+   "group": "Classic TV",
+   "kind": "short",
+   "seconds": 1538,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/life-with-elizabeth-06-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/Betty_White_6",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/Life_with_Elizabeth"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "His boss wrote the company anniversary play himself, and insists on rehearsing tonight.",
+   "about": "Betty White hides the price of an antique lamp, keeps Del Moore waiting for a dinner party, and gets drafted into his boss's terrible office show.",
+   "with": "Betty White, Del Moore, Jack Narz"
+  },
+  {
+   "id": "topper-returns",
+   "title": "Topper Returns",
+   "year": 1941,
+   "group": "Comedy-Horror",
+   "kind": "feature",
+   "seconds": 5300,
+   "pools": [
+    "comedy-horror"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/topper-returns-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/TopperReturns720p1941",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1931-1949",
+    "proof": "https://en.wikipedia.org/wiki/Topper_Returns"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A friendly ghost asks a nervous millionaire to solve her murder in a trapdoor mansion.",
+   "about": "Joan Blondell drops into Roland Young's life as a wisecracking spirit while Eddie Anderson dodges sliding panels and a seal in the cellar.",
+   "with": "Joan Blondell, Roland Young, Carole Landis, Billie Burke, Eddie Anderson"
+  },
+  {
+   "id": "a-bucket-of-blood",
+   "title": "A Bucket of Blood",
+   "year": 1959,
+   "group": "Comedy-Horror",
+   "kind": "feature",
+   "seconds": 3926,
+   "pools": [
+    "comedy-horror"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/a-bucket-of-blood-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/BucketOfBlood720p1959",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/A_Bucket_of_Blood"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A dim busboy covers his mistakes in clay, and the coffeehouse crowd calls him a genius.",
+   "about": "Dick Miller plays a beatnik-cafe worker desperate to be an artist in Roger Corman's fast dark comedy satire, shot in five days.",
+   "with": "Dick Miller, Barboura Morris, Antony Carbone, Julian Burton"
+  },
+  {
+   "id": "the-little-shop-of-horrors",
+   "title": "The Little Shop of Horrors",
+   "year": 1960,
+   "group": "Comedy-Horror",
+   "kind": "feature",
+   "seconds": 4351,
+   "pools": [
+    "comedy-horror"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/the-little-shop-of-horrors-clean.mp4",
+     "type": "video/mp4",
+     "height": 480,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/The_Little_Shop_of_Horrors.mpeg",
+   "credit": "",
+   "rights": {
+    "basis": "non-renewal-1950-1963-prs-checked",
+    "proof": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "A clumsy florist raises a talking houseplant that grows huge and keeps asking for lunch.",
+   "about": "Jonathan Haze tries to save Skid Row's worst flower shop in Roger Corman's deadpan comedy, shot in two days. Look for a young Jack Nicholson in the dentist chair.",
+   "with": "Jonathan Haze, Jackie Joseph, Mel Welles, Dick Miller, Jack Nicholson"
+  },
+  {
+   "id": "skeleton-dance-1929",
+   "title": "The Skeleton Dance",
+   "year": 1929,
+   "group": "Comedy-Horror",
+   "kind": "short",
+   "seconds": 331,
+   "pools": [
+    "comedy-horror"
+   ],
+   "silent": false,
+   "funny": 5,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/skeleton-dance-1929.mp4",
+     "type": "video/mp4",
+     "height": 1080,
+     "original": false
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/The_Skeleton_Dance_%281929%29.webm/The_Skeleton_Dance_%281929%29.webm.1080p.vp9.webm",
+     "type": "video/webm",
+     "height": 1080,
+     "original": false
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/The_Skeleton_Dance_%281929%29.webm/The_Skeleton_Dance_%281929%29.webm.480p.vp9.webm",
+     "type": "video/webm",
+     "height": 480,
+     "original": false
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/The_Skeleton_Dance_%281929%29.webm/The_Skeleton_Dance_%281929%29.webm.360p.mpeg4.mov",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Skeleton_Dance_%281929%29.webm",
+     "type": "video/webm",
+     "height": 1080,
+     "original": true
+    }
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:The_Skeleton_Dance_(1929).webm",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://commons.wikimedia.org/wiki/File:The_Skeleton_Dance_(1929).webm"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "Four skeletons climb out of a graveyard at midnight and turn their ribs into a xylophone.",
+   "about": "Walt Disney's first Silly Symphony puts a quartet of dancing skeletons through musical gags until the rooster crows at dawn.",
+   "with": "Carl Stalling"
+  },
+  {
+   "id": "sprite-fright",
+   "title": "Sprite Fright",
+   "year": 2021,
+   "group": "Comedy-Horror",
+   "kind": "short",
+   "seconds": 630,
+   "pools": [
+    "comedy-horror"
+   ],
+   "silent": false,
+   "funny": 5,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/sprite-fright.mp4",
+     "type": "video/mp4",
+     "height": 858,
+     "original": false
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.1080p.vp9.webm",
+     "type": "video/webm",
+     "height": 804,
+     "original": false
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.480p.vp9.webm",
+     "type": "video/webm",
+     "height": 358,
+     "original": false
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm.360p.mpeg4.mov",
+     "type": "video/mp4",
+     "height": 268,
+     "original": false
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+     "type": "video/webm",
+     "height": 858,
+     "original": true
+    }
+   ],
+   "page": "https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm",
+   "credit": "\"Sprite Fright\" by Blender Foundation (studio.blender.org), CC BY 4.0",
+   "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "rights": {
+    "basis": "cc",
+    "proof": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "line": "Rowdy eighties teens litter in the wrong forest, and tiny glowing mushrooms fight back.",
+   "about": "A group of loud campers pushes a peaceful woodland tribe too far in a Blender Studio horror-comedy short played for laughs.",
+   "with": "Blender Studio"
+  },
+  {
    "id": "big-buck-bunny",
    "title": "Big Buck Bunny",
    "year": 2008,
@@ -3940,7 +4825,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "adventurer",
    "seconds": 50,
    "silent": false,
@@ -3964,7 +4849,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "cure",
    "seconds": 50,
    "silent": false,
@@ -3988,7 +4873,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "one-am",
    "seconds": 50,
    "silent": false,
@@ -4012,7 +4897,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "easy-street",
    "seconds": 50,
    "silent": false,
@@ -4036,7 +4921,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "immigrant",
    "seconds": 50,
    "silent": false,
@@ -4060,7 +4945,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "rink",
    "seconds": 50,
    "silent": false,
@@ -4084,7 +4969,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "floorwalker",
    "seconds": 50,
    "silent": false,
@@ -4108,7 +4993,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "fireman",
    "seconds": 50,
    "silent": false,
@@ -4132,7 +5017,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "count",
    "seconds": 50,
    "silent": false,
@@ -4156,7 +5041,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "bank",
    "seconds": 50,
    "silent": false,
@@ -4180,7 +5065,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "champion",
    "seconds": 50,
    "silent": false,
@@ -4204,7 +5089,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "pay-day",
    "seconds": 50,
    "silent": false,
@@ -4228,7 +5113,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "police",
    "seconds": 50,
    "silent": false,
@@ -4252,7 +5137,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "shanghaied",
    "seconds": 50,
    "silent": false,
@@ -4276,7 +5161,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "our-hospitality",
    "seconds": 50,
    "silent": false,
@@ -4300,7 +5185,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "cameraman",
    "seconds": 50,
    "silent": false,
@@ -4324,7 +5209,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "go-west",
    "seconds": 50,
    "silent": false,
@@ -4348,7 +5233,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "battling-butler",
    "seconds": 50,
    "silent": false,
@@ -4372,7 +5257,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "steamboat-bill-jr",
    "seconds": 50,
    "silent": false,
@@ -4396,7 +5281,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "boat",
    "seconds": 50,
    "silent": false,
@@ -4420,7 +5305,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "blacksmith",
    "seconds": 50,
    "silent": false,
@@ -4444,7 +5329,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "day-dreams",
    "seconds": 50,
    "silent": false,
@@ -4468,7 +5353,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "my-wifes-relations",
    "seconds": 50,
    "silent": false,
@@ -4492,7 +5377,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "balloonatic",
    "seconds": 50,
    "silent": false,
@@ -4516,7 +5401,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "high-sign",
    "seconds": 50,
    "silent": false,
@@ -4540,7 +5425,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "convict-13",
    "seconds": 50,
    "silent": false,
@@ -4564,7 +5449,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "goat",
    "seconds": 50,
    "silent": false,
@@ -4588,7 +5473,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "butcher-boy",
    "seconds": 50,
    "silent": false,
@@ -4612,7 +5497,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "cook",
    "seconds": 50,
    "silent": false,
@@ -4636,7 +5521,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "garage",
    "seconds": 50,
    "silent": false,
@@ -4660,7 +5545,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "cops",
    "seconds": 50,
    "silent": false,
@@ -4684,7 +5569,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "scarecrow",
    "seconds": 50,
    "silent": false,
@@ -4708,7 +5593,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "electric-house",
    "seconds": 50,
    "silent": false,
@@ -4732,7 +5617,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "neighbors",
    "seconds": 50,
    "silent": false,
@@ -4756,7 +5641,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "kid-brother",
    "seconds": 50,
    "silent": false,
@@ -4780,7 +5665,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "freshman",
    "seconds": 50,
    "silent": false,
@@ -4804,7 +5689,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "girl-shy",
    "seconds": 50,
    "silent": false,
@@ -4828,7 +5713,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "speedy",
    "seconds": 50,
    "silent": false,
@@ -4852,7 +5737,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "never-weaken",
    "seconds": 50,
    "silent": false,
@@ -4876,7 +5761,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "high-and-dizzy",
    "seconds": 50,
    "silent": false,
@@ -4900,7 +5785,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "now-or-never",
    "seconds": 50,
    "silent": false,
@@ -4924,7 +5809,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "i-do",
    "seconds": 50,
    "silent": false,
@@ -4948,7 +5833,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "hog-wild",
    "seconds": 50,
    "silent": false,
@@ -4972,7 +5857,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "perfect-day",
    "seconds": 50,
    "silent": false,
@@ -4996,7 +5881,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "brats",
    "seconds": 50,
    "silent": false,
@@ -5020,7 +5905,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "putting-pants-on-philip",
    "seconds": 50,
    "silent": false,
@@ -5044,7 +5929,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "second-hundred-years",
    "seconds": 50,
    "silent": false,
@@ -5068,7 +5953,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "do-detectives-think",
    "seconds": 50,
    "silent": false,
@@ -5092,7 +5977,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "mechanical-cow",
    "seconds": 50,
    "silent": false,
@@ -5116,7 +6001,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "plane-crazy",
    "seconds": 50,
    "silent": false,
@@ -5140,7 +6025,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "great-guns",
    "seconds": 50,
    "silent": false,
@@ -5164,7 +6049,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "dizzy-dishes",
    "seconds": 50,
    "silent": false,
@@ -5188,7 +6073,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "steamboat-willie-1928",
    "seconds": 50,
    "silent": false,
@@ -5212,7 +6097,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "felix-astronomeous",
    "seconds": 50,
    "silent": false,
@@ -5236,7 +6121,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "spring",
    "seconds": 50,
    "silent": false,
@@ -5260,7 +6145,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "voyage-lune-1902",
    "seconds": 50,
    "silent": false,
@@ -5284,7 +6169,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "voyage-impossible-1904",
    "seconds": 50,
    "silent": false,
@@ -5308,7 +6193,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "conquete-pole-1912",
    "seconds": 50,
    "silent": false,
@@ -5332,7 +6217,7 @@
    "year": 2026,
    "group": "Riah Originals",
    "kind": "bumper",
-   "leadIn": 0.13,
+   "leadIn": 0.1740677966101695,
    "leadFor": "royaume-fees-1903",
    "seconds": 50,
    "silent": false,

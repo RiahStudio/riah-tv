@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.13';
-const RELEASED = '2026-12-28'; // v0.7.13: Riah B-Roll commercial twice a day, Captain Mullet’s half hour included (Captain, 2026-12-29)
+const VERSION = '0.7.14';
+const RELEASED = '2026-12-30'; // v0.7.14: 25 classic public-domain comedies, shorts, Life with Elizabeth & Friday Comedy-Horror Late Night (Ask #692)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
@@ -785,7 +785,11 @@ function renderGuide() {
   let lastBlock = null;
   for (const it of progs.slice(0, listLimit)) {
     const p = lookup(lib, it.id);
-    if (it.block !== lastBlock) { ol.append(el('li', 'block-name', blockName(it.block))); lastBlock = it.block; }
+    if (it.block !== lastBlock) {
+      const bName = blockBounds(channelDate(it.start)).find((b) => b.id === it.block)?.name || blockName(it.block);
+      ol.append(el('li', 'block-name', bName));
+      lastBlock = it.block;
+    }
     const li = el('li');
     if (it.kind === 'special') li.classList.add('ours');
     if (it.start <= t && t < it.end) li.classList.add('is-now');
