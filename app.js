@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.15';
-const RELEASED = '2026-12-30'; // v0.7.15: The silent films now have music on the TV stream too, the same music the channel page plays (Captain, 2026-12-30)
+const VERSION = '0.7.16';
+const RELEASED = '2026-12-30'; // v0.7.16: A show only airs once its TV file is made, so no standby cards in place of shows (Captain, 2026-12-30)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
