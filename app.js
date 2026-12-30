@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.18';
-const RELEASED = '2026-12-30'; // v0.7.18: Meet John Doe is back on: every new show has its TV file (Captain, 2026-12-30)
+const VERSION = '0.7.19';
+const RELEASED = '2026-12-30'; // v0.7.19: Michael’s music on the first silent films on TV
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

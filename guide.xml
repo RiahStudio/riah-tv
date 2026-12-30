@@ -5,16 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20261230091122 +0000" stop="20261230091843 +0000" channel="RiahTV.us">
-    <title lang="en">The Scarecrow</title>
-    <desc lang="en">In this house the record player is the stove, and the salt comes down on a string. Buster Keaton and his very large roommate both want to marry the farmer's daughter. Watch for Luke the dog, who chases him around the top of a wall. With Buster Keaton, Joe Roberts, Sybil Seely.</desc>
-    <date>1920</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230091843 +0000" stop="20261230093921 +0000" channel="RiahTV.us">
+  <programme start="20261230093037 +0000" stop="20261230093921 +0000" channel="RiahTV.us">
     <title lang="en">The Electric House</title>
     <desc lang="en">He got the wrong diploma, so he's an electrician now, and the stairs are moving. A rich man hires Buster Keaton to fill his house with gadgets, and the real electrician comes back to rewire them. Keaton broke his ankle on the stairs on the first try and had to start over. With Buster Keaton, Virginia Fox, Joe Roberts.</desc>
     <date>1922</date>
