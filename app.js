@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.30';
-const RELEASED = '2026-12-30'; // v0.7.30: Riah B-Roll commercial airs 3 times a day (Captain, 2026-12-31)
+const VERSION = '0.7.31';
+const RELEASED = '2026-12-30'; // v0.7.31: Silent films: no pauses in the music, a small QR code for the album, and the website plays the TV file
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

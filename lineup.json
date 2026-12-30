@@ -102,6 +102,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/gold-rush.863bb999.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/gold-rush.863bb999.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://archive.org/download/the-gold-rush-film-1925/The-Gold-Rush-1925.mp4",
      "type": "video/mp4",
      "height": 480,
@@ -144,6 +158,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/adventurer.caebc6cf.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/adventurer.caebc6cf.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/adventurer-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -180,6 +208,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/cure.b76c2bf0.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/cure.b76c2bf0.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/cure-clean.mp4",
      "type": "video/mp4",
@@ -218,6 +260,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/one-am.585cc65b.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/one-am.585cc65b.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/one-am-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -254,6 +310,20 @@
    "silent": true,
    "funny": 5,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/easy-street.3e6ed7fd.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/easy-street.3e6ed7fd.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/easy-street-clean.mp4",
      "type": "video/mp4",
@@ -292,6 +362,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/immigrant.4bf7d7e2.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/immigrant.4bf7d7e2.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/immigrant-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -328,6 +412,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/rink.555f6881.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/rink.555f6881.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/rink.mp4",
      "type": "video/mp4",
@@ -384,6 +482,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/floorwalker.5b981d46.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/floorwalker.5b981d46.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/floorwalker-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -420,6 +532,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/fireman.3fbed262.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/fireman.3fbed262.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/fireman-clean.mp4",
      "type": "video/mp4",
@@ -458,6 +584,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/count.eaa62783.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/count.eaa62783.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/count-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -494,6 +634,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/bank.047684d3.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/bank.047684d3.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/bank-clean.mp4",
      "type": "video/mp4",
@@ -532,6 +686,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/champion.e2a68ffd.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/champion.e2a68ffd.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/champion-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -568,6 +736,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/pay-day.153c5b5b.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/pay-day.153c5b5b.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/35/Pay_Day_%281922%29_by_Charlie_Chaplin.webm/Pay_Day_%281922%29_by_Charlie_Chaplin.webm.480p.vp9.webm",
      "type": "video/webm",
@@ -618,6 +800,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/police.474cbac3.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/police.474cbac3.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/police-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -655,6 +851,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/shanghaied.5dc1a02e.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/shanghaied.5dc1a02e.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/shanghaied-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -690,6 +900,20 @@
    "silent": true,
    "funny": 5,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/general.d41e2701.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/general.d41e2701.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/The_General_%281926%29.webm/The_General_%281926%29.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -748,6 +972,20 @@
    "silent": true,
    "funny": 5,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/sherlock-jr.01f65c1f.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/sherlock-jr.01f65c1f.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/sherlock-jr.mp4",
      "type": "video/mp4",
@@ -811,6 +1049,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/our-hospitality.7d7d9244.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/our-hospitality.7d7d9244.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b7/Our_Hospitality_%281923%29_by_Buster_Keaton_and_John_G._Blystone.webm/Our_Hospitality_%281923%29_by_Buster_Keaton_and_John_G._Blystone.webm.1080p.vp9.webm",
      "type": "video/webm",
      "height": 1080,
@@ -862,6 +1114,20 @@
    "silent": true,
    "funny": 5,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/cameraman.5b061ca0.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/cameraman.5b061ca0.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/The_Cameraman_%281928%29.webm/The_Cameraman_%281928%29.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -920,6 +1186,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/go-west.9f711db2.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/go-west.9f711db2.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/56/Go_West_%281925%29.webm/Go_West_%281925%29.webm.1080p.vp9.webm",
      "type": "video/webm",
      "height": 1080,
@@ -976,6 +1256,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/battling-butler.101273a7.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/battling-butler.101273a7.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/89/Battling_Butler_%281926%29.webm/Battling_Butler_%281926%29.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -1034,6 +1328,20 @@
    "silent": true,
    "funny": 5,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/steamboat-bill-jr.73b766f0.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/steamboat-bill-jr.73b766f0.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/92/Steamboat_Bill_Jr._%281928%29_by_Charles_Riesner.webm/Steamboat_Bill_Jr._%281928%29_by_Charles_Riesner.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -1094,6 +1402,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/boat.552d3f54.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/boat.552d3f54.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/boat-clean.mp4",
      "type": "video/mp4",
      "height": 448,
@@ -1130,6 +1452,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/blacksmith.fddc1647.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/blacksmith.fddc1647.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/53/The_Blacksmith_%28Buster_Keaton_and_Malcolm_St._Clair%2C_1922%29.webm/The_Blacksmith_%28Buster_Keaton_and_Malcolm_St._Clair%2C_1922%29.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -1186,6 +1522,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/day-dreams.55bde9b6.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/day-dreams.55bde9b6.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/day-dreams-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -1222,6 +1572,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/my-wifes-relations.6c3c20d9.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/my-wifes-relations.6c3c20d9.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/my-wifes-relations-clean.mp4",
      "type": "video/mp4",
@@ -1260,6 +1624,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/balloonatic.7349e2c1.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/balloonatic.7349e2c1.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/balloonatic-clean.mp4",
      "type": "video/mp4",
      "height": 480,
@@ -1296,6 +1674,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/love-nest.2998dbfd.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/love-nest.2998dbfd.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/love-nest-clean.mp4",
      "type": "video/mp4",
@@ -1334,6 +1726,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/high-sign.f39c1bb2.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/high-sign.f39c1bb2.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/high-sign-clean.mp4",
      "type": "video/mp4",
      "height": 480,
@@ -1370,6 +1776,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/convict-13.6a680443.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/convict-13.6a680443.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/convict-13-clean.mp4",
      "type": "video/mp4",
@@ -1408,6 +1828,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/goat.cd15a715.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/goat.cd15a715.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/goat-clean.mp4",
      "type": "video/mp4",
      "height": 576,
@@ -1444,6 +1878,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/butcher-boy.f0f082a3.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/butcher-boy.f0f082a3.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/15/The_Butcher_Boy_%281917%29_by_Roscoe_Arbuckle.webm/The_Butcher_Boy_%281917%29_by_Roscoe_Arbuckle.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -1500,6 +1948,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/cook.f5669573.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/cook.f5669573.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0b/The_Cook_%281918%29_by_Roscoe_Arbuckle.webm/The_Cook_%281918%29_by_Roscoe_Arbuckle.webm.1080p.vp9.webm",
      "type": "video/webm",
      "height": 1080,
@@ -1554,6 +2016,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/garage.6e1ac8d8.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/garage.6e1ac8d8.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/The_Garage_%281920%29.webm/The_Garage_%281920%29.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -1610,6 +2086,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/one-week.6e40bb03.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/one-week.6e40bb03.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/one-week-clean.mp4",
      "type": "video/mp4",
      "height": 480,
@@ -1647,6 +2137,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/cops.f2d342f3.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/cops.f2d342f3.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/cops-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -1683,6 +2187,20 @@
    "silent": true,
    "funny": 5,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/scarecrow.745a4e7e.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/scarecrow.745a4e7e.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/scarecrow.mp4",
      "type": "video/mp4",
@@ -1745,6 +2263,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/electric-house.f1574ef8.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/electric-house.f1574ef8.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/electric-house-clean.mp4",
      "type": "video/mp4",
      "height": 352,
@@ -1781,6 +2313,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/neighbors.b54cc57f.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/neighbors.b54cc57f.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/neighbors.mp4",
      "type": "video/mp4",
@@ -1842,6 +2388,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/safety-last.1786176c.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/safety-last.1786176c.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Safety_Last%21_%281923%29_by_Fred_C._Newmeyer.webm/Safety_Last%21_%281923%29_by_Fred_C._Newmeyer.webm.480p.vp9.webm",
      "type": "video/webm",
      "height": 480,
@@ -1899,6 +2459,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/kid-brother.6724844b.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/kid-brother.6724844b.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/kid-brother.mp4",
      "type": "video/mp4",
@@ -1958,6 +2532,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/freshman.d2cbd9f3.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/freshman.d2cbd9f3.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/freshman-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -1997,6 +2585,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/girl-shy.2b4d9bfe.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/girl-shy.2b4d9bfe.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/girl-shy-clean.mp4",
      "type": "video/mp4",
      "height": 360,
@@ -2035,6 +2637,20 @@
    "silent": true,
    "funny": 5,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/speedy.557fb31e.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/speedy.557fb31e.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Speedy_%281928%29.webm/Speedy_%281928%29.webm.480p.vp9.webm",
      "type": "video/webm",
@@ -2089,6 +2705,20 @@
    "silent": true,
    "funny": 5,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/never-weaken.71fd84b8.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/never-weaken.71fd84b8.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/83/Never_Weaken_%281921%29.webm/Never_Weaken_%281921%29.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -2146,6 +2776,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/high-and-dizzy.8c8438cb.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/high-and-dizzy.8c8438cb.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/high-and-dizzy-clean.mp4",
      "type": "video/mp4",
      "height": 480,
@@ -2182,6 +2826,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/now-or-never.bd16a8b5.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/now-or-never.bd16a8b5.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/33/Now_or_Never_%281921%29.webm/Now_or_Never_%281921%29.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -2238,6 +2896,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/i-do.58714f44.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/i-do.58714f44.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/I_Do_%281921%29.webm/I_Do_%281921%29.webm.1080p.vp9.webm",
      "type": "video/webm",
@@ -2399,6 +3071,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/putting-pants-on-philip.359dc316.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/putting-pants-on-philip.359dc316.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/Putting_Pants_on_Phillip_%281927%29_-_16mm_-_Flat_-_Silent_-_UHD.webm/Putting_Pants_on_Phillip_%281927%29_-_16mm_-_Flat_-_Silent_-_UHD.webm.1080p.vp9.webm",
      "type": "video/webm",
      "height": 1080,
@@ -2454,6 +3140,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/second-hundred-years.f911d986.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/second-hundred-years.f911d986.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/The_Second_Hundred_Years_%281927%29.webm/The_Second_Hundred_Years_%281927%29.webm.480p.vp9.webm",
      "type": "video/webm",
      "height": 480,
@@ -2502,6 +3202,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/do-detectives-think.46c2f01d.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/do-detectives-think.46c2f01d.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Do_Detectives_Think_%281927%29.webm/Do_Detectives_Think_%281927%29.webm.480p.vp9.webm",
      "type": "video/webm",
@@ -2552,6 +3266,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/trolley-troubles.3f738471.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/trolley-troubles.3f738471.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8a/Trolley_Troubles_%281927%29.webm/Trolley_Troubles_%281927%29.webm.360p.mpeg4.mov",
      "type": "video/mp4",
      "height": 360,
@@ -2592,6 +3320,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/mechanical-cow.47bae217.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/mechanical-cow.47bae217.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/mechanical-cow-clean.mp4",
      "type": "video/mp4",
      "height": 480,
@@ -2625,6 +3367,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/plane-crazy.29444823.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/plane-crazy.29444823.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Plane_Crazy_%281928%29%2C_no_sound.webm/Plane_Crazy_%281928%29%2C_no_sound.webm.480p.vp9.webm",
      "type": "video/webm",
@@ -2671,6 +3427,20 @@
    "silent": true,
    "funny": 4,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/great-guns.c03e68b9.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/great-guns.c03e68b9.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Great_Guns%21_%281927%29_silent_version.webm",
      "type": "video/webm",
@@ -3653,6 +4423,20 @@
    "funny": 5,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/sprite-fright.543d853e.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/sprite-fright.543d853e.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/sprite-fright.mp4",
      "type": "video/mp4",
      "height": 858,
@@ -4107,6 +4891,20 @@
    "funny": 4,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/voyage-lune-1902.ce8ef964.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/voyage-lune-1902.ce8ef964.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/voyage-lune-1902-clean.mp4",
      "type": "video/mp4",
      "height": 480,
@@ -4140,6 +4938,20 @@
    "silent": true,
    "funny": 3,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/voyage-impossible-1904.4d6ee370.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/voyage-impossible-1904.4d6ee370.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4c/Le_Voyage_%C3%A0_travers_l%27impossible_%28Georges_M%C3%A9li%C3%A8s%2C_1904%29.webm/Le_Voyage_%C3%A0_travers_l%27impossible_%28Georges_M%C3%A9li%C3%A8s%2C_1904%29.webm.480p.vp9.webm",
      "type": "video/webm",
@@ -4196,6 +5008,20 @@
    "funny": 3,
    "sources": [
     {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/conquete-pole-1912.e1f1fbd1.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/conquete-pole-1912.e1f1fbd1.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
+    {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/%C3%80_la_conqu%C3%AAte_du_p%C3%B4le_%281912%29_par_Georges_M%C3%A9li%C3%A8s.webm/%C3%80_la_conqu%C3%AAte_du_p%C3%B4le_%281912%29_par_Georges_M%C3%A9li%C3%A8s.webm.1080p.vp9.webm",
      "type": "video/webm",
      "height": 1080,
@@ -4247,6 +5073,20 @@
    "silent": true,
    "funny": 3,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/royaume-fees-1903.ba260366.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/royaume-fees-1903.ba260366.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/Le_Royaume_des_f%C3%A9es_%28Georges_M%C3%A9li%C3%A8s%2C_1903%29.webm/Le_Royaume_des_f%C3%A9es_%28Georges_M%C3%A9li%C3%A8s%2C_1903%29.webm.480p.vp9.webm",
      "type": "video/webm",
@@ -4303,6 +5143,20 @@
    "silent": true,
    "funny": 2,
    "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/lost-world-1925.3481cf25.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false,
+     "fromStream": true
+    },
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/lost-world-1925.3481cf25.360.mp4",
+     "type": "video/mp4",
+     "height": 360,
+     "original": false,
+     "fromStream": true
+    },
     {
      "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/lost-world-1925-clean.mp4",
      "type": "video/mp4",
@@ -4539,6 +5393,54 @@
    "line": "Somewhere in years of phone videos, a man falls off a mechanical bull.",
    "about": "A commercial for Riah B-Roll, an app that finds the shot you know you filmed. Made by Riah Studio.",
    "with": "a man, a bull, a cat and a submarine"
+  },
+  {
+   "id": "robot-president-battle-commercial",
+   "title": "Robot President Battle",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "short",
+   "seconds": 40,
+   "pools": [],
+   "dropIn": {
+    "blocks": [
+     "morning",
+     "showcase",
+     "makers",
+     "cinema",
+     "mullet",
+     "prime",
+     "late",
+     "overnight"
+    ],
+    "perDay": [
+     7,
+     7
+    ],
+    "between": true
+   },
+   "silent": false,
+   "funny": null,
+   "sources": [
+    {
+     "url": "https://riahstudio.github.io/riah-tv/clips/robot-president-battle-commercial.mp4",
+     "type": "video/mp4",
+     "height": 1080
+    }
+   ],
+   "page": "https://riahstudio.github.io/riah-tv/clips/robot-president-battle-commercial.mp4",
+   "credit": "Robot President Battle by Riah Studio",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://riahstudio.github.io/riah-tv/clips/robot-president-battle-commercial.mp4"
+   },
+   "tier": "drop-in",
+   "weight": 1,
+   "shelved": true,
+   "waiting": true,
+   "line": "Every president is a robot. Calvin Coolidge is a robot who won't move.",
+   "about": "A commercial for Robot President Battle, a fighting game you can play free in your browser. Made by Riah Studio.",
+   "with": "Calvin Coolidge, Abraham Lincoln and a pigeon"
   },
   {
    "id": "lns-ep-1209",
@@ -8175,66 +9077,724 @@
    "mah-windswept"
   ],
   "films": {
-   "gold-rush": "0 34 0 1 1.00 1.2;395.37 3 0.08 1 0.91 1.2;546.66 66 0 1 0.76 1.2;694.04 25 0.22 1 0.73 1.2;838.19 24 0 1 0.81 1.2;995.56 76 0.33 1 0.65 1.2;1150.6 75 0 1 0.75 1.2;1264.98 43 0.05 1 1.00 1.2;1417.3 72 0 1 1.00 1.2;1550.67 67 0.21 1 0.93 1.2;1692.83 41 0 1 0.80 1.2;1844.21 36 0 1 0.72 1.2;1999.58 23 0 1 1.00 1.2;2106.95 15 0.19 1 0.80 1.2;2262.13 18 0 1 0.99 1.2;2395.94 42 0.15 1 0.91 1.2;2620.17 46 0 1 0.89 1.2;2800.05 49 0.22 1 0.81 1.2;2958.2 69 0.21 1 0.79 1.2;3158.36 58 0.21 1 1.00 1.2;3318.53 40 0.21 1 0.77 1.2;3487.8 12 1.42 1 0.82 1.2;3779.75 6 0 1 0.98 1.2;3967.12 77 0.16 1 0.79 1.2;4158.34 55 0 1 0.79 1.2;4359.71 51 0.09 1 1.00 1.2;4539.99 79 0 1 0.88 1.2;4670.36 0 0.17 1 1.00 1.2;4808.57 65 0.15 1 0.90 1.2;4972.79 54 0.16 1 0.86 1.2",
-   "adventurer": "0 34 0 1 1.00 1.2;396.6 40 0.21 1 0.77 1.2;567.1 12 1.42 1 0.82 1.2;860.28 6 0 1 0.98 1.2;1048.88 2 0.08 1 0.82 1.2;1176.4 48 0 1 0.78 1.2",
-   "cure": "0 34 0 1 1.00 1.2;395.51 62 0.19 1 1.00 1.2;553.84 52 0 1 0.87 1.2;700.35 63 0.22 1 1.00 1.2;816.65 70 0.05 1 0.87 1.2;970.11 16 0.33 1 0.95 1.2;1101.29 59 0 1 1.00 1.2;1235.25 53 0.76 1 0.79 1.2",
-   "one-am": "0 34 0 1 1.00 1.2;396.16 49 0.22 1 0.81 1.2;555.11 46 0 1 0.89 1.2;735.78 42 0.15 1 0.91 1.2;960.79 18 0 1 0.99 1.2;1095.4 59 0 1 1.00 1.2",
-   "easy-street": "0 34 0 1 1.00 1.2;396.58 74 0.19 1 0.77 1.2;561.98 61 0.21 1 0.75 1.2;753.26 7 0.19 1 0.69 1.2;950.66 9 0.24 1 0.85 1.2",
-   "immigrant": "0 34 0 1 1.00 1.2;396.4 5 0 1 0.86 1.2;539.8 11 0.04 1 0.85 1.2;699.16 1 0.07 1 0.98 1.2;896.5 78 0.18 1 0.81 1.2;1080.2 68 0 1 0.89 1.2;1304.6 33 0 1 0.84 1.2",
-   "rink": "0 34 0 1 1.00 1.2;395.45 79 0 1 0.88 1.2;525.91 51 0.09 1 1.00 1.2;706.27 6 0 1 0.98 1.2;893.72 12 1.42 1 0.82 1.2;1185.76 69 0.21 1 0.79 1.2",
-   "floorwalker": "0 34 0 1 1.00 1.2;395.55 39 0 1 0.78 1.2;525.08 37 0.08 1 0.66 1.2;763.55 57 0.04 1 0.92 1.2;881.05 44 0 1 0.75 1.2;949.6 26 0 1 0.71 1.2;1165.15 2 0.08 1 0.82 1.2;1291.61 56 0.16 1 0.66 1.2",
-   "fireman": "0 34 0 1 1.00 1.2;395.3 58 0.21 1 1.00 1.2;555.39 12 1.42 1 0.82 1.2;847.27 6 0 1 0.98 1.2;1034.57 40 0.21 1 0.77 1.2;1203.77 56 0.16 1 0.66 1.2;1337.91 2 0.08 1 0.82 1.2",
-   "count": "0 34 0 1 1.00 1.2;396.66 54 0.16 1 0.86 1.2;620.17 55 0 1 0.79 1.2;822.83 79 0 1 0.88 1.2;954.49 0 0.17 1 1.00 1.2;1093.98 65 0.15 1 0.90 1.2;1259.5 77 0.16 1 0.79 1.2",
-   "bank": "0 34 0 1 1.00 1.2;395.93 38 0.33 1 0.79 1.2;586.52 70 0.05 1 0.87 1.2;740.4 16 0.33 1 0.95 1.2",
-   "champion": "0 34 0 1 1.00 1.2;396.46 74 0.19 1 0.77 1.2;561.73 61 0.21 1 0.75 1.2;752.88 14 0.07 1 0.72 1.2;954.27 19 0 1 0.71 1.2;1161.73 7 0.19 1 0.69 1.2",
-   "pay-day": "0 34 0 1 1.00 1.2;395.79 43 0.05 1 1.00 1.2;548.54 75 0 1 0.75 1.2;663.33 67 0.21 1 0.93 1.2;805.91 3 0.08 1 0.91 1.2;957.62 66 0 1 0.76 1.2;1105.41 23 0 1 1.00 1.2;1213.21 72 0 1 1.00 1.2",
-   "police": "0 34 0 1 1.00 1.2;395.82 49 0.22 1 0.81 1.2;554.42 70 0.05 1 0.87 1.2;708.19 52 0 1 0.87 1.2;855.01 59 0 1 1.00 1.2;989.27 50 0.07 1 0.79 1.2;1158.02 16 0.33 1 0.95 1.2;1289.51 38 0.33 1 0.79 1.2",
-   "shanghaied": "0 34 0 1 1.00 1.2;396.7 78 0.18 1 0.81 1.2;580.69 17 0 1 0.89 1.2;827.28 28 0.98 1 0.86 1.2",
-   "general": "0 58 0.21 1 1.00 1.2;160.76 6 0 1 0.98 1.2;348.72 40 0.21 1 0.77 1.2;518.59 12 1.42 1 0.82 1.2;811.14 69 0.21 1 0.79 1.2;1011.89 79 0 1 0.88 1.2;1142.86 0 0.17 1 1.00 1.2;1281.66 65 0.15 1 0.90 1.2;1446.47 54 0.16 1 0.86 1.2;1669.28 77 0.16 1 0.79 1.2;1861.09 55 0 1 0.79 1.2;2063.05 51 0.09 1 1.00 1.2;2243.93 29 0 1 0.98 1.2;2506.89 73 0.47 1 1.00 1.2;2779.39 68 0 1 0.89 1.2;3003.36 17 0 1 0.89 1.2;3249.21 78 0.18 1 0.81 1.2;3432.48 71 0.19 1 0.88 1.2;3616.26 64 0 1 0.83 1.2;3841.22 1 0.07 1 0.98 1.2;4038.12 5 0 1 0.86 1.2;4181.09 11 0.04 1 0.85 1.2;4340.01 28 0.98 1 0.86 1.2",
-   "sherlock-jr": "0 39 0 1 0.78 1.2;130.09 57 0.04 1 0.92 1.2;248.16 37 0.08 1 0.66 1.2;487.18 18 0 1 0.99 1.2;621.73 42 0.15 1 0.91 1.2;846.68 15 0.19 1 0.80 1.2;1002.6 49 0.22 1 0.81 1.2;1161.48 46 0 1 0.89 1.2;1342.1 2 0.08 1 0.82 1.2;1469.12 26 0 1 0.71 1.2;1685.23 74 0.19 1 0.77 1.2;1850.14 14 0.07 1 0.72 1.2;2051.18 19 0 1 0.71 1.2;2258.28 7 0.19 1 0.69 1.2;2455.2 61 0.21 1 0.75 1.2",
-   "our-hospitality": "0 76 0.33 1 0.65 1.2;156.11 36 0 1 0.72 1.2;312.55 13 0 1 0.85 1.2;454.99 24 0 1 0.81 1.2;613.43 25 0.22 1 0.73 1.2;758.65 3 0.08 1 0.91 1.2;911.01 66 0 1 0.76 1.2;1059.45 72 0 1 1.00 1.2;1193.89 41 0 1 0.80 1.2;1346.33 75 0 1 0.75 1.2;1461.77 67 0.21 1 0.93 1.2;1605 43 0.05 1 1.00 1.2;1758.39 23 0 1 1.00 1.2;1866.83 31 0 1 0.69 1.2;2004.28 28 0.98 1 0.86 1.2;2216.74 29 0 1 0.98 1.2;2480.18 11 0.04 1 0.85 1.2;2639.58 71 0.19 1 0.88 1.2;2823.83 5 0 1 0.86 1.2;2967.27 1 0.07 1 0.98 1.2;3164.64 73 0.47 1 1.00 1.2;3437.61 17 0 1 0.89 1.2;3683.94 68 0 1 0.89 1.2;3908.38 78 0.18 1 0.81 1.2;4092.12 64 0 1 0.83 1.2;4317.56 33 0 1 0.84 1.2",
-   "cameraman": "0 15 0.19 1 0.80 1.2;155.89 42 0.15 1 0.91 1.2;380.83 49 0.22 1 0.81 1.2;539.69 46 0 1 0.89 1.2;720.28 18 0 1 0.99 1.2;854.81 48 0 1 0.78 1.2;1047.89 2 0.08 1 0.82 1.2;1174.89 26 0 1 0.71 1.2;1390.97 56 0.16 1 0.66 1.2;1525.9 39 0 1 0.78 1.2;1655.97 57 0.04 1 0.92 1.2;1774.01 37 0.08 1 0.66 1.2;2013.02 40 0.21 1 0.77 1.2;2183 69 0.21 1 0.79 1.2;2383.87 58 0.21 1 1.00 1.2;2544.75 12 1.42 1 0.82 1.2;2837.41 6 0 1 0.98 1.2;3025.49 7 0.19 1 0.69 1.2;3222.38 19 0 1 0.71 1.2;3429.47 14 0.07 1 0.72 1.2;3630.48 61 0.21 1 0.75 1.2;3821.26 9 0.24 1 0.85 1.2;4005.11 74 0.19 1 0.77 1.2",
-   "go-west": "0 23 0 1 1.00 1.2;107.34 31 0 1 0.69 1.2;243.68 25 0.22 1 0.73 1.2;387.81 67 0.21 1 0.93 1.2;529.94 72 0 1 1.00 1.2;663.28 41 0 1 0.80 1.2;814.62 76 0.33 1 0.65 1.2;969.64 24 0 1 0.81 1.2;1126.98 36 0 1 0.72 1.2;1282.32 13 0 1 0.85 1.2;1423.66 43 0.05 1 1.00 1.2;1575.96 3 0.08 1 0.91 1.2;1727.22 66 0 1 0.76 1.2;1874.56 75 0 1 0.75 1.2;1988.9 54 0.16 1 0.86 1.2;2211.09 55 0 1 0.79 1.2;2412.43 51 0.09 1 1.00 1.2;2592.68 65 0.15 1 0.90 1.2;2756.87 0 0.17 1 1.00 1.2;2895.05 77 0.16 1 0.79 1.2;3086.23 40 0.21 1 0.77 1.2;3255.47 6 0 1 0.98 1.2;3442.81 12 1.42 1 0.82 1.2;3734.74 69 0.21 1 0.79 1.2;3934.87 58 0.21 1 1.00 1.2",
-   "battling-butler": "0 51 0.09 1 1.00 1.2;180.8 54 0.16 1 0.86 1.2;403.52 77 0.16 1 0.79 1.2;595.25 55 0 1 0.79 1.2;797.13 36 0 1 0.72 1.2;953.02 25 0.22 1 0.73 1.2;1097.69 13 0 1 0.85 1.2;1239.57 41 0 1 0.80 1.2;1391.46 72 0 1 1.00 1.2;1525.34 67 0.21 1 0.93 1.2;1668.02 43 0.05 1 1.00 1.2;1820.86 3 0.08 1 0.91 1.2;1972.66 24 0 1 0.81 1.2;2130.55 31 0 1 0.69 1.2;2267.43 23 0 1 1.00 1.2;2375.32 75 0 1 0.75 1.2;2490.2 66 0 1 0.76 1.2;2638.09 76 0.33 1 0.65 1.2;2793.65 12 1.42 1 0.82 1.2;3086.11 6 0 1 0.98 1.2;3274 58 0.21 1 1.00 1.2;3434.67 9 0.24 1 0.85 1.2;3618.32 19 0 1 0.71 1.2;3825.21 74 0.19 1 0.77 1.2;3989.9 61 0.21 1 0.75 1.2;4180.49 14 0.07 1 0.72 1.2;4381.3 7 0.19 1 0.69 1.2",
-   "steamboat-bill-jr": "0 11 0.04 1 0.85 1.2;158.43 5 0 1 0.86 1.2;300.9 64 0 1 0.83 1.2;525.37 33 0 1 0.84 1.2;656.83 28 0.98 1 0.86 1.2;868.32 73 0.47 1 1.00 1.2;1140.32 71 0.19 1 0.88 1.2;1323.6 68 0 1 0.89 1.2;1547.07 17 0 1 0.89 1.2;1792.43 29 0 1 0.98 1.2;2054.9 1 0.07 1 0.98 1.2;2251.3 46 0 1 0.89 1.2;2431.27 18 0 1 0.99 1.2;2565.18 49 0.22 1 0.81 1.2;2723.43 42 0.15 1 0.91 1.2;2947.75 37 0.08 1 0.66 1.2;3186.14 44 0 1 0.75 1.2;3254.61 39 0 1 0.78 1.2;3384.07 69 0.21 1 0.79 1.2;3584.32 58 0.21 1 1.00 1.2;3744.58 40 0.21 1 0.77 1.2;3913.95 12 1.42 1 0.82 1.2",
-   "boat": "0 71 0.19 1 0.88 1.2;183.63 64 0 1 0.83 1.2;408.46 73 0.47 1 1.00 1.2;680.81 11 0.04 1 0.85 1.2;839.59 17 0 1 0.89 1.2;1085.3 78 0.18 1 0.81 1.2;1268.42 1 0.07 1 0.98 1.2;1465.18 5 0 1 0.86 1.2",
-   "blacksmith": "0 61 0.21 1 0.75 1.2;190 9 0.24 1 0.85 1.2;373.06 74 0.19 1 0.77 1.2;537.17 14 0.07 1 0.72 1.2;737.4 19 0 1 0.71 1.2;943.7 7 0.19 1 0.69 1.2;1139.81 26 0 1 0.71 1.2",
-   "day-dreams": "0 4 0.52 1 0.84 1.2;181.78 50 0.07 1 0.79 1.2;350.01 38 0.33 1 0.79 1.2;539.98 53 0.76 1 0.79 1.2;685.52 70 0.05 1 0.87 1.2;838.77 59 0 1 1.00 1.2;972.51 63 0.22 1 1.00 1.2",
-   "my-wifes-relations": "0 67 0.21 1 0.93 1.2;142.56 25 0.22 1 0.73 1.2;287.1 75 0 1 0.75 1.2;401.87 41 0 1 0.80 1.2;553.63 36 0 1 0.72 1.2;709.4 43 0.05 1 1.00 1.2;862.11 24 0 1 0.81 1.2;1019.88 76 0.33 1 0.65 1.2;1175.31 3 0.08 1 0.91 1.2",
-   "balloonatic": "0 12 1.42 1 0.82 1.2;291.88 6 0 1 0.98 1.2;479.18 69 0.21 1 0.79 1.2;679.27 33 0 1 0.84 1.2;810.57 17 0 1 0.89 1.2;1055.76 29 0 1 0.98 1.2",
-   "love-nest": "0 28 0.98 1 0.86 1.2;211.32 11 0.04 1 0.85 1.2;369.58 68 0 1 0.89 1.2;592.88 17 0 1 0.89 1.2;838.07 5 0 1 0.86 1.2;980.37 71 0.19 1 0.88 1.2",
-   "high-sign": "0 37 0.08 1 0.66 1.2;238.29 39 0 1 0.78 1.2;367.64 2 0.08 1 0.82 1.2;493.93 55 0 1 0.79 1.2;695.3 65 0.15 1 0.90 1.2;859.52 51 0.09 1 1.00 1.2;1039.79 77 0.16 1 0.79 1.2",
-   "convict-13": "0 51 0.09 1 1.00 1.2;180.21 0 0.17 1 1.00 1.2;318.34 79 0 1 0.88 1.2;448.64 55 0 1 0.79 1.2;649.94 54 0.16 1 0.86 1.2;872.08 6 0 1 0.98 1.2;1059.38 58 0.21 1 1.00 1.2",
-   "goat": "0 6 0 1 0.98 1.2;187.3 40 0.21 1 0.77 1.2;356.5 58 0.21 1 1.00 1.2;516.59 12 1.42 1 0.82 1.2;808.48 19 0 1 0.71 1.2;1014.78 74 0.19 1 0.77 1.2;1178.89 7 0.19 1 0.69 1.2",
-   "butcher-boy": "0 50 0.07 1 0.79 1.2;168.42 70 0.05 1 0.87 1.2;321.86 63 0.22 1 1.00 1.2;438.14 59 0 1 1.00 1.2;572.07 16 0.33 1 0.95 1.2;703.23 38 0.33 1 0.79 1.2;893.39 62 0.19 1 1.00 1.2;1051.7 4 0.52 1 0.84 1.2;1233.67 54 0.16 1 0.86 1.2",
-   "cook": "0 21 3.93 1 0.65 1.2;224.4 10 0.26 1 0.77 1.2;356.46 30 0.04 1 0.74 1.2;461.75 32 0 1 0.65 1.2;593.54 35 0 1 0.70 1.2;712.87 20 0 1 0.67 1.2;1008.13 27 0 1 0.85 1.2",
-   "garage": "0 26 0 1 0.71 1.2;215.38 2 0.08 1 0.82 1.2;341.67 51 0.09 1 1.00 1.2;521.96 54 0.16 1 0.86 1.2;744.18 55 0 1 0.79 1.2;945.56 77 0.16 1 0.79 1.2;1136.77 65 0.15 1 0.90 1.2",
-   "one-week": "0 0 0.17 1 1.00 1.2;138.54 51 0.09 1 1.00 1.2;319.17 55 0 1 0.79 1.2;520.88 65 0.15 1 0.90 1.2;685.44 54 0.16 1 0.86 1.2;907.99 79 0 1 0.88 1.2;1038.71 12 1.42 1 0.82 1.2",
-   "cops": "0 6 0 1 0.98 1.2;187.52 58 0.21 1 1.00 1.2;347.83 74 0.19 1 0.77 1.2;512.15 19 0 1 0.71 1.2;718.67 7 0.19 1 0.69 1.2",
-   "scarecrow": "0 50 0.07 1 0.79 1.2;168.25 52 0 1 0.87 1.2;314.57 38 0.33 1 0.79 1.2;504.56 59 0 1 1.00 1.2;638.32 62 0.19 1 1.00 1.2;796.45 53 0.76 1 0.79 1.2;942.01 16 0.33 1 0.95 1.2",
-   "electric-house": "0 26 0 1 0.71 1.2;215.3 56 0.16 1 0.66 1.2;349.44 2 0.08 1 0.82 1.2;475.66 74 0.19 1 0.77 1.2;639.77 14 0.07 1 0.72 1.2;840 7 0.19 1 0.69 1.2;1036.11 9 0.24 1 0.85 1.2",
-   "neighbors": "0 37 0.08 1 0.66 1.2;239.21 57 0.04 1 0.92 1.2;357.47 39 0 1 0.78 1.2;487.75 44 0 1 0.75 1.2;557.04 12 1.42 1 0.82 1.2;849.92 69 0.21 1 0.79 1.2",
-   "safety-last": "0 46 0 1 0.89 1.2;180.08 42 0.15 1 0.91 1.2;404.49 49 0.22 1 0.81 1.2;562.84 15 0.19 1 0.80 1.2;718.21 18 0 1 0.99 1.2;852.22 54 0.16 1 0.86 1.2;1074.62 51 0.09 1 1.00 1.2;1255.1 65 0.15 1 0.90 1.2;1419.51 55 0 1 0.79 1.2;1621.08 79 0 1 0.88 1.2;1751.65 0 0.17 1 1.00 1.2;1890.04 40 0.21 1 0.77 1.2;2059.51 58 0.21 1 1.00 1.2;2219.86 6 0 1 0.98 1.2;2407.43 12 1.42 1 0.82 1.2;2699.57 37 0.08 1 0.66 1.2;2938.06 57 0.04 1 0.92 1.2;3055.59 44 0 1 0.75 1.2;3124.15 39 0 1 0.78 1.2;3253.71 2 0.08 1 0.82 1.2;3380.19 26 0 1 0.71 1.2;3595.76 56 0.16 1 0.66 1.2;3730.16 48 0 1 0.78 1.2;3922.73 45 0 1 0.98 1.2;4214.29 47 0 1 0.91 1.2",
-   "kid-brother": "0 24 0 1 0.81 1.2;157.3 23 0 1 1.00 1.2;264.6 66 0 1 0.76 1.2;411.9 72 0 1 1.00 1.2;545.2 76 0.33 1 0.65 1.2;700.17 36 0 1 0.72 1.2;855.47 25 0.22 1 0.73 1.2;999.55 13 0 1 0.85 1.2;1140.85 31 0 1 0.69 1.2;1277.15 41 0 1 0.80 1.2;1428.45 67 0.21 1 0.93 1.2;1570.54 75 0 1 0.75 1.2;1684.84 43 0.05 1 1.00 1.2;1837.09 3 0.08 1 0.91 1.2;1988.31 55 0 1 0.79 1.2;2189.61 51 0.09 1 1.00 1.2;2369.82 54 0.16 1 0.86 1.2;2591.96 5 0 1 0.86 1.2;2734.26 64 0 1 0.83 1.2;2958.56 1 0.07 1 0.98 1.2;3154.79 71 0.19 1 0.88 1.2;3337.9 29 0 1 0.98 1.2;3600.2 73 0.47 1 1.00 1.2;3872.03 68 0 1 0.89 1.2;4095.33 78 0.18 1 0.81 1.2;4277.93 17 0 1 0.89 1.2;4523.12 28 0.98 1 0.86 1.2;4734.44 11 0.04 1 0.85 1.2",
-   "freshman": "0 43 0.05 1 1.00 1.2;153.01 25 0.22 1 0.73 1.2;297.84 13 0 1 0.85 1.2;439.9 75 0 1 0.75 1.2;554.96 67 0.21 1 0.93 1.2;697.8 31 0 1 0.69 1.2;834.86 23 0 1 1.00 1.2;942.92 76 0.33 1 0.65 1.2;1098.64 36 0 1 0.72 1.2;1254.7 41 0 1 0.80 1.2;1406.76 72 0 1 1.00 1.2;1540.81 66 0 1 0.76 1.2;1688.87 3 0.08 1 0.91 1.2;1840.85 24 0 1 0.81 1.2;1998.91 55 0 1 0.79 1.2;2200.96 51 0.09 1 1.00 1.2;2381.93 0 0.17 1 1.00 1.2;2520.82 65 0.15 1 0.90 1.2;2685.72 54 0.16 1 0.86 1.2;2908.62 77 0.16 1 0.79 1.2;3100.52 61 0.21 1 0.75 1.2;3291.27 9 0.24 1 0.85 1.2;3475.09 14 0.07 1 0.72 1.2;3676.08 19 0 1 0.71 1.2;3883.13 7 0.19 1 0.69 1.2",
-   "girl-shy": "0 15 0.19 1 0.80 1.2;155.11 18 0 1 0.99 1.2;288.85 49 0.22 1 0.81 1.2;446.93 46 0 1 0.89 1.2;626.74 42 0.15 1 0.91 1.2;850.89 59 0 1 1.00 1.2;984.63 70 0.05 1 0.87 1.2;1137.88 50 0.07 1 0.79 1.2;1306.11 53 0.76 1 0.79 1.2;1451.65 63 0.22 1 1.00 1.2;1567.73 4 0.52 1 0.84 1.2;1749.51 52 0 1 0.87 1.2;1895.81 62 0.19 1 1.00 1.2;2053.92 16 0.33 1 0.95 1.2;2184.89 38 0.33 1 0.79 1.2;2374.86 12 1.42 1 0.82 1.2;2666.74 6 0 1 0.98 1.2;2854.04 58 0.21 1 1.00 1.2;3014.13 40 0.21 1 0.77 1.2;3183.33 69 0.21 1 0.79 1.2;3383.42 7 0.19 1 0.69 1.2;3579.53 19 0 1 0.71 1.2",
-   "speedy": "0 42 0.15 1 0.91 1.2;224.56 46 0 1 0.89 1.2;404.77 15 0.19 1 0.80 1.2;560.29 18 0 1 0.99 1.2;694.44 49 0.22 1 0.81 1.2;852.92 37 0.08 1 0.66 1.2;1091.55 44 0 1 0.75 1.2;1160.26 39 0 1 0.78 1.2;1289.96 57 0.04 1 0.92 1.2;1407.62 21 3.93 1 0.65 1.2;1631.4 35 0 1 0.70 1.2;1750.11 32 0 1 0.65 1.2;1881.28 20 0 1 0.67 1.2;2175.93 22 0 1 0.78 1.2;2321.64 10 0.26 1 0.77 1.2;2453.08 26 0 1 0.71 1.2;2668.79 2 0.08 1 0.82 1.2;2795.42 48 0 1 0.78 1.2;2988.12 56 0.16 1 0.66 1.2;3122.67 58 0.21 1 1.00 1.2;3283.17 6 0 1 0.98 1.2;3470.87 12 1.42 1 0.82 1.2;3763.16 69 0.21 1 0.79 1.2;3963.66 40 0.21 1 0.77 1.2;4133.27 61 0.21 1 0.75 1.2;4323.67 14 0.07 1 0.72 1.2;4524.31 7 0.19 1 0.69 1.2;4720.83 9 0.24 1 0.85 1.2;4904.29 19 0 1 0.71 1.2",
-   "never-weaken": "0 54 0.16 1 0.86 1.2;223.39 0 0.17 1 1.00 1.2;362.78 65 0.15 1 0.90 1.2;528.18 79 0 1 0.88 1.2;659.74 55 0 1 0.79 1.2;862.29 51 0.09 1 1.00 1.2;1043.75 49 0.22 1 0.81 1.2;1203.09 18 0 1 0.99 1.2;1338.08 15 0.19 1 0.80 1.2;1494.45 60 0 1 0.88 1.2",
-   "high-and-dizzy": "0 42 0.15 1 0.91 1.2;225.53 49 0.22 1 0.81 1.2;385 15 0.19 1 0.80 1.2;541.49 46 0 1 0.89 1.2;722.68 51 0.09 1 1.00 1.2;904.27 54 0.16 1 0.86 1.2;1127.79 55 0 1 0.79 1.2;1330.48 77 0.16 1 0.79 1.2",
-   "now-or-never": "0 6 0 1 0.98 1.2;187.88 40 0.21 1 0.77 1.2;357.66 69 0.21 1 0.79 1.2;558.33 58 0.21 1 1.00 1.2;719 12 1.42 1 0.82 1.2;1011.46 51 0.09 1 1.00 1.2;1192.24 54 0.16 1 0.86 1.2;1414.96 65 0.15 1 0.90 1.2;1579.69 55 0 1 0.79 1.2;1781.57 77 0.16 1 0.79 1.2;1973.29 0 0.17 1 1.00 1.2",
-   "i-do": "0 13 0 1 0.85 1.2;141.3 41 0 1 0.80 1.2;292.6 3 0.08 1 0.91 1.2;443.82 66 0 1 0.76 1.2;591.12 67 0.21 1 0.93 1.2;733.21 24 0 1 0.81 1.2;890.51 36 0 1 0.72 1.2;1045.81 76 0.33 1 0.65 1.2;1200.78 43 0.05 1 1.00 1.2;1353.03 72 0 1 1.00 1.2",
-   "putting-pants-on-philip": "0 4 0.52 1 0.84 1.2;181.92 38 0.33 1 0.79 1.2;372.03 70 0.05 1 0.87 1.2;525.42 50 0.07 1 0.79 1.2;693.78 63 0.22 1 1.00 1.2;810 53 0.76 1 0.79 1.2;955.68 59 0 1 1.00 1.2;1089.56 52 0 1 0.87 1.2",
-   "second-hundred-years": "0 61 0.21 1 0.75 1.2;190 74 0.19 1 0.77 1.2;354.11 9 0.24 1 0.85 1.2;537.17 7 0.19 1 0.69 1.2;733.28 14 0.07 1 0.72 1.2;933.51 2 0.08 1 0.82 1.2;1059.73 48 0 1 0.78 1.2",
-   "do-detectives-think": "0 42 0.15 1 0.91 1.2;224.66 46 0 1 0.89 1.2;404.97 49 0.22 1 0.81 1.2;563.56 18 0 1 0.99 1.2;697.8 57 0.04 1 0.92 1.2;815.57 62 0.19 1 1.00 1.2;974.18 70 0.05 1 0.87 1.2;1127.94 16 0.33 1 0.95 1.2;1259.41 63 0.22 1 1.00 1.2",
-   "trolley-troubles": "0 26 0 1 0.71 1.2;215.3 79 0 1 0.88 1.2",
-   "mechanical-cow": "0 74 0.19 1 0.77 1.2;164.11 7 0.19 1 0.69 1.2",
-   "plane-crazy": "0 65 0.15 1 0.90 1.2;164.15 1 0.07 1 0.98 1.2",
-   "great-guns": "0 56 0.16 1 0.66 1.2;134.31 10 0.26 1 0.77 1.2;265.53 22 0 1 0.78 1.2",
-   "voyage-lune-1902": "0 5 0 1 0.86 1.2;140.9 1 0.07 1 0.98 1.2;333.96 71 0.19 1 0.88 1.2;513.67 78 0.18 1 0.81 1.2",
-   "voyage-impossible-1904": "0 56 0.16 1 0.66 1.2;135.23 48 0 1 0.78 1.2;328.62 2 0.08 1 0.82 1.2;455.93 30 0.04 1 0.74 1.2;561.28 20 0 1 0.67 1.2;856.61 21 3.93 1 0.65 1.2;1081.07 27 0 1 0.85 1.2",
-   "conquete-pole-1912": "0 54 0.16 1 0.86 1.2;222.6 51 0.09 1 1.00 1.2;403.28 30 0.04 1 0.74 1.2",
-   "royaume-fees-1903": "0 1 0.07 1 0.98 1.2;196.4 17 0 1 0.89 1.2;441.76 73 0.47 1 1.00 1.2;713.76 33 0 1 0.84 1.2;845.23 78 0.18 1 0.81 1.2",
-   "lost-world-1925": "0 79 0 1 0.88 1.2;130.75 0 0.17 1 1.00 1.2;269.33 77 0.16 1 0.79 1.2;460.92 65 0.15 1 0.90 1.2;625.52 54 0.16 1 0.86 1.2;848.11 51 0.09 1 1.00 1.2;1028.77 55 0 1 0.79 1.2;1230.52 21 3.93 1 0.65 1.2;1454.34 10 0.26 1 0.77 1.2;1585.83 30 0.04 1 0.74 1.2;1690.54 20 0 1 0.67 1.2;1985.23 8 0 1 0.83 1.2;2213.98 27 0 1 0.85 1.2;2391.27 22 0 1 0.78 1.2;2537.02 2 0.08 1 0.82 1.2;2663.69 26 0 1 0.71 1.2;2879.44 48 0 1 0.78 1.2;3072.19 40 0.21 1 0.77 1.2;3241.84 12 1.42 1 0.82 1.2;3534.17 6 0 1 0.98 1.2;3721.92 58 0.21 1 1.00 1.2;3882.46 69 0.21 1 0.79 1.2"
+   "gold-rush": "0 34 0 1 1.00 1.2 2.5;383.7 3 1.55 1 0.91 1.2 2.5;529.75 66 1.25 1 0.76 1.2 2.5;672.1 25 1.25 1 0.73 1.2 2.5;811.55 24 1.25 1 0.81 1.2 2.5;963.8 76 1.25 1 0.65 1.2 2.5;1113.55 75 1.25 1 0.75 1.2 2.5;1223 43 1.55 1 1.00 1.2 2.5;1366.55 72 1.25 1 1.00 1.2 2.5;1494 31 1.25 1 0.69 1.2 2.5;1624.85 67 1.25 1 0.93 1.2 2.5;1762.1 41 1.65 1 0.80 1.2 2.5;1907.85 36 1.25 1 0.72 1.2 2.5;2058.6 23 1.25 1 1.00 1.2 2.5;2160.75 15 1.25 1 0.80 1.2 2.5;2312.2 18 1.25 1 0.99 1.2 2.5;2442.85 42 1.65 1 0.91 1.2 2.5;2657.7 46 1.25 1 0.89 1.2 2.5;2834.91 49 1.25 1 0.81 1.2 2.5;2903.86 49 71.8 1 0.81 1.2 0.12;2982.86 69 1.25 1 0.79 1.2 2.5;3118.01 69 138 1 0.79 1.2 0.12;3179.01 58 1.25 1 1.00 1.2 2.5;3334.56 40 1.25 1 0.77 1.2 2.5;3501.37 13 1.25 1 0.85 1.2 2.5;3638.62 12 10.25 1 0.82 1.2 2.5;3918.07 6 35.95 1 0.98 1.2 2.5;4064.52 77 1.25 1 0.79 1.2 2.5;4251.27 55 1.25 1 0.79 1.2 2.5;4445.02 51 1.25 1 1.00 1.2 2.5;4621.87 79 2.05 1 0.88 1.2 2.5;4744.52 0 1.25 1 1.00 1.2 2.5;4877.67 65 1.25 1 0.90 1.2 2.5;5034.62 54 1.25 1 0.86 1.2 2.5;5138.47 54 108.4 1 0.86 1.2 0.12",
+   "adventurer": "0 34 0 1 1.00 1.2 2.5;383.7 40 1.25 1 0.77 1.2 2.5;550.51 12 10.25 1 0.82 1.2 2.5;829.96 6 35.95 1 0.98 1.2 2.5;976.41 2 1.25 1 0.82 1.2 2.5;1087.46 48 1.25 1 0.78 1.2 2.5;1177.21 48 93.9 1 0.78 1.2 0.12;1272.21 56 1.55 1 0.66 1.2 2.5",
+   "cure": "0 34 0 1 1.00 1.2 2.5;383.7 62 1.25 1 1.00 1.2 2.5;539.65 52 1.25 1 0.87 1.2 2.5;682.3 38 1.55 1 0.79 1.2 2.5;867.05 70 1.55 1 0.87 1.2 2.5;1013.8 16 9.75 1 0.95 1.2 2.5;1132.75 59 8.65 1 1.00 1.2 2.5;1254.4 53 8.45 1 0.79 1.2 2.5;1322.05 53 76.8 1 0.79 1.2 0.12",
+   "one-am": "0 34 0 1 1.00 1.2 2.5;383.7 49 1.25 1 0.81 1.2 2.5;452.65 49 71.8 1 0.81 1.2 0.12;531.65 46 1.25 1 0.89 1.2 2.5;708.86 42 1.65 1 0.91 1.2 2.5;923.71 18 1.25 1 0.99 1.2 2.5;1054.36 38 1.55 1 0.79 1.2 2.5",
+   "easy-street": "0 34 0 1 1.00 1.2 2.5;383.7 19 9.95 1 0.71 1.2 2.5;428.45 19 55.9 1 0.71 1.2 0.12;569.75 61 1.25 1 0.75 1.2 2.5;757.36 7 1.25 1 0.69 1.2 2.5;947.01 14 1.25 1 0.72 1.2 2.5",
+   "immigrant": "0 34 0 1 1.00 1.2 2.5;383.7 5 5.65 1 0.86 1.2 2.5;517.15 11 1.25 1 0.85 1.2 2.5;609.3 11 94.5 1 0.85 1.2 0.12;615.1 11 101.3 1 0.85 1.2 0.12;671.1 17 1.25 1 0.89 1.2 2.5;913.69 78 1.25 1 0.81 1.2 2.5;1020.84 78 110.8 1 0.81 1.2 0.12;1090.84 68 1.25 1 0.89 1.2 2.5;1310.29 33 1.25 1 0.84 1.2 2.5",
+   "rink": "0 34 0 1 1.00 1.2 2.5;383.7 54 1.25 1 0.86 1.2 2.5;487.55 54 108.4 1 0.86 1.2 0.12;598.75 51 1.25 1 1.00 1.2 2.5;775.6 6 35.95 1 0.98 1.2 2.5;922.05 12 10.25 1 0.82 1.2 2.5;1201.5 69 1.25 1 0.79 1.2 2.5;1336.65 69 138 1 0.79 1.2 0.12",
+   "floorwalker": "0 34 0 1 1.00 1.2 2.5;383.7 39 1.25 1 0.78 1.2 2.5;506.35 37 1.25 1 0.66 1.2 2.5;737.7 57 1.25 1 0.92 1.2 2.5;851.35 44 1.35 1 0.75 1.2 2.5;913 26 1.25 1 0.71 1.2 2.5;1111.25 2 1.25 1 0.82 1.2 2.5;1222.3 56 1.55 1 0.66 1.2 2.5;1353.65 48 1.25 1 0.78 1.2 2.5",
+   "fireman": "0 34 0 1 1.00 1.2 2.5;383.7 58 1.25 1 1.00 1.2 2.5;539.25 12 10.25 1 0.82 1.2 2.5;818.7 6 35.95 1 0.98 1.2 2.5;965.15 40 1.25 1 0.77 1.2 2.5;1131.96 56 1.55 1 0.66 1.2 2.5;1263.31 26 1.25 1 0.71 1.2 2.5",
+   "count": "0 34 0 1 1.00 1.2 2.5;383.7 54 1.25 1 0.86 1.2 2.5;487.55 54 108.4 1 0.86 1.2 0.12;598.75 55 1.25 1 0.79 1.2 2.5;792.5 51 1.25 1 1.00 1.2 2.5;969.35 79 2.05 1 0.88 1.2 2.5;1092 0 1.25 1 1.00 1.2 2.5;1225.15 65 1.25 1 0.90 1.2 2.5;1382.1 77 1.25 1 0.79 1.2 2.5",
+   "bank": "0 34 0 1 1.00 1.2 2.5;383.7 38 1.55 1 0.79 1.2 2.5;568.45 70 1.55 1 0.87 1.2 2.5;715.2 50 7.55 1 0.79 1.2 2.5",
+   "champion": "0 34 0 1 1.00 1.2 2.5;383.7 74 1.25 1 0.77 1.2 2.5;537.55 61 1.25 1 0.75 1.2 2.5;725.16 14 1.25 1 0.72 1.2 2.5;917.91 19 9.95 1 0.71 1.2 2.5;962.66 19 55.9 1 0.71 1.2 0.12;1103.96 7 1.25 1 0.69 1.2 2.5;1293.61 9 1.25 1 0.85 1.2 2.5",
+   "pay-day": "0 34 0 1 1.00 1.2 2.5;383.7 43 1.55 1 1.00 1.2 2.5;527.25 75 1.25 1 0.75 1.2 2.5;636.7 24 1.25 1 0.81 1.2 2.5;788.95 3 1.55 1 0.91 1.2 2.5;935 66 1.25 1 0.76 1.2 2.5;1077.35 25 1.25 1 0.73 1.2 2.5;1216.8 72 1.25 1 1.00 1.2 2.5",
+   "police": "0 34 0 1 1.00 1.2 2.5;383.7 49 1.25 1 0.81 1.2 2.5;452.65 49 71.8 1 0.81 1.2 0.12;531.65 70 1.55 1 0.87 1.2 2.5;678.4 52 1.25 1 0.87 1.2 2.5;821.05 59 8.65 1 1.00 1.2 2.5;942.7 50 7.55 1 0.79 1.2 2.5;1100.65 62 1.25 1 1.00 1.2 2.5;1256.6 16 9.75 1 0.95 1.2 2.5;1375.55 38 1.55 1 0.79 1.2 2.5",
+   "shanghaied": "0 34 0 1 1.00 1.2 2.5;383.7 68 1.25 1 0.89 1.2 2.5;603.15 17 1.25 1 0.89 1.2 2.5;845.74 28 1.25 1 0.86 1.2 2.5",
+   "general": "0 58 0 1 1.00 1.2 2.5;156.8 6 35.95 1 0.98 1.2 2.5;303.25 40 1.25 1 0.77 1.2 2.5;470.06 12 10.25 1 0.82 1.2 2.5;749.51 69 1.25 1 0.79 1.2 2.5;884.66 69 138 1 0.79 1.2 0.12;945.66 79 2.05 1 0.88 1.2 2.5;1068.31 0 1.25 1 1.00 1.2 2.5;1201.46 65 1.25 1 0.90 1.2 2.5;1358.41 54 1.25 1 0.86 1.2 2.5;1462.26 54 108.4 1 0.86 1.2 0.12;1573.46 77 1.25 1 0.79 1.2 2.5;1760.21 21 1.25 1 0.65 1.2 2.5;1981.76 55 1.25 1 0.79 1.2 2.5;2175.51 51 1.25 1 1.00 1.2 2.5;2352.36 29 3.75 1 0.98 1.2 2.5;2592.81 73 2.95 1 1.00 1.2 2.5;2666.06 73 77.2 1 1.00 1.2 0.12;2856.46 68 1.25 1 0.89 1.2 2.5;3075.91 17 1.25 1 0.89 1.2 2.5;3318.5 78 1.25 1 0.81 1.2 2.5;3425.65 78 110.8 1 0.81 1.2 0.12;3495.65 71 1.25 1 0.88 1.2 2.5;3633 71 140 1 0.88 1.2 0.12;3673.9 64 1.25 1 0.83 1.2 2.5;3760.15 64 89.2 1 0.83 1.2 0.12;3780.25 64 111.1 1 0.83 1.2 0.12;3892.19 1 1.25 1 0.98 1.2 2.5;3959.84 1 70.1 1 0.98 1.2 0.12;4083.44 5 5.65 1 0.86 1.2 2.5;4216.89 11 1.25 1 0.85 1.2 2.5;4309.04 11 94.5 1 0.85 1.2 0.12;4314.84 11 101.3 1 0.85 1.2 0.12;4370.84 28 1.25 1 0.86 1.2 2.5",
+   "sherlock-jr": "0 39 0 1 0.78 1.2 2.5;123.9 57 1.25 1 0.92 1.2 2.5;237.55 37 1.25 1 0.66 1.2 2.5;468.9 18 1.25 1 0.99 1.2 2.5;599.55 42 1.65 1 0.91 1.2 2.5;814.4 15 1.25 1 0.80 1.2 2.5;965.85 49 1.25 1 0.81 1.2 2.5;1034.8 49 71.8 1 0.81 1.2 0.12;1113.8 46 1.25 1 0.89 1.2 2.5;1291.01 2 1.25 1 0.82 1.2 2.5;1402.06 26 1.25 1 0.71 1.2 2.5;1600.31 74 1.25 1 0.77 1.2 2.5;1754.16 14 1.25 1 0.72 1.2 2.5;1946.91 19 9.95 1 0.71 1.2 2.5;1991.66 19 55.9 1 0.71 1.2 0.12;2132.96 7 1.25 1 0.69 1.2 2.5;2322.61 9 1.25 1 0.85 1.2 2.5;2417.66 9 97.4 1 0.85 1.2 0.12;2501.86 61 1.25 1 0.75 1.2 2.5",
+   "our-hospitality": "0 76 0 1 0.65 1.2 2.5;151 36 1.25 1 0.72 1.2 2.5;301.75 13 1.25 1 0.85 1.2 2.5;439 24 1.25 1 0.81 1.2 2.5;591.25 25 1.25 1 0.73 1.2 2.5;730.7 14 1.25 1 0.72 1.2 2.5;923.45 3 1.55 1 0.91 1.2 2.5;1069.5 66 1.25 1 0.76 1.2 2.5;1211.85 72 1.25 1 1.00 1.2 2.5;1339.3 41 1.65 1 0.80 1.2 2.5;1485.05 75 1.25 1 0.75 1.2 2.5;1594.5 67 1.25 1 0.93 1.2 2.5;1731.75 43 1.55 1 1.00 1.2 2.5;1875.3 23 1.25 1 1.00 1.2 2.5;1977.45 31 1.25 1 0.69 1.2 2.5;2108.3 28 1.25 1 0.86 1.2 2.5;2314.25 29 3.75 1 0.98 1.2 2.5;2554.7 11 1.25 1 0.85 1.2 2.5;2646.85 11 94.5 1 0.85 1.2 0.12;2652.65 11 101.3 1 0.85 1.2 0.12;2708.65 71 1.25 1 0.88 1.2 2.5;2846 71 140 1 0.88 1.2 0.12;2886.9 5 5.65 1 0.86 1.2 2.5;3020.35 1 1.25 1 0.98 1.2 2.5;3088 1 70.1 1 0.98 1.2 0.12;3211.6 73 2.95 1 1.00 1.2 2.5;3284.85 73 77.2 1 1.00 1.2 0.12;3475.25 17 1.25 1 0.89 1.2 2.5;3717.84 68 1.25 1 0.89 1.2 2.5;3937.29 78 1.25 1 0.81 1.2 2.5;4044.44 78 110.8 1 0.81 1.2 0.12;4114.44 64 1.25 1 0.83 1.2 2.5;4200.69 64 89.2 1 0.83 1.2 0.12;4220.79 64 111.1 1 0.83 1.2 0.12;4332.73 33 1.25 1 0.84 1.2 2.5",
+   "cameraman": "0 15 0 1 0.80 1.2 2.5;152.7 42 1.65 1 0.91 1.2 2.5;367.55 49 1.25 1 0.81 1.2 2.5;436.5 49 71.8 1 0.81 1.2 0.12;515.5 46 1.25 1 0.89 1.2 2.5;692.71 18 1.25 1 0.99 1.2 2.5;823.36 48 1.25 1 0.78 1.2 2.5;913.11 48 93.9 1 0.78 1.2 0.12;1008.11 2 1.25 1 0.82 1.2 2.5;1119.16 26 1.25 1 0.71 1.2 2.5;1317.41 21 1.25 1 0.65 1.2 2.5;1538.96 56 1.55 1 0.66 1.2 2.5;1670.31 39 1.25 1 0.78 1.2 2.5;1792.96 57 1.25 1 0.92 1.2 2.5;1906.61 37 1.25 1 0.66 1.2 2.5;2137.96 40 1.25 1 0.77 1.2 2.5;2304.77 69 1.25 1 0.79 1.2 2.5;2439.92 69 138 1 0.79 1.2 0.12;2500.92 58 1.25 1 1.00 1.2 2.5;2656.47 12 10.25 1 0.82 1.2 2.5;2935.92 6 35.95 1 0.98 1.2 2.5;3082.37 7 1.25 1 0.69 1.2 2.5;3272.02 19 9.95 1 0.71 1.2 2.5;3316.77 19 55.9 1 0.71 1.2 0.12;3458.07 14 1.25 1 0.72 1.2 2.5;3650.82 61 1.25 1 0.75 1.2 2.5;3838.43 9 1.25 1 0.85 1.2 2.5;3933.48 9 97.4 1 0.85 1.2 0.12;4017.68 74 1.25 1 0.77 1.2 2.5",
+   "go-west": "0 23 0 1 1.00 1.2 2.5;103.4 31 1.25 1 0.69 1.2 2.5;234.25 25 1.25 1 0.73 1.2 2.5;373.7 67 1.25 1 0.93 1.2 2.5;510.95 72 1.25 1 1.00 1.2 2.5;638.4 41 1.65 1 0.80 1.2 2.5;784.15 76 1.25 1 0.65 1.2 2.5;933.9 24 1.25 1 0.81 1.2 2.5;1086.15 36 1.25 1 0.72 1.2 2.5;1236.9 13 1.25 1 0.85 1.2 2.5;1374.15 43 1.55 1 1.00 1.2 2.5;1517.7 3 1.55 1 0.91 1.2 2.5;1663.75 9 1.25 1 0.85 1.2 2.5;1758.8 9 97.4 1 0.85 1.2 0.12;1843 66 1.25 1 0.76 1.2 2.5;1985.35 75 1.25 1 0.75 1.2 2.5;2094.8 54 1.25 1 0.86 1.2 2.5;2198.65 54 108.4 1 0.86 1.2 0.12;2309.85 55 1.25 1 0.79 1.2 2.5;2503.6 51 1.25 1 1.00 1.2 2.5;2680.45 65 1.25 1 0.90 1.2 2.5;2837.4 0 1.25 1 1.00 1.2 2.5;2970.55 77 1.25 1 0.79 1.2 2.5;3157.3 40 1.25 1 0.77 1.2 2.5;3324.11 6 35.95 1 0.98 1.2 2.5;3470.56 12 10.25 1 0.82 1.2 2.5;3750.01 69 1.25 1 0.79 1.2 2.5;3885.16 69 138 1 0.79 1.2 0.12;3946.16 58 1.25 1 1.00 1.2 2.5",
+   "battling-butler": "0 51 0 1 1.00 1.2 2.5;178.1 54 1.25 1 0.86 1.2 2.5;281.95 54 108.4 1 0.86 1.2 0.12;393.15 77 1.25 1 0.79 1.2 2.5;579.9 55 1.25 1 0.79 1.2 2.5;773.65 36 1.25 1 0.72 1.2 2.5;924.4 25 1.25 1 0.73 1.2 2.5;1063.85 13 1.25 1 0.85 1.2 2.5;1201.1 41 1.65 1 0.80 1.2 2.5;1346.85 72 1.25 1 1.00 1.2 2.5;1474.3 67 1.25 1 0.93 1.2 2.5;1611.55 43 1.55 1 1.00 1.2 2.5;1755.1 79 2.05 1 0.88 1.2 2.5;1877.75 3 1.55 1 0.91 1.2 2.5;2023.8 24 1.25 1 0.81 1.2 2.5;2176.05 31 1.25 1 0.69 1.2 2.5;2306.9 23 1.25 1 1.00 1.2 2.5;2409.05 0 1.25 1 1.00 1.2 2.5;2542.2 75 1.25 1 0.75 1.2 2.5;2651.65 66 1.25 1 0.76 1.2 2.5;2794 76 1.25 1 0.65 1.2 2.5;2943.75 12 10.25 1 0.82 1.2 2.5;3223.2 6 35.95 1 0.98 1.2 2.5;3369.65 58 1.25 1 1.00 1.2 2.5;3525.2 9 1.25 1 0.85 1.2 2.5;3620.25 9 97.4 1 0.85 1.2 0.12;3704.45 19 9.95 1 0.71 1.2 2.5;3749.2 19 55.9 1 0.71 1.2 0.12;3890.5 74 1.25 1 0.77 1.2 2.5;4044.35 61 1.25 1 0.75 1.2 2.5;4231.96 14 1.25 1 0.72 1.2 2.5;4424.71 7 1.25 1 0.69 1.2 2.5",
+   "steamboat-bill-jr": "0 11 0 1 0.85 1.2 2.5;93.4 11 94.5 1 0.85 1.2 0.12;99.2 11 101.3 1 0.85 1.2 0.12;155.2 5 5.65 1 0.86 1.2 2.5;288.65 64 1.25 1 0.83 1.2 2.5;374.9 64 89.2 1 0.83 1.2 0.12;395 64 111.1 1 0.83 1.2 0.12;506.94 33 1.25 1 0.84 1.2 2.5;633.69 28 1.25 1 0.86 1.2 2.5;839.64 73 2.95 1 1.00 1.2 2.5;912.89 73 77.2 1 1.00 1.2 0.12;1103.29 71 1.25 1 0.88 1.2 2.5;1240.64 71 140 1 0.88 1.2 0.12;1281.54 68 1.25 1 0.89 1.2 2.5;1500.99 17 1.25 1 0.89 1.2 2.5;1743.58 29 3.75 1 0.98 1.2 2.5;1984.03 1 1.25 1 0.98 1.2 2.5;2051.68 1 70.1 1 0.98 1.2 0.12;2175.28 46 1.25 1 0.89 1.2 2.5;2352.49 18 1.25 1 0.99 1.2 2.5;2483.14 49 1.25 1 0.81 1.2 2.5;2552.09 49 71.8 1 0.81 1.2 0.12;2631.09 15 1.25 1 0.80 1.2 2.5;2782.54 42 1.65 1 0.91 1.2 2.5;2997.39 37 1.25 1 0.66 1.2 2.5;3228.74 44 1.35 1 0.75 1.2 2.5;3290.39 39 1.25 1 0.78 1.2 2.5;3413.04 69 1.25 1 0.79 1.2 2.5;3548.19 69 138 1 0.79 1.2 0.12;3609.19 58 1.25 1 1.00 1.2 2.5;3764.74 40 1.25 1 0.77 1.2 2.5;3931.55 12 10.25 1 0.82 1.2 2.5",
+   "boat": "0 71 0 1 0.88 1.2 2.5;138.6 71 140 1 0.88 1.2 0.12;179.5 64 1.25 1 0.83 1.2 2.5;265.75 64 89.2 1 0.83 1.2 0.12;285.85 64 111.1 1 0.83 1.2 0.12;397.79 73 2.95 1 1.00 1.2 2.5;471.04 73 77.2 1 1.00 1.2 0.12;661.44 68 1.25 1 0.89 1.2 2.5;880.89 17 1.25 1 0.89 1.2 2.5;1123.48 78 1.25 1 0.81 1.2 2.5;1230.63 78 110.8 1 0.81 1.2 0.12;1300.63 1 1.25 1 0.98 1.2 2.5;1368.28 1 70.1 1 0.98 1.2 0.12;1491.88 5 5.65 1 0.86 1.2 2.5",
+   "blacksmith": "0 61 0 1 0.75 1.2 2.5;188.86 9 1.25 1 0.85 1.2 2.5;283.91 9 97.4 1 0.85 1.2 0.12;368.11 74 1.25 1 0.77 1.2 2.5;521.96 14 1.25 1 0.72 1.2 2.5;714.71 19 9.95 1 0.71 1.2 2.5;759.46 19 55.9 1 0.71 1.2 0.12;900.76 2 1.25 1 0.82 1.2 2.5;1011.81 7 1.25 1 0.69 1.2 2.5;1201.46 26 1.25 1 0.71 1.2 2.5",
+   "day-dreams": "0 4 10.1 1 0.84 1.2 2.5;169.2 50 7.55 1 0.79 1.2 2.5;327.15 38 1.55 1 0.79 1.2 2.5;511.9 53 8.45 1 0.79 1.2 2.5;579.55 53 76.8 1 0.79 1.2 0.12;645.65 70 1.55 1 0.87 1.2 2.5;792.4 59 8.65 1 1.00 1.2 2.5;914.05 63 1.25 1 1.00 1.2 2.5;1026.3 16 9.75 1 0.95 1.2 2.5",
+   "my-wifes-relations": "0 67 0 1 0.93 1.2 2.5;138.5 25 1.25 1 0.73 1.2 2.5;277.95 75 1.25 1 0.75 1.2 2.5;387.4 41 1.65 1 0.80 1.2 2.5;533.15 36 1.25 1 0.72 1.2 2.5;683.9 43 1.55 1 1.00 1.2 2.5;827.45 24 1.25 1 0.81 1.2 2.5;979.7 76 1.25 1 0.65 1.2 2.5;1129.45 3 1.55 1 0.91 1.2 2.5;1275.5 23 1.25 1 1.00 1.2 2.5",
+   "balloonatic": "0 12 9 1 0.82 1.2 2.5;280.7 58 1.25 1 1.00 1.2 2.5;436.25 6 35.95 1 0.98 1.2 2.5;582.7 69 1.25 1 0.79 1.2 2.5;717.85 69 138 1 0.79 1.2 0.12;778.85 33 1.25 1 0.84 1.2 2.5;905.6 17 1.25 1 0.89 1.2 2.5;1148.19 29 3.75 1 0.98 1.2 2.5",
+   "love-nest": "0 28 0 1 0.86 1.2 2.5;207.2 11 1.25 1 0.85 1.2 2.5;299.35 11 94.5 1 0.85 1.2 0.12;305.15 11 101.3 1 0.85 1.2 0.12;361.15 68 1.25 1 0.89 1.2 2.5;580.6 17 1.25 1 0.89 1.2 2.5;823.19 5 5.65 1 0.86 1.2 2.5;956.64 64 1.25 1 0.83 1.2 2.5;1042.89 64 89.2 1 0.83 1.2 0.12;1062.99 64 111.1 1 0.83 1.2 0.12",
+   "high-sign": "0 37 0 1 0.66 1.2 2.5;232.6 44 1.35 1 0.75 1.2 2.5;294.25 39 1.25 1 0.78 1.2 2.5;416.9 2 1.25 1 0.82 1.2 2.5;527.95 55 1.25 1 0.79 1.2 2.5;721.7 65 1.25 1 0.90 1.2 2.5;878.65 51 1.25 1 1.00 1.2 2.5;1055.5 77 1.25 1 0.79 1.2 2.5",
+   "convict-13": "0 51 0 1 1.00 1.2 2.5;178.1 0 1.25 1 1.00 1.2 2.5;311.25 79 2.05 1 0.88 1.2 2.5;433.9 55 1.25 1 0.79 1.2 2.5;627.65 54 1.25 1 0.86 1.2 2.5;731.5 54 108.4 1 0.86 1.2 0.12;842.7 12 10.25 1 0.82 1.2 2.5;1122.15 58 1.25 1 1.00 1.2 2.5",
+   "goat": "0 6 34.7 1 0.98 1.2 2.5;147.7 40 1.25 1 0.77 1.2 2.5;314.51 58 1.25 1 1.00 1.2 2.5;470.06 12 10.25 1 0.82 1.2 2.5;749.51 19 9.95 1 0.71 1.2 2.5;794.26 19 55.9 1 0.71 1.2 0.12;935.56 74 1.25 1 0.77 1.2 2.5;1089.41 7 1.25 1 0.69 1.2 2.5;1279.06 9 1.25 1 0.85 1.2 2.5",
+   "butcher-boy": "0 50 6.3 1 0.79 1.2 2.5;159.2 70 1.55 1 0.87 1.2 2.5;305.95 63 1.25 1 1.00 1.2 2.5;418.2 59 8.65 1 1.00 1.2 2.5;539.85 16 9.75 1 0.95 1.2 2.5;658.8 38 1.55 1 0.79 1.2 2.5;843.55 62 1.25 1 1.00 1.2 2.5;999.5 4 11.35 1 0.84 1.2 2.5;1167.45 54 1.25 1 0.86 1.2 2.5;1271.3 54 108.4 1 0.86 1.2 0.12;1382.5 79 2.05 1 0.88 1.2 2.5",
+   "cook": "0 21 0 1 0.65 1.2 2.5;222.8 10 1.55 1 0.77 1.2 2.5;347.65 30 1.25 1 0.74 1.2 2.5;443.8 32 1.25 1 0.65 1.2 2.5;571.97 35 1.25 1 0.70 1.2 2.5;686.82 20 1.25 1 0.67 1.2 2.5;978.46 8 1.25 1 0.83 1.2 2.5",
+   "garage": "0 26 0 1 0.71 1.2 2.5;199.5 2 1.25 1 0.82 1.2 2.5;310.55 51 1.25 1 1.00 1.2 2.5;487.4 54 1.25 1 0.86 1.2 2.5;591.25 54 108.4 1 0.86 1.2 0.12;702.45 79 2.05 1 0.88 1.2 2.5;825.1 55 1.25 1 0.79 1.2 2.5;1018.85 77 1.25 1 0.79 1.2 2.5;1205.6 65 1.25 1 0.90 1.2 2.5",
+   "one-week": "0 0 0 1 1.00 1.2 2.5;134.4 51 1.25 1 1.00 1.2 2.5;311.25 55 1.25 1 0.79 1.2 2.5;505 65 1.25 1 0.90 1.2 2.5;661.95 54 1.25 1 0.86 1.2 2.5;765.8 54 108.4 1 0.86 1.2 0.12;877 77 1.25 1 0.79 1.2 2.5;1063.75 12 10.25 1 0.82 1.2 2.5",
+   "cops": "0 6 34.7 1 0.98 1.2 2.5;147.7 12 10.25 1 0.82 1.2 2.5;427.15 74 1.25 1 0.77 1.2 2.5;581 19 9.95 1 0.71 1.2 2.5;625.75 19 55.9 1 0.71 1.2 0.12;767.05 7 1.25 1 0.69 1.2 2.5",
+   "scarecrow": "0 63 0 1 1.00 1.2 2.5;113.5 50 7.55 1 0.79 1.2 2.5;271.45 52 1.25 1 0.87 1.2 2.5;414.1 38 1.55 1 0.79 1.2 2.5;598.85 59 8.65 1 1.00 1.2 2.5;720.5 62 1.25 1 1.00 1.2 2.5;876.45 53 8.45 1 0.79 1.2 2.5;944.1 53 76.8 1 0.79 1.2 0.12;1010.2 16 9.75 1 0.95 1.2 2.5",
+   "electric-house": "0 26 0 1 0.71 1.2 2.5;199.5 56 1.55 1 0.66 1.2 2.5;330.85 74 1.25 1 0.77 1.2 2.5;484.7 14 1.25 1 0.72 1.2 2.5;677.45 19 9.95 1 0.71 1.2 2.5;722.2 19 55.9 1 0.71 1.2 0.12;863.5 7 1.25 1 0.69 1.2 2.5;1053.15 9 1.25 1 0.85 1.2 2.5;1148.2 9 97.4 1 0.85 1.2 0.12",
+   "neighbors": "0 37 0 1 0.66 1.2 2.5;232.6 57 1.25 1 0.92 1.2 2.5;346.25 39 1.25 1 0.78 1.2 2.5;468.9 6 35.95 1 0.98 1.2 2.5;615.35 44 1.35 1 0.75 1.2 2.5;677 12 10.25 1 0.82 1.2 2.5;956.45 69 1.25 1 0.79 1.2 2.5",
+   "safety-last": "0 46 0 1 0.89 1.2 2.5;178.46 42 1.65 1 0.91 1.2 2.5;393.31 49 1.25 1 0.81 1.2 2.5;462.26 49 71.8 1 0.81 1.2 0.12;541.26 15 1.25 1 0.80 1.2 2.5;692.71 18 1.25 1 0.99 1.2 2.5;823.36 54 1.25 1 0.86 1.2 2.5;927.21 54 108.4 1 0.86 1.2 0.12;1038.41 51 1.25 1 1.00 1.2 2.5;1215.26 77 1.25 1 0.79 1.2 2.5;1402.01 55 1.25 1 0.79 1.2 2.5;1595.76 79 2.05 1 0.88 1.2 2.5;1718.41 0 1.25 1 1.00 1.2 2.5;1851.56 40 1.25 1 0.77 1.2 2.5;2018.37 58 1.25 1 1.00 1.2 2.5;2173.92 6 35.95 1 0.98 1.2 2.5;2320.37 12 10.25 1 0.82 1.2 2.5;2599.82 37 1.25 1 0.66 1.2 2.5;2831.17 57 1.25 1 0.92 1.2 2.5;2944.82 44 1.35 1 0.75 1.2 2.5;3006.47 39 1.25 1 0.78 1.2 2.5;3129.12 60 1.25 1 0.88 1.2 2.5;3347.27 2 1.25 1 0.82 1.2 2.5;3458.32 26 1.25 1 0.71 1.2 2.5;3656.57 56 1.55 1 0.66 1.2 2.5;3787.92 48 1.25 1 0.78 1.2 2.5;3877.67 48 93.9 1 0.78 1.2 0.12;3972.67 45 1.35 1 0.98 1.2 2.5;4262.12 47 24.95 1 0.91 1.2 2.5;4344.67 47 109.5 1 0.91 1.2 0.12",
+   "kid-brother": "0 24 0 1 0.81 1.2 2.5;153.5 23 1.25 1 1.00 1.2 2.5;255.65 66 1.25 1 0.76 1.2 2.5;398 72 1.25 1 1.00 1.2 2.5;525.45 76 1.25 1 0.65 1.2 2.5;675.2 36 1.25 1 0.72 1.2 2.5;825.95 25 1.25 1 0.73 1.2 2.5;965.4 13 1.25 1 0.85 1.2 2.5;1102.65 31 1.25 1 0.69 1.2 2.5;1233.5 41 1.65 1 0.80 1.2 2.5;1379.25 67 1.25 1 0.93 1.2 2.5;1516.5 75 1.25 1 0.75 1.2 2.5;1625.95 43 1.55 1 1.00 1.2 2.5;1769.5 77 1.25 1 0.79 1.2 2.5;1956.25 3 1.55 1 0.91 1.2 2.5;2102.3 55 1.25 1 0.79 1.2 2.5;2296.05 51 1.25 1 1.00 1.2 2.5;2472.9 54 1.25 1 0.86 1.2 2.5;2576.75 54 108.4 1 0.86 1.2 0.12;2687.95 5 5.65 1 0.86 1.2 2.5;2821.4 64 1.25 1 0.83 1.2 2.5;2907.65 64 89.2 1 0.83 1.2 0.12;2927.75 64 111.1 1 0.83 1.2 0.12;3039.69 1 1.25 1 0.98 1.2 2.5;3107.34 1 70.1 1 0.98 1.2 0.12;3230.94 71 1.25 1 0.88 1.2 2.5;3368.29 71 140 1 0.88 1.2 0.12;3409.19 29 3.75 1 0.98 1.2 2.5;3649.64 73 2.95 1 1.00 1.2 2.5;3722.89 73 77.2 1 1.00 1.2 0.12;3913.29 68 1.25 1 0.89 1.2 2.5;4132.74 78 1.25 1 0.81 1.2 2.5;4239.89 78 110.8 1 0.81 1.2 0.12;4309.89 17 1.25 1 0.89 1.2 2.5;4552.48 28 1.25 1 0.86 1.2 2.5;4758.43 11 1.25 1 0.85 1.2 2.5;4850.58 11 94.5 1 0.85 1.2 0.12;4856.38 11 101.3 1 0.85 1.2 0.12",
+   "freshman": "0 43 0.3 1 1.00 1.2 2.5;144.8 25 1.25 1 0.73 1.2 2.5;284.25 13 1.25 1 0.85 1.2 2.5;421.5 75 1.25 1 0.75 1.2 2.5;530.95 67 1.25 1 0.93 1.2 2.5;668.2 31 1.25 1 0.69 1.2 2.5;799.05 23 1.25 1 1.00 1.2 2.5;901.2 76 1.25 1 0.65 1.2 2.5;1050.95 36 1.25 1 0.72 1.2 2.5;1201.7 41 1.65 1 0.80 1.2 2.5;1347.45 72 1.25 1 1.00 1.2 2.5;1474.9 66 1.25 1 0.76 1.2 2.5;1617.25 79 2.05 1 0.88 1.2 2.5;1739.9 3 1.55 1 0.91 1.2 2.5;1885.95 24 1.25 1 0.81 1.2 2.5;2038.2 55 1.25 1 0.79 1.2 2.5;2231.95 51 1.25 1 1.00 1.2 2.5;2408.8 0 1.25 1 1.00 1.2 2.5;2541.95 65 1.25 1 0.90 1.2 2.5;2698.9 54 1.25 1 0.86 1.2 2.5;2802.75 54 108.4 1 0.86 1.2 0.12;2913.95 77 1.25 1 0.79 1.2 2.5;3100.7 61 1.25 1 0.75 1.2 2.5;3288.31 9 1.25 1 0.85 1.2 2.5;3383.36 9 97.4 1 0.85 1.2 0.12;3467.56 14 1.25 1 0.72 1.2 2.5;3660.31 74 1.25 1 0.77 1.2 2.5;3814.16 19 9.95 1 0.71 1.2 2.5;3858.91 19 55.9 1 0.71 1.2 0.12;4000.21 7 1.25 1 0.69 1.2 2.5",
+   "girl-shy": "0 15 0 1 0.80 1.2 2.5;152.7 18 1.25 1 0.99 1.2 2.5;283.35 49 1.25 1 0.81 1.2 2.5;352.3 49 71.8 1 0.81 1.2 0.12;431.3 46 1.25 1 0.89 1.2 2.5;608.51 42 1.65 1 0.91 1.2 2.5;823.36 59 8.65 1 1.00 1.2 2.5;945.01 70 1.55 1 0.87 1.2 2.5;1091.76 50 7.55 1 0.79 1.2 2.5;1249.71 53 8.45 1 0.79 1.2 2.5;1317.36 53 76.8 1 0.79 1.2 0.12;1383.46 63 1.25 1 1.00 1.2 2.5;1495.71 4 11.35 1 0.84 1.2 2.5;1663.66 52 1.25 1 0.87 1.2 2.5;1806.31 62 1.25 1 1.00 1.2 2.5;1962.26 29 3.75 1 0.98 1.2 2.5;2202.71 16 9.75 1 0.95 1.2 2.5;2321.66 38 1.55 1 0.79 1.2 2.5;2506.41 12 10.25 1 0.82 1.2 2.5;2785.86 6 35.95 1 0.98 1.2 2.5;2932.31 58 1.25 1 1.00 1.2 2.5;3087.86 40 1.25 1 0.77 1.2 2.5;3254.67 69 1.25 1 0.79 1.2 2.5;3389.82 69 138 1 0.79 1.2 0.12;3450.82 7 1.25 1 0.69 1.2 2.5;3640.47 19 9.95 1 0.71 1.2 2.5;3685.22 19 55.9 1 0.71 1.2 0.12",
+   "speedy": "0 42 0.4 1 0.91 1.2 2.5;216.1 46 1.25 1 0.89 1.2 2.5;393.31 15 1.25 1 0.80 1.2 2.5;544.76 30 1.25 1 0.74 1.2 2.5;640.91 18 1.25 1 0.99 1.2 2.5;771.56 49 1.25 1 0.81 1.2 2.5;840.51 49 71.8 1 0.81 1.2 0.12;919.51 37 1.25 1 0.66 1.2 2.5;1150.86 44 1.35 1 0.75 1.2 2.5;1212.51 39 1.25 1 0.78 1.2 2.5;1335.16 57 1.25 1 0.92 1.2 2.5;1448.81 21 1.25 1 0.65 1.2 2.5;1670.36 35 1.25 1 0.70 1.2 2.5;1785.21 32 1.25 1 0.65 1.2 2.5;1913.38 20 1.25 1 0.67 1.2 2.5;2205.02 22 1.25 1 0.78 1.2 2.5;2347.57 10 1.55 1 0.77 1.2 2.5;2472.42 26 1.25 1 0.71 1.2 2.5;2670.67 2 1.25 1 0.82 1.2 2.5;2781.72 48 1.25 1 0.78 1.2 2.5;2871.47 48 93.9 1 0.78 1.2 0.12;2966.47 56 1.55 1 0.66 1.2 2.5;3097.82 58 1.25 1 1.00 1.2 2.5;3253.37 6 35.95 1 0.98 1.2 2.5;3399.82 74 1.25 1 0.77 1.2 2.5;3553.67 12 10.25 1 0.82 1.2 2.5;3833.12 69 1.25 1 0.79 1.2 2.5;3968.27 69 138 1 0.79 1.2 0.12;4029.27 40 1.25 1 0.77 1.2 2.5;4196.08 61 1.25 1 0.75 1.2 2.5;4383.69 14 1.25 1 0.72 1.2 2.5;4576.44 7 1.25 1 0.69 1.2 2.5;4766.09 9 1.25 1 0.85 1.2 2.5;4861.14 9 97.4 1 0.85 1.2 0.12;4945.34 19 9.95 1 0.71 1.2 2.5;4990.09 19 55.9 1 0.71 1.2 0.12",
+   "never-weaken": "0 54 0 1 0.86 1.2 2.5;105.1 54 108.4 1 0.86 1.2 0.12;216.3 0 1.25 1 1.00 1.2 2.5;349.45 65 1.25 1 0.90 1.2 2.5;506.4 79 2.05 1 0.88 1.2 2.5;629.05 55 1.25 1 0.79 1.2 2.5;822.8 51 1.25 1 1.00 1.2 2.5;999.65 49 1.25 1 0.81 1.2 2.5;1068.6 49 71.8 1 0.81 1.2 0.12;1147.6 18 1.25 1 0.99 1.2 2.5;1278.25 15 1.25 1 0.80 1.2 2.5;1429.7 45 1.35 1 0.98 1.2 2.5",
+   "high-and-dizzy": "0 42 0.4 1 0.91 1.2 2.5;216.1 49 1.25 1 0.81 1.2 2.5;285.05 49 71.8 1 0.81 1.2 0.12;364.05 15 1.25 1 0.80 1.2 2.5;515.5 46 1.25 1 0.89 1.2 2.5;692.71 51 1.25 1 1.00 1.2 2.5;869.56 54 1.25 1 0.86 1.2 2.5;973.41 54 108.4 1 0.86 1.2 0.12;1084.61 55 1.25 1 0.79 1.2 2.5;1278.36 79 2.05 1 0.88 1.2 2.5;1401.01 77 1.25 1 0.79 1.2 2.5",
+   "now-or-never": "0 6 34.7 1 0.98 1.2 2.5;147.7 40 1.25 1 0.77 1.2 2.5;314.51 69 1.25 1 0.79 1.2 2.5;449.66 69 138 1 0.79 1.2 0.12;510.66 79 2.05 1 0.88 1.2 2.5;633.31 58 1.25 1 1.00 1.2 2.5;788.86 12 10.25 1 0.82 1.2 2.5;1068.31 51 1.25 1 1.00 1.2 2.5;1245.16 54 1.25 1 0.86 1.2 2.5;1349.01 54 108.4 1 0.86 1.2 0.12;1460.21 65 1.25 1 0.90 1.2 2.5;1617.16 55 1.25 1 0.79 1.2 2.5;1810.91 77 1.25 1 0.79 1.2 2.5;1997.66 0 1.25 1 1.00 1.2 2.5",
+   "i-do": "0 13 0 1 0.85 1.2 2.5;138.5 41 1.65 1 0.80 1.2 2.5;284.25 3 1.55 1 0.91 1.2 2.5;430.3 66 1.25 1 0.76 1.2 2.5;572.65 67 1.25 1 0.93 1.2 2.5;709.9 75 1.25 1 0.75 1.2 2.5;819.35 24 1.25 1 0.81 1.2 2.5;971.6 23 1.25 1 1.00 1.2 2.5;1073.75 76 1.25 1 0.65 1.2 2.5;1223.5 43 1.55 1 1.00 1.2 2.5;1367.05 72 1.25 1 1.00 1.2 2.5",
+   "putting-pants-on-philip": "0 4 10.1 1 0.84 1.2 2.5;169.2 38 1.55 1 0.79 1.2 2.5;353.95 70 1.55 1 0.87 1.2 2.5;500.7 50 7.55 1 0.79 1.2 2.5;658.65 63 1.25 1 1.00 1.2 2.5;770.9 53 8.45 1 0.79 1.2 2.5;838.55 53 76.8 1 0.79 1.2 0.12;904.65 59 8.65 1 1.00 1.2 2.5;1026.3 52 1.25 1 0.87 1.2 2.5;1168.95 16 9.75 1 0.95 1.2 2.5",
+   "second-hundred-years": "0 61 0 1 0.75 1.2 2.5;188.86 74 1.25 1 0.77 1.2 2.5;342.71 9 1.25 1 0.85 1.2 2.5;437.76 9 97.4 1 0.85 1.2 0.12;521.96 19 9.95 1 0.71 1.2 2.5;566.71 19 55.9 1 0.71 1.2 0.12;708.01 7 1.25 1 0.69 1.2 2.5;897.66 14 1.25 1 0.72 1.2 2.5;1090.41 48 1.25 1 0.78 1.2 2.5;1180.16 48 93.9 1 0.78 1.2 0.12",
+   "do-detectives-think": "0 42 0.4 1 0.91 1.2 2.5;216.1 46 1.25 1 0.89 1.2 2.5;393.31 49 1.25 1 0.81 1.2 2.5;462.26 49 71.8 1 0.81 1.2 0.12;541.26 18 1.25 1 0.99 1.2 2.5;671.91 44 1.35 1 0.75 1.2 2.5;733.56 57 1.25 1 0.92 1.2 2.5;847.21 62 1.25 1 1.00 1.2 2.5;1003.16 70 1.55 1 0.87 1.2 2.5;1149.91 16 9.75 1 0.95 1.2 2.5;1268.86 63 1.25 1 1.00 1.2 2.5",
+   "trolley-troubles": "0 26 0 1 0.71 1.2 2.5;199.5 65 1.25 1 0.90 1.2 2.5",
+   "mechanical-cow": "0 61 0 1 0.75 1.2 2.5;188.86 7 1.25 1 0.69 1.2 2.5",
+   "plane-crazy": "0 51 0 1 1.00 1.2 2.5;178.1 1 1.25 1 0.98 1.2 2.5;245.75 1 70.1 1 0.98 1.2 0.12",
+   "great-guns": "0 26 0 1 0.71 1.2 2.5;199.5 10 1.55 1 0.77 1.2 2.5;324.35 22 1.25 1 0.78 1.2 2.5",
+   "voyage-lune-1902": "0 5 0 0.9862 0.86 1.2 2.5;141.05 1 1.25 0.9862 0.98 1.2 2.5;209.64 1 70.1 0.9862 0.98 1.2 0.12;334.97 71 1.25 0.9862 0.88 1.2 2.5;474.24 71 140 0.9862 0.88 1.2 0.12;515.72 78 1.25 0.9862 0.81 1.2 2.5;624.37 78 110.8 0.9862 0.81 1.2 0.12",
+   "voyage-impossible-1904": "0 56 0.3 1 0.66 1.2 2.5;132.6 48 1.25 1 0.78 1.2 2.5;222.35 48 93.9 1 0.78 1.2 0.12;317.35 2 1.25 1 0.82 1.2 2.5;428.4 30 1.25 1 0.74 1.2 2.5;524.55 20 1.25 1 0.67 1.2 2.5;816.19 21 1.25 1 0.65 1.2 2.5;1037.74 8 1.25 1 0.83 1.2 2.5",
+   "conquete-pole-1912": "0 54 0 1 0.86 1.2 2.5;105.1 54 108.4 1 0.86 1.2 0.12;216.3 51 1.25 1 1.00 1.2 2.5;393.15 35 1.25 1 0.70 1.2 2.5",
+   "royaume-fees-1903": "0 1 0 1 0.98 1.2 2.5;68.9 1 70.1 1 0.98 1.2 0.12;192.5 17 1.25 1 0.89 1.2 2.5;435.09 73 2.95 1 1.00 1.2 2.5;508.34 73 77.2 1 1.00 1.2 0.12;698.74 33 1.25 1 0.84 1.2 2.5;825.49 28 1.25 1 0.86 1.2 2.5",
+   "lost-world-1925": "0 79 0.8 1 0.88 1.2 2.5;123.9 0 1.25 1 1.00 1.2 2.5;257.05 77 1.25 1 0.79 1.2 2.5;443.8 65 1.25 1 0.90 1.2 2.5;600.75 54 1.25 1 0.86 1.2 2.5;704.6 54 108.4 1 0.86 1.2 0.12;815.8 51 1.25 1 1.00 1.2 2.5;992.65 55 1.25 1 0.79 1.2 2.5;1186.4 21 1.25 1 0.65 1.2 2.5;1407.95 10 1.55 1 0.77 1.2 2.5;1532.8 32 1.25 1 0.65 1.2 2.5;1660.97 30 1.25 1 0.74 1.2 2.5;1757.12 20 1.25 1 0.67 1.2 2.5;2048.76 8 1.25 1 0.83 1.2 2.5;2271.71 27 1.25 1 0.85 1.2 2.5;2443.66 22 1.25 1 0.78 1.2 2.5;2586.21 2 1.25 1 0.82 1.2 2.5;2697.26 26 1.25 1 0.71 1.2 2.5;2895.51 48 1.25 1 0.78 1.2 2.5;2985.26 48 93.9 1 0.78 1.2 0.12;3080.26 40 1.25 1 0.77 1.2 2.5;3247.07 12 10.25 1 0.82 1.2 2.5;3526.52 6 35.95 1 0.98 1.2 2.5;3672.97 58 1.25 1 1.00 1.2 2.5;3828.52 35 1.25 1 0.70 1.2 2.5;3943.37 69 1.25 1 0.79 1.2 2.5;4078.52 69 138 1 0.79 1.2 0.12"
+  },
+  "qr": {
+   "gold-rush": [
+    [
+     1294,
+     "M"
+    ],
+    [
+     2594,
+     "L"
+    ],
+    [
+     3884,
+     "G"
+    ]
+   ],
+   "adventurer": [
+    [
+     454,
+     "G"
+    ],
+    [
+     994,
+     "A"
+    ]
+   ],
+   "cure": [
+    [
+     464,
+     "K"
+    ],
+    [
+     924,
+     "K"
+    ]
+   ],
+   "one-am": [
+    [
+     414,
+     "L"
+    ],
+    [
+     824,
+     "L"
+    ]
+   ],
+   "easy-street": [
+    [
+     354,
+     "H"
+    ],
+    [
+     774,
+     "C"
+    ]
+   ],
+   "immigrant": [
+    [
+     474,
+     "D"
+    ],
+    [
+     954,
+     "D"
+    ]
+   ],
+   "rink": [
+    [
+     464,
+     "B"
+    ],
+    [
+     934,
+     "G"
+    ]
+   ],
+   "floorwalker": [
+    [
+     474,
+     "J"
+    ],
+    [
+     954,
+     "A"
+    ]
+   ],
+   "fireman": [
+    [
+     484,
+     "G"
+    ],
+    [
+     1144,
+     "A"
+    ]
+   ],
+   "count": [
+    [
+     484,
+     "B"
+    ],
+    [
+     984,
+     "B"
+    ]
+   ],
+   "bank": [
+    [
+     294,
+     "H"
+    ],
+    [
+     584,
+     "K"
+    ]
+   ],
+   "champion": [
+    [
+     454,
+     "C"
+    ],
+    [
+     884,
+     "C"
+    ]
+   ],
+   "pay-day": [
+    [
+     444,
+     "M"
+    ],
+    [
+     894,
+     "M"
+    ]
+   ],
+   "police": [
+    [
+     494,
+     "L"
+    ],
+    [
+     984,
+     "K"
+    ]
+   ],
+   "shanghaied": [
+    [
+     344,
+     "H"
+    ],
+    [
+     694,
+     "D"
+    ]
+   ],
+   "general": [
+    [
+     1134,
+     "B"
+    ],
+    [
+     2364,
+     "D"
+    ],
+    [
+     3414,
+     "D"
+    ]
+   ],
+   "sherlock-jr": [
+    [
+     664,
+     "L"
+    ],
+    [
+     1324,
+     "A"
+    ],
+    [
+     1984,
+     "C"
+    ]
+   ],
+   "our-hospitality": [
+    [
+     1114,
+     "M"
+    ],
+    [
+     2224,
+     "D"
+    ],
+    [
+     3334,
+     "D"
+    ]
+   ],
+   "cameraman": [
+    [
+     1044,
+     "A"
+    ],
+    [
+     2084,
+     "J"
+    ],
+    [
+     3124,
+     "C"
+    ]
+   ],
+   "go-west": [
+    [
+     1024,
+     "M"
+    ],
+    [
+     2114,
+     "B"
+    ],
+    [
+     3174,
+     "G"
+    ]
+   ],
+   "battling-butler": [
+    [
+     1144,
+     "M"
+    ],
+    [
+     2424,
+     "B"
+    ],
+    [
+     3434,
+     "G"
+    ]
+   ],
+   "steamboat-bill-jr": [
+    [
+     1054,
+     "D"
+    ],
+    [
+     2194,
+     "L"
+    ],
+    [
+     3154,
+     "J"
+    ]
+   ],
+   "boat": [
+    [
+     534,
+     "D"
+    ],
+    [
+     1074,
+     "D"
+    ]
+   ],
+   "blacksmith": [
+    [
+     454,
+     "C"
+    ],
+    [
+     914,
+     "A"
+    ]
+   ],
+   "day-dreams": [
+    [
+     364,
+     "K"
+    ],
+    [
+     724,
+     "K"
+    ]
+   ],
+   "my-wifes-relations": [
+    [
+     444,
+     "M"
+    ],
+    [
+     884,
+     "M"
+    ]
+   ],
+   "balloonatic": [
+    [
+     454,
+     "G"
+    ],
+    [
+     874,
+     "D"
+    ]
+   ],
+   "love-nest": [
+    [
+     384,
+     "D"
+    ],
+    [
+     774,
+     "D"
+    ]
+   ],
+   "high-sign": [
+    [
+     434,
+     "A"
+    ],
+    [
+     824,
+     "B"
+    ]
+   ],
+   "convict-13": [
+    [
+     404,
+     "B"
+    ],
+    [
+     854,
+     "G"
+    ]
+   ],
+   "goat": [
+    [
+     444,
+     "G"
+    ],
+    [
+     904,
+     "C"
+    ]
+   ],
+   "butcher-boy": [
+    [
+     484,
+     "K"
+    ],
+    [
+     1184,
+     "B"
+    ]
+   ],
+   "cook": [
+    [
+     394,
+     "E"
+    ],
+    [
+     794,
+     "E"
+    ]
+   ],
+   "garage": [
+    [
+     434,
+     "B"
+    ],
+    [
+     864,
+     "B"
+    ]
+   ],
+   "one-week": [
+    [
+     444,
+     "B"
+    ],
+    [
+     1084,
+     "G"
+    ]
+   ],
+   "cops": [
+    [
+     304,
+     "G"
+    ],
+    [
+     614,
+     "C"
+    ]
+   ],
+   "scarecrow": [
+    [
+     354,
+     "K"
+    ],
+    [
+     734,
+     "K"
+    ]
+   ],
+   "electric-house": [
+    [
+     404,
+     "C"
+    ],
+    [
+     814,
+     "C"
+    ]
+   ],
+   "neighbors": [
+    [
+     364,
+     "J"
+    ],
+    [
+     704,
+     "G"
+    ]
+   ],
+   "safety-last": [
+    [
+     1104,
+     "B"
+    ],
+    [
+     2214,
+     "G"
+    ],
+    [
+     3314,
+     "N"
+    ]
+   ],
+   "kid-brother": [
+    [
+     1204,
+     "M"
+    ],
+    [
+     2444,
+     "B"
+    ],
+    [
+     3664,
+     "D"
+    ]
+   ],
+   "freshman": [
+    [
+     1024,
+     "M"
+    ],
+    [
+     2054,
+     "B"
+    ],
+    [
+     3114,
+     "C"
+    ]
+   ],
+   "girl-shy": [
+    [
+     964,
+     "K"
+    ],
+    [
+     1974,
+     "D"
+    ],
+    [
+     2834,
+     "G"
+    ]
+   ],
+   "speedy": [
+    [
+     1274,
+     "J"
+    ],
+    [
+     2554,
+     "A"
+    ],
+    [
+     3854,
+     "G"
+    ]
+   ],
+   "never-weaken": [
+    [
+     574,
+     "B"
+    ],
+    [
+     1164,
+     "L"
+    ]
+   ],
+   "high-and-dizzy": [
+    [
+     484,
+     "L"
+    ],
+    [
+     1014,
+     "B"
+    ]
+   ],
+   "now-or-never": [
+    [
+     704,
+     "G"
+    ],
+    [
+     1404,
+     "B"
+    ]
+   ],
+   "i-do": [
+    [
+     494,
+     "M"
+    ],
+    [
+     994,
+     "M"
+    ]
+   ],
+   "putting-pants-on-philip": [
+    [
+     414,
+     "K"
+    ],
+    [
+     824,
+     "K"
+    ]
+   ],
+   "second-hundred-years": [
+    [
+     414,
+     "C"
+    ],
+    [
+     834,
+     "C"
+    ]
+   ],
+   "do-detectives-think": [
+    [
+     454,
+     "L"
+    ],
+    [
+     914,
+     "K"
+    ]
+   ],
+   "trolley-troubles": [
+    [
+     114,
+     "A"
+    ],
+    [
+     234,
+     "B"
+    ]
+   ],
+   "mechanical-cow": [
+    [
+     124,
+     "C"
+    ],
+    [
+     244,
+     "C"
+    ]
+   ],
+   "plane-crazy": [
+    [
+     124,
+     "B"
+    ],
+    [
+     244,
+     "D"
+    ]
+   ],
+   "great-guns": [
+    [
+     134,
+     "A"
+    ],
+    [
+     274,
+     "E"
+    ]
+   ],
+   "voyage-lune-1902": [
+    [
+     234,
+     "D"
+    ],
+    [
+     464,
+     "D"
+    ]
+   ],
+   "voyage-impossible-1904": [
+    [
+     444,
+     "E"
+    ],
+    [
+     844,
+     "F"
+    ]
+   ],
+   "conquete-pole-1912": [
+    [
+     174,
+     "B"
+    ],
+    [
+     414,
+     "E"
+    ]
+   ],
+   "royaume-fees-1903": [
+    [
+     344,
+     "D"
+    ],
+    [
+     664,
+     "D"
+    ]
+   ],
+   "lost-world-1925": [
+    [
+     1024,
+     "B"
+    ],
+    [
+     2064,
+     "E"
+    ],
+    [
+     3054,
+     "A"
+    ]
+   ]
   }
  }
 }
