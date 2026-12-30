@@ -5,43 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20261230135926 +0000" stop="20261230141029 +0000" channel="RiahTV.us">
-    <title lang="en">The Count</title>
-    <desc lang="en">Two men at this party are pretending to be the count. The real count is on his way. Charlie Chaplin is visiting the cook when he finds the man who fired him upstairs, posing as a count. So he joins in. Watch what he does with the watermelon. With Charlie Chaplin, Eric Campbell, Edna Purviance.</desc>
-    <date>1916</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230141029 +0000" stop="20261230143559 +0000" channel="RiahTV.us">
-    <title lang="en">Police</title>
-    <desc lang="en">A burglar puts his ear to the lock and turns the dial. He's breaking into the oven. Fresh out of prison, Charlie Chaplin runs into his old cellmate, who knows a house they could rob. The young woman who lives there offers them supper. With Charlie Chaplin, Edna Purviance, Wesley Ruggles.</desc>
-    <date>1916</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230143559 +0000" stop="20261230150215 +0000" channel="RiahTV.us">
-    <title lang="en">Life with Elizabeth: Nursery Rhymes &amp; the Cabin Trip</title>
-    <desc lang="en">She packs portraits of herself for a fourteen-hour trip, then they camp by a dry lake. Del Moore loses his temper reading Mother Goose rhymes aloud, survives a tearful goodbye, and shares a mountain cabin with men who are terrified of spiders. With Betty White, Del Moore, Jack Narz.</desc>
-    <date>1953</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic TV</category>
-    <category lang="en">Sitcom</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230150215 +0000" stop="20261230152642 +0000" channel="RiahTV.us">
-    <title lang="en">The Garage</title>
-    <desc lang="en">This garage is also the fire station. It's also on fire. Roscoe Arbuckle and Buster Keaton fix cars and put out fires, not always in that order. It was the last short film they made as a team. With Roscoe Arbuckle, Buster Keaton, Molly Malone.</desc>
-    <date>1920</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230152642 +0000" stop="20261230155048 +0000" channel="RiahTV.us">
+  <programme start="20261230153005 +0000" stop="20261230155048 +0000" channel="RiahTV.us">
     <title lang="en">The Floorwalker</title>
     <desc lang="en">The manager chases him down an escalator. It only goes up. A department store manager and his assistant are emptying the safe, and the assistant looks exactly like Charlie Chaplin. It is known as the first film to use an escalator for laughs. With Charlie Chaplin, Eric Campbell, Lloyd Bacon.</desc>
     <date>1916</date>
