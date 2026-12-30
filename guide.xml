@@ -5,7 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20261230135019 +0000" stop="20261230141029 +0000" channel="RiahTV.us">
+  <programme start="20261230135926 +0000" stop="20261230141029 +0000" channel="RiahTV.us">
     <title lang="en">The Count</title>
     <desc lang="en">Two men at this party are pretending to be the count. The real count is on his way. Charlie Chaplin is visiting the cook when he finds the man who fired him upstairs, posing as a count. So he joins in. Watch what he does with the watermelon. With Charlie Chaplin, Eric Campbell, Edna Purviance.</desc>
     <date>1916</date>
@@ -417,7 +417,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20261231112015 +0000" stop="20261231114548 +0000" channel="RiahTV.us">
+  <programme start="20261231112015 +0000" stop="20261231114709 +0000" channel="RiahTV.us">
     <title lang="en">Life with Elizabeth: The Patio Tree &amp; the Drive-In</title>
     <desc lang="en">She wants a tree in the patio, he tries to fix the TV, and a carhop scrambles dinner. Betty White and Del Moore star in three short domestic stories, ending at a drive-in where the waitress mixes up every order in the lot. With Betty White, Del Moore, Jack Narz.</desc>
     <date>1953</date>
@@ -426,7 +426,7 @@
     <category lang="en">Sitcom</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20261231114548 +0000" stop="20261231120554 +0000" channel="RiahTV.us">
+  <programme start="20261231114709 +0000" stop="20261231120715 +0000" channel="RiahTV.us">
     <title lang="en">The Cook</title>
     <desc lang="en">The cook throws the food. The waiter catches it. Nobody here knows how spaghetti works. Roscoe Arbuckle cooks and Buster Keaton waits tables. The film was lost for decades, until a copy turned up in Norway in 1998. With Roscoe Arbuckle, Buster Keaton, Al St. John.</desc>
     <date>1918</date>
@@ -435,7 +435,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20261231120554 +0000" stop="20261231122713 +0000" channel="RiahTV.us">
+  <programme start="20261231120715 +0000" stop="20261231122834 +0000" channel="RiahTV.us">
     <title lang="en">Brats</title>
     <desc lang="en">Laurel and Hardy are home with the kids, who are also Laurel and Hardy. Stan Laurel and Oliver Hardy play two fathers and their own small sons. The boys' scenes were filmed on giant furniture. With Stan Laurel, Oliver Hardy.</desc>
     <date>1930</date>
@@ -444,7 +444,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20261231122713 +0000" stop="20261231130000 +0000" channel="RiahTV.us">
+  <programme start="20261231122834 +0000" stop="20261231130000 +0000" channel="RiahTV.us">
     <title lang="en">The Cure</title>
     <desc lang="en">A man brings a trunk of liquor to a health spa. It ends up in the water everyone drinks. Charlie Chaplin checks into a spa that is supposed to stop him drinking. It was made in 1917, while America was arguing about banning alcohol. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1917</date>
@@ -773,7 +773,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101060000 +0000" stop="20270101073435 +0000" channel="RiahTV.us">
+  <programme start="20270101060000 +0000" stop="20270101073556 +0000" channel="RiahTV.us">
     <title lang="en">The Cocoanuts</title>
     <desc lang="en">Two men check into a hotel with an empty suitcase and plan to leave with a full one. Groucho Marx runs a Florida hotel with hardly any paying guests and at least two thieves. It was the Marx Brothers' first feature film, shot by day while they were on Broadway at night. With Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont.</desc>
     <date>1929</date>
@@ -782,7 +782,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270101073435 +0000" stop="20270101080020 +0000" channel="RiahTV.us">
+  <programme start="20270101073556 +0000" stop="20270101080141 +0000" channel="RiahTV.us">
     <title lang="en">Life with Elizabeth: Candid Camera &amp; the Dentist</title>
     <desc lang="en">He comes home numb from the dentist while her eyes are blurred from the eye doctor. Del Moore crawls under a glass table for art photography, rushes to work in a wet shirt, and greets a neighbor when neither spouse can see or feel their face. With Betty White, Del Moore, Jack Narz.</desc>
     <date>1953</date>
@@ -791,7 +791,7 @@
     <category lang="en">Sitcom</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101080020 +0000" stop="20270101082308 +0000" channel="RiahTV.us">
+  <programme start="20270101080141 +0000" stop="20270101082429 +0000" channel="RiahTV.us">
     <title lang="en">The Balloonatic</title>
     <desc lang="en">The balloon took off while he was on top of it, putting up the flag. Buster Keaton lands in the wilderness and meets a young woman who is much better at camping than he is. It is one of his last silent shorts. With Buster Keaton, Phyllis Haver.</desc>
     <date>1923</date>
@@ -800,19 +800,13 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101082308 +0000" stop="20270101084924 +0000" channel="RiahTV.us">
+  <programme start="20270101082429 +0000" stop="20270101090030 +0000" channel="RiahTV.us">
     <title lang="en">Life with Elizabeth: Nursery Rhymes &amp; the Cabin Trip</title>
     <desc lang="en">She packs portraits of herself for a fourteen-hour trip, then they camp by a dry lake. Del Moore loses his temper reading Mother Goose rhymes aloud, survives a tearful goodbye, and shares a mountain cabin with men who are terrified of spiders. With Betty White, Del Moore, Jack Narz.</desc>
     <date>1953</date>
     <category lang="en">Comedy</category>
     <category lang="en">Classic TV</category>
     <category lang="en">Sitcom</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20270101084924 +0000" stop="20270101090030 +0000" channel="RiahTV.us">
-    <title lang="en">Riah TV</title>
-    <desc lang="en">Short films: Trolley Troubles, Colonel Bleep: Arrival on Earth, Up All Night Shopping.</desc>
-    <category lang="en">Comedy</category>
     <category lang="en">Short</category>
   </programme>
   <programme start="20270101090030 +0000" stop="20270101090844 +0000" channel="RiahTV.us">
@@ -842,16 +836,16 @@
     <category lang="en">Classic Cartoons</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101093000 +0000" stop="20270101104200 +0000" channel="RiahTV.us">
-    <title lang="en">Steamboat Bill, Jr.</title>
-    <desc lang="en">It's windy. A house falls on him. He happens to be standing where the window is. Buster Keaton is a riverboat captain's disappointing son, until a cyclone comes through. The falling wall was real, and he stood under it himself. With Buster Keaton, Ernest Torrence, Marion Byron.</desc>
-    <date>1928</date>
+  <programme start="20270101093000 +0000" stop="20270101100653 +0000" channel="RiahTV.us">
+    <title lang="en">Now or Never</title>
+    <desc lang="en">No ticket, so he's on the roof of the train. There's a tunnel coming. Harold Lloyd is minding a little girl who isn't his and hiding from the conductor. He also spends part of the trip underneath the train. With Harold Lloyd, Mildred Davis, Anna Mae Bilson.</desc>
+    <date>1921</date>
     <category lang="en">Comedy</category>
     <category lang="en">Classic Comedy</category>
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270101104200 +0000" stop="20270101110526 +0000" channel="RiahTV.us">
+  <programme start="20270101100653 +0000" stop="20270101103019 +0000" channel="RiahTV.us">
     <title lang="en">The Rink</title>
     <desc lang="en">This waiter works out the bill from the food on your shirt. He's better on skates. Charlie Chaplin is a terrible waiter who spends his breaks at the roller rink. The skating is all him: he had done a skating act on stage before he was in films. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1916</date>
@@ -860,7 +854,16 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101110526 +0000" stop="20270101112414 +0000" channel="RiahTV.us">
+  <programme start="20270101103019 +0000" stop="20270101104200 +0000" channel="RiahTV.us">
+    <title lang="en">Plane Crazy</title>
+    <desc lang="en">Mickey Mouse builds an airplane at home. The engine is a dachshund. Mickey takes Minnie flying, and she does not enjoy it. It was the first Mickey Mouse cartoon made, though Steamboat Willie got to theaters first. With Mickey Mouse, Minnie Mouse.</desc>
+    <date>1928</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20270101104200 +0000" stop="20270101110048 +0000" channel="RiahTV.us">
     <title lang="en">The Fatal Glass of Beer</title>
     <desc lang="en">Every time he opens the door and says it's a bad night out, snow hits him in the face. W.C. Fields sits in a Yukon cabin playing the dulcimer and waiting for his son to come home from prison. The whole short runs on one deadpan gag. With W.C. Fields, Rosemary Theby, George Chandler.</desc>
     <date>1933</date>
@@ -869,7 +872,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101112414 +0000" stop="20270101114534 +0000" channel="RiahTV.us">
+  <programme start="20270101110048 +0000" stop="20270101112208 +0000" channel="RiahTV.us">
     <title lang="en">One A.M.</title>
     <desc lang="en">A man comes home and tries to go to bed. It takes him the whole film. Charlie Chaplin comes in late and loses to the rugs, the stairs and a folding bed. Apart from a taxi driver at the start, he is the only person in it. With Charlie Chaplin.</desc>
     <date>1916</date>
@@ -878,7 +881,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101114534 +0000" stop="20270101120314 +0000" channel="RiahTV.us">
+  <programme start="20270101112208 +0000" stop="20270101113948 +0000" channel="RiahTV.us">
     <title lang="en">Shanghaied</title>
     <desc lang="en">He helps kidnap a crew for a ship. Then somebody kidnaps him for it too. Charlie Chaplin wakes up at sea, where he has to serve dinner in a storm. The owner is planning to blow up the ship for the insurance money. With Charlie Chaplin, Edna Purviance, Wesley Ruggles.</desc>
     <date>1915</date>
@@ -887,7 +890,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101120314 +0000" stop="20270101122613 +0000" channel="RiahTV.us">
+  <programme start="20270101113948 +0000" stop="20270101120247 +0000" channel="RiahTV.us">
     <title lang="en">The Champion</title>
     <desc lang="en">The other boxer is twice his size. His dog has noticed, and is getting in the ring. Charlie Chaplin and his bulldog wander into a boxing camp, and a horseshoe in his glove gets him a title fight. He boxed on film again sixteen years later, in City Lights. With Charlie Chaplin, Edna Purviance, Bud Jamison.</desc>
     <date>1915</date>
@@ -896,7 +899,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101122613 +0000" stop="20270101125045 +0000" channel="RiahTV.us">
+  <programme start="20270101120247 +0000" stop="20270101122719 +0000" channel="RiahTV.us">
     <title lang="en">The Count</title>
     <desc lang="en">Two men at this party are pretending to be the count. The real count is on his way. Charlie Chaplin is visiting the cook when he finds the man who fired him upstairs, posing as a count. So he joins in. Watch what he does with the watermelon. With Charlie Chaplin, Eric Campbell, Edna Purviance.</desc>
     <date>1916</date>
@@ -905,9 +908,27 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270101125045 +0000" stop="20270101130000 +0000" channel="RiahTV.us">
-    <title lang="en">Plane Crazy</title>
-    <desc lang="en">Mickey Mouse builds an airplane at home. The engine is a dachshund. Mickey takes Minnie flying, and she does not enjoy it. It was the first Mickey Mouse cartoon made, though Steamboat Willie got to theaters first. With Mickey Mouse, Minnie Mouse.</desc>
+  <programme start="20270101122719 +0000" stop="20270101124510 +0000" channel="RiahTV.us">
+    <title lang="en">Neighbors</title>
+    <desc lang="en">Her father said no. So he's at her window, standing on a man who's standing on a man. Buster Keaton and Virginia Fox are in love across a backyard fence, and their families are not. The men he stands on are real acrobats, the Flying Escalantes. With Buster Keaton, Virginia Fox, Joe Roberts.</desc>
+    <date>1920</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20270101124510 +0000" stop="20270101125221 +0000" channel="RiahTV.us">
+    <title lang="en">Great Guns!</title>
+    <desc lang="en">A cannonball hits the rabbit. The nurse pours him into a cocktail shaker and shakes. Oswald the Lucky Rabbit joins the army and is up against a mouse pilot and a very large bear. This is Walt Disney in 1927, the year before Mickey. With Oswald the Lucky Rabbit.</desc>
+    <date>1927</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20270101125221 +0000" stop="20270101130000 +0000" channel="RiahTV.us">
+    <title lang="en">Steamboat Willie</title>
+    <desc lang="en">A goat eats the sheet music. That's fine. Now they can play the goat. Mickey Mouse turns the animals on a riverboat into a band. It was the first Mickey cartoon in theaters, and one of the first cartoons where the sound matched the picture. With Mickey Mouse, Minnie Mouse, Pete.</desc>
     <date>1928</date>
     <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
@@ -1254,14 +1275,18 @@
     <title lang="en">We'll be right back</title>
     <desc lang="en">The Riah TV standby card, while the next film is being readied for the stream.</desc>
   </programme>
-  <programme start="20270102073000 +0000" stop="20270102090030 +0000" channel="RiahTV.us">
-    <title lang="en">Topper Returns</title>
-    <desc lang="en">A friendly ghost asks a nervous millionaire to solve her murder in a trapdoor mansion. Joan Blondell drops into Roland Young's life as a wisecracking spirit while Eddie Anderson dodges sliding panels and a seal in the cellar. With Joan Blondell, Roland Young, Carole Landis, Billie Burke, Eddie Anderson.</desc>
-    <date>1941</date>
+  <programme start="20270102073000 +0000" stop="20270102084251 +0000" channel="RiahTV.us">
+    <title lang="en">The Little Shop of Horrors</title>
+    <desc lang="en">A clumsy florist raises a talking houseplant that grows huge and keeps asking for lunch. Jonathan Haze tries to save Skid Row's worst flower shop in Roger Corman's deadpan comedy, shot in two days. Look for a young Jack Nicholson in the dentist chair. With Jonathan Haze, Jackie Joseph, Mel Welles, Dick Miller, Jack Nicholson.</desc>
+    <date>1960</date>
     <category lang="en">Comedy</category>
     <category lang="en">Horror Comedy</category>
     <category lang="en">Late Night</category>
     <category lang="en">Movie</category>
+  </programme>
+  <programme start="20270102084251 +0000" stop="20270102090030 +0000" channel="RiahTV.us">
+    <title lang="en">We'll be right back</title>
+    <desc lang="en">The Riah TV standby card, while the next film is being readied for the stream. Short films: It's Always Late Night Somewhere: Dec 9, The Skeleton Dance, Up All Night Shopping.</desc>
   </programme>
   <programme start="20270102090030 +0000" stop="20270102090844 +0000" channel="RiahTV.us">
     <title lang="en">A Corny Concerto</title>
@@ -1650,7 +1675,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270103060000 +0000" stop="20270103080401 +0000" channel="RiahTV.us">
+  <programme start="20270103060000 +0000" stop="20270103080522 +0000" channel="RiahTV.us">
     <title lang="en">Meet John Doe</title>
     <desc lang="en">A fired reporter invents a man threatening to jump off City Hall. Now she needs one. Barbara Stanwyck hires drifter Gary Cooper to play the fake everyman from her newspaper column, and half the country starts a club around him. Frank Capra directed it. With Gary Cooper, Barbara Stanwyck, Edward Arnold, Walter Brennan.</desc>
     <date>1941</date>
@@ -1659,7 +1684,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270103080401 +0000" stop="20270103082845 +0000" channel="RiahTV.us">
+  <programme start="20270103080522 +0000" stop="20270103083006 +0000" channel="RiahTV.us">
     <title lang="en">The Fireman</title>
     <desc lang="en">A man's house is on fire. The fire department is in the middle of a game of checkers. Charlie Chaplin is the worst fireman at the station. Some of it was filmed backwards on purpose, so the horses gallop in reverse. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1916</date>
@@ -1668,7 +1693,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270103082845 +0000" stop="20270103090030 +0000" channel="RiahTV.us">
+  <programme start="20270103083006 +0000" stop="20270103090030 +0000" channel="RiahTV.us">
     <title lang="en">The Adventurer</title>
     <desc lang="en">An escaped convict is at a party. His photo's in the paper, so he draws a beard on it. Charlie Chaplin breaks out of prison, saves a rich family from drowning and is taken home as their guest. It was the last of twelve short comedies he made in about a year and a half. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1917</date>
@@ -1713,7 +1738,7 @@
     <category lang="en">Classic Cartoons</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270103093000 +0000" stop="20270103105844 +0000" channel="RiahTV.us">
+  <programme start="20270103093000 +0000" stop="20270103110005 +0000" channel="RiahTV.us">
     <title lang="en">My Favorite Brunette</title>
     <desc lang="en">A baby photographer watches the office next door and gets hired as a private eye. Bob Hope steps into a real murder and kidnapping case with Dorothy Lamour, Peter Lorre and Lon Chaney Jr. Look for surprise walk-ons by Bing Crosby and Alan Ladd. With Bob Hope, Dorothy Lamour, Peter Lorre, Lon Chaney Jr.</desc>
     <date>1947</date>
@@ -1722,7 +1747,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270103105844 +0000" stop="20270103112003 +0000" channel="RiahTV.us">
+  <programme start="20270103110005 +0000" stop="20270103112124 +0000" channel="RiahTV.us">
     <title lang="en">Brats</title>
     <desc lang="en">Laurel and Hardy are home with the kids, who are also Laurel and Hardy. Stan Laurel and Oliver Hardy play two fathers and their own small sons. The boys' scenes were filmed on giant furniture. With Stan Laurel, Oliver Hardy.</desc>
     <date>1930</date>
@@ -1731,7 +1756,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270103112003 +0000" stop="20270103114250 +0000" channel="RiahTV.us">
+  <programme start="20270103112124 +0000" stop="20270103114411 +0000" channel="RiahTV.us">
     <title lang="en">Pay Day</title>
     <desc lang="en">He gets home at five in the morning, just in time to pretend he's getting up. Charlie Chaplin works on a building site, hides some of his pay from his wife and stays out all night. It was his last two-reel comedy, the twenty-minute kind that made him famous. With Charlie Chaplin, Phyllis Allen, Mack Swain.</desc>
     <date>1922</date>
@@ -1740,7 +1765,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270103114250 +0000" stop="20270103120228 +0000" channel="RiahTV.us">
+  <programme start="20270103114411 +0000" stop="20270103120349 +0000" channel="RiahTV.us">
     <title lang="en">Hog Wild</title>
     <desc lang="en">Mrs. Hardy wants Japan on the radio. Step one is the antenna. Step two is the pond. Oliver Hardy goes up on the roof, and Stan Laurel has come over to help. It ends with a ladder standing up in a moving car. With Stan Laurel, Oliver Hardy, Fay Holderness.</desc>
     <date>1930</date>
@@ -1749,7 +1774,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270103120228 +0000" stop="20270103122554 +0000" channel="RiahTV.us">
+  <programme start="20270103120349 +0000" stop="20270103122715 +0000" channel="RiahTV.us">
     <title lang="en">The Rink</title>
     <desc lang="en">This waiter works out the bill from the food on your shirt. He's better on skates. Charlie Chaplin is a terrible waiter who spends his breaks at the roller rink. The skating is all him: he had done a skating act on stage before he was in films. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1916</date>
@@ -1758,7 +1783,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270103122554 +0000" stop="20270103124821 +0000" channel="RiahTV.us">
+  <programme start="20270103122715 +0000" stop="20270103124942 +0000" channel="RiahTV.us">
     <title lang="en">My Wife's Relations</title>
     <desc lang="en">He goes to court about a broken window and comes out married. She has four brothers. A judge who only speaks Polish marries Buster Keaton to a stranger by mistake. Her family treats him badly until they decide he must be rich. With Buster Keaton, Kate Price, Joe Roberts.</desc>
     <date>1922</date>
@@ -1767,7 +1792,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270103124821 +0000" stop="20270103130000 +0000" channel="RiahTV.us">
+  <programme start="20270103124942 +0000" stop="20270103130000 +0000" channel="RiahTV.us">
     <title lang="en">Riah TV</title>
     <desc lang="en">Short films: Colonel Bleep: The Ingenious Invention, Colonel Bleep: Scratch and His Feathered Friend.</desc>
     <category lang="en">Comedy</category>
@@ -2082,7 +2107,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104060000 +0000" stop="20270104064436 +0000" channel="RiahTV.us">
+  <programme start="20270104060000 +0000" stop="20270104064557 +0000" channel="RiahTV.us">
     <title lang="en">Sherlock Jr.</title>
     <desc lang="en">He walks into a movie and sits down on a bench. The movie cuts to a street. No bench. Buster Keaton runs the projector in a small town and dreams he is a great detective. He broke his neck doing one of the stunts and only found out years later. With Buster Keaton, Kathryn McGuire, Ward Crane.</desc>
     <date>1924</date>
@@ -2091,7 +2116,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270104064436 +0000" stop="20270104070816 +0000" channel="RiahTV.us">
+  <programme start="20270104064557 +0000" stop="20270104070937 +0000" channel="RiahTV.us">
     <title lang="en">The Adventurer</title>
     <desc lang="en">An escaped convict is at a party. His photo's in the paper, so he draws a beard on it. Charlie Chaplin breaks out of prison, saves a rich family from drowning and is taken home as their guest. It was the last of twelve short comedies he made in about a year and a half. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1917</date>
@@ -2100,7 +2125,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104070816 +0000" stop="20270104072935 +0000" channel="RiahTV.us">
+  <programme start="20270104070937 +0000" stop="20270104073056 +0000" channel="RiahTV.us">
     <title lang="en">Brats</title>
     <desc lang="en">Laurel and Hardy are home with the kids, who are also Laurel and Hardy. Stan Laurel and Oliver Hardy play two fathers and their own small sons. The boys' scenes were filmed on giant furniture. With Stan Laurel, Oliver Hardy.</desc>
     <date>1930</date>
@@ -2109,7 +2134,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104072935 +0000" stop="20270104075252 +0000" channel="RiahTV.us">
+  <programme start="20270104073056 +0000" stop="20270104075413 +0000" channel="RiahTV.us">
     <title lang="en">Pay Day</title>
     <desc lang="en">He gets home at five in the morning, just in time to pretend he's getting up. Charlie Chaplin works on a building site, hides some of his pay from his wife and stays out all night. It was his last two-reel comedy, the twenty-minute kind that made him famous. With Charlie Chaplin, Phyllis Allen, Mack Swain.</desc>
     <date>1922</date>
@@ -2118,7 +2143,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104075252 +0000" stop="20270104081342 +0000" channel="RiahTV.us">
+  <programme start="20270104075413 +0000" stop="20270104081503 +0000" channel="RiahTV.us">
     <title lang="en">One A.M.</title>
     <desc lang="en">A man comes home and tries to go to bed. It takes him the whole film. Charlie Chaplin comes in late and loses to the rugs, the stairs and a folding bed. Apart from a taxi driver at the start, he is the only person in it. With Charlie Chaplin.</desc>
     <date>1916</date>
@@ -2127,7 +2152,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104081342 +0000" stop="20270104083925 +0000" channel="RiahTV.us">
+  <programme start="20270104081503 +0000" stop="20270104084046 +0000" channel="RiahTV.us">
     <title lang="en">High and Dizzy</title>
     <desc lang="en">She sleepwalks onto a ledge. He goes out to get her. She goes in and shuts the window. Harold Lloyd is a new doctor, and she is his only patient. It is one of his first comedies set high up on the outside of a building. With Harold Lloyd, Mildred Davis, Roy Brooks.</desc>
     <date>1920</date>
@@ -2136,13 +2161,13 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104083925 +0000" stop="20270104084927 +0000" channel="RiahTV.us">
+  <programme start="20270104084046 +0000" stop="20270104085048 +0000" channel="RiahTV.us">
     <title lang="en">Riah TV</title>
     <desc lang="en">Short films: Trolley Troubles, Colonel Bleep: Arrival on Earth.</desc>
     <category lang="en">Comedy</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104084927 +0000" stop="20270104090030 +0000" channel="RiahTV.us">
+  <programme start="20270104085048 +0000" stop="20270104090030 +0000" channel="RiahTV.us">
     <title lang="en">Plane Crazy</title>
     <desc lang="en">Mickey Mouse builds an airplane at home. The engine is a dachshund. Mickey takes Minnie flying, and she does not enjoy it. It was the first Mickey Mouse cartoon made, though Steamboat Willie got to theaters first. With Mickey Mouse, Minnie Mouse.</desc>
     <date>1928</date>
@@ -2187,7 +2212,7 @@
     <category lang="en">Classic Cartoons</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104093000 +0000" stop="20270104104520 +0000" channel="RiahTV.us">
+  <programme start="20270104093000 +0000" stop="20270104104641 +0000" channel="RiahTV.us">
     <title lang="en">Our Hospitality</title>
     <desc lang="en">This family wants to shoot him, but never while he's a guest. He's decided to stay over. Buster Keaton goes home to claim his inheritance and walks into an old family feud. He nearly drowned filming the river scenes. With Buster Keaton, Natalie Talmadge, Joe Roberts.</desc>
     <date>1923</date>
@@ -2196,7 +2221,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270104104520 +0000" stop="20270104110458 +0000" channel="RiahTV.us">
+  <programme start="20270104104641 +0000" stop="20270104110619 +0000" channel="RiahTV.us">
     <title lang="en">Hog Wild</title>
     <desc lang="en">Mrs. Hardy wants Japan on the radio. Step one is the antenna. Step two is the pond. Oliver Hardy goes up on the roof, and Stan Laurel has come over to help. It ends with a ladder standing up in a moving car. With Stan Laurel, Oliver Hardy, Fay Holderness.</desc>
     <date>1930</date>
@@ -2205,7 +2230,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104110458 +0000" stop="20270104112824 +0000" channel="RiahTV.us">
+  <programme start="20270104110619 +0000" stop="20270104112945 +0000" channel="RiahTV.us">
     <title lang="en">The Rink</title>
     <desc lang="en">This waiter works out the bill from the food on your shirt. He's better on skates. Charlie Chaplin is a terrible waiter who spends his breaks at the roller rink. The skating is all him: he had done a skating act on stage before he was in films. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1916</date>
@@ -2214,7 +2239,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104112824 +0000" stop="20270104114637 +0000" channel="RiahTV.us">
+  <programme start="20270104112945 +0000" stop="20270104114758 +0000" channel="RiahTV.us">
     <title lang="en">The Scarecrow</title>
     <desc lang="en">In this house the record player is the stove, and the salt comes down on a string. Buster Keaton and his very large roommate both want to marry the farmer's daughter. Watch for Luke the dog, who chases him around the top of a wall. With Buster Keaton, Joe Roberts, Sybil Seely.</desc>
     <date>1920</date>
@@ -2223,7 +2248,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104114637 +0000" stop="20270104121215 +0000" channel="RiahTV.us">
+  <programme start="20270104114758 +0000" stop="20270104121336 +0000" channel="RiahTV.us">
     <title lang="en">Life with Elizabeth: The Missing Den &amp; the Picnic</title>
     <desc lang="en">While he does a crossword puzzle, she moves the entire den into another room. Betty White rearranges the house behind Del Moore's back, then a bicycle picnic runs out of bread, luck and open grass before they meet a nosy neighbor. With Betty White, Del Moore, Jack Narz.</desc>
     <date>1953</date>
@@ -2232,7 +2257,7 @@
     <category lang="en">Sitcom</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104121215 +0000" stop="20270104123043 +0000" channel="RiahTV.us">
+  <programme start="20270104121336 +0000" stop="20270104123204 +0000" channel="RiahTV.us">
     <title lang="en">Day Dreams</title>
     <desc lang="en">He writes home that he's cleaning up on Wall Street. He's the street sweeper. Buster Keaton goes to the city to earn enough to marry his girl, and writes to her about each new job. It is best known for the scene where he runs inside a ferry's paddle wheel. With Buster Keaton, Renée Adorée.</desc>
     <date>1922</date>
@@ -2241,22 +2266,13 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270104123043 +0000" stop="20270104125155 +0000" channel="RiahTV.us">
+  <programme start="20270104123204 +0000" stop="20270104130000 +0000" channel="RiahTV.us">
     <title lang="en">The Second Hundred Years</title>
     <desc lang="en">Two escaped prisoners are dressed as painters. A cop is watching, so they have to paint. Laurel and Hardy break out of prison and end up as guests of honor at the governor's dinner. Their hair is that short because they shaved their heads for it. With Stan Laurel, Oliver Hardy.</desc>
     <date>1927</date>
     <category lang="en">Comedy</category>
     <category lang="en">Classic Comedy</category>
     <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20270104125155 +0000" stop="20270104130000 +0000" channel="RiahTV.us">
-    <title lang="en">Great Guns!</title>
-    <desc lang="en">A cannonball hits the rabbit. The nurse pours him into a cocktail shaker and shakes. Oswald the Lucky Rabbit joins the army and is up against a mouse pilot and a very large bear. This is Walt Disney in 1927, the year before Mickey. With Oswald the Lucky Rabbit.</desc>
-    <date>1927</date>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Cartoons</category>
     <category lang="en">Short</category>
   </programme>
   <programme start="20270104130000 +0000" stop="20270104132545 +0000" channel="RiahTV.us">
@@ -2590,7 +2606,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270105060000 +0000" stop="20270105073911 +0000" channel="RiahTV.us">
+  <programme start="20270105060000 +0000" stop="20270105074032 +0000" channel="RiahTV.us">
     <title lang="en">Animal Crackers</title>
     <desc lang="en">The guest of honor says he can't stay. He stays. Another guest is taking the silverware. The Marx Brothers are loose at a rich lady's house party when a famous painting goes missing. It was their second film, taken from their own Broadway show. With Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont.</desc>
     <date>1930</date>
@@ -2599,7 +2615,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270105073911 +0000" stop="20270105080023 +0000" channel="RiahTV.us">
+  <programme start="20270105074032 +0000" stop="20270105080144 +0000" channel="RiahTV.us">
     <title lang="en">The Second Hundred Years</title>
     <desc lang="en">Two escaped prisoners are dressed as painters. A cop is watching, so they have to paint. Laurel and Hardy break out of prison and end up as guests of honor at the governor's dinner. Their hair is that short because they shaved their heads for it. With Stan Laurel, Oliver Hardy.</desc>
     <date>1927</date>
@@ -2608,7 +2624,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270105080023 +0000" stop="20270105082601 +0000" channel="RiahTV.us">
+  <programme start="20270105080144 +0000" stop="20270105082722 +0000" channel="RiahTV.us">
     <title lang="en">Life with Elizabeth: The Missing Den &amp; the Picnic</title>
     <desc lang="en">While he does a crossword puzzle, she moves the entire den into another room. Betty White rearranges the house behind Del Moore's back, then a bicycle picnic runs out of bread, luck and open grass before they meet a nosy neighbor. With Betty White, Del Moore, Jack Narz.</desc>
     <date>1953</date>
@@ -2617,7 +2633,7 @@
     <category lang="en">Sitcom</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270105082601 +0000" stop="20270105084449 +0000" channel="RiahTV.us">
+  <programme start="20270105082722 +0000" stop="20270105084610 +0000" channel="RiahTV.us">
     <title lang="en">The Fatal Glass of Beer</title>
     <desc lang="en">Every time he opens the door and says it's a bad night out, snow hits him in the face. W.C. Fields sits in a Yukon cabin playing the dulcimer and waiting for his son to come home from prison. The whole short runs on one deadpan gag. With W.C. Fields, Rosemary Theby, George Chandler.</desc>
     <date>1933</date>
@@ -2626,7 +2642,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270105084449 +0000" stop="20270105090030 +0000" channel="RiahTV.us">
+  <programme start="20270105084610 +0000" stop="20270105090030 +0000" channel="RiahTV.us">
     <title lang="en">A Corny Concerto</title>
     <desc lang="en">A tuxedoed host introduces two grand waltzes. Both cartoons immediately fall apart. Bob Clampett spoofs concert-hall animation in two short segments set to Johann Strauss waltzes, with a hunting trip and a very small black duck. With Mel Blanc, Arthur Q. Bryan, Bea Benaderet.</desc>
     <date>1943</date>
@@ -3077,7 +3093,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270106060000 +0000" stop="20270106072711 +0000" channel="RiahTV.us">
+  <programme start="20270106060000 +0000" stop="20270106072832 +0000" channel="RiahTV.us">
     <title lang="en">Speedy</title>
     <desc lang="en">Babe Ruth gets into his taxi. A minute later, Babe Ruth would like to get out. Harold Lloyd can't keep a job, but he can try to save New York's last horse-drawn streetcar. Babe Ruth plays himself. It was Lloyd's last silent film. With Harold Lloyd, Ann Christy, Babe Ruth.</desc>
     <date>1928</date>
@@ -3086,7 +3102,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270106072711 +0000" stop="20270106074539 +0000" channel="RiahTV.us">
+  <programme start="20270106072832 +0000" stop="20270106074700 +0000" channel="RiahTV.us">
     <title lang="en">Day Dreams</title>
     <desc lang="en">He writes home that he's cleaning up on Wall Street. He's the street sweeper. Buster Keaton goes to the city to earn enough to marry his girl, and writes to her about each new job. It is best known for the scene where he runs inside a ferry's paddle wheel. With Buster Keaton, Renée Adorée.</desc>
     <date>1922</date>
@@ -3095,7 +3111,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270106074539 +0000" stop="20270106080629 +0000" channel="RiahTV.us">
+  <programme start="20270106074700 +0000" stop="20270106080750 +0000" channel="RiahTV.us">
     <title lang="en">One A.M.</title>
     <desc lang="en">A man comes home and tries to go to bed. It takes him the whole film. Charlie Chaplin comes in late and loses to the rugs, the stairs and a folding bed. Apart from a taxi driver at the start, he is the only person in it. With Charlie Chaplin.</desc>
     <date>1916</date>
@@ -3104,7 +3120,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270106080629 +0000" stop="20270106082720 +0000" channel="RiahTV.us">
+  <programme start="20270106080750 +0000" stop="20270106082841 +0000" channel="RiahTV.us">
     <title lang="en">The Golf Specialist</title>
     <desc lang="en">He claims to be a golf pro. He spends twenty minutes never hitting the ball. W.C. Fields tries to give a lesson while a hotel detective looks for him and a caddy keeps opening a loud paper bag. It was his first talking comedy. With W.C. Fields, Shirley Grey, John Dunsmure.</desc>
     <date>1930</date>
@@ -3113,7 +3129,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270106082720 +0000" stop="20270106084635 +0000" channel="RiahTV.us">
+  <programme start="20270106082841 +0000" stop="20270106084756 +0000" channel="RiahTV.us">
     <title lang="en">Easy Street</title>
     <desc lang="en">The police keep losing to one street, so they send the new guy. Alone. Charlie Chaplin joins the police and is given the roughest street in town, which belongs to one enormous bully. The street may be based on one from Chaplin's London childhood. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1917</date>
@@ -3122,7 +3138,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270106084635 +0000" stop="20270106090030 +0000" channel="RiahTV.us">
+  <programme start="20270106084756 +0000" stop="20270106090030 +0000" channel="RiahTV.us">
     <title lang="en">Great Guns!</title>
     <desc lang="en">A cannonball hits the rabbit. The nurse pours him into a cocktail shaker and shakes. Oswald the Lucky Rabbit joins the army and is up against a mouse pilot and a very large bear. This is Walt Disney in 1927, the year before Mickey. With Oswald the Lucky Rabbit.</desc>
     <date>1927</date>
@@ -3640,7 +3656,7 @@
     <category lang="en">Classic Cartoons</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270107093000 +0000" stop="20270107103950 +0000" channel="RiahTV.us">
+  <programme start="20270107093000 +0000" stop="20270107104111 +0000" channel="RiahTV.us">
     <title lang="en">The Cameraman</title>
     <desc lang="en">He buys a movie camera to impress a girl. A monkey turns out to be better at it. Buster Keaton tries to become a newsreel cameraman to be near a woman in the office. It was his first film for MGM, and he later called moving there the worst mistake of his career. With Buster Keaton, Marceline Day.</desc>
     <date>1928</date>
@@ -3649,7 +3665,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Movie</category>
   </programme>
-  <programme start="20270107103950 +0000" stop="20270107110131 +0000" channel="RiahTV.us">
+  <programme start="20270107104111 +0000" stop="20270107110252 +0000" channel="RiahTV.us">
     <title lang="en">The Golf Specialist</title>
     <desc lang="en">He claims to be a golf pro. He spends twenty minutes never hitting the ball. W.C. Fields tries to give a lesson while a hotel detective looks for him and a caddy keeps opening a loud paper bag. It was his first talking comedy. With W.C. Fields, Shirley Grey, John Dunsmure.</desc>
     <date>1930</date>
@@ -3658,7 +3674,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270107110131 +0000" stop="20270107112332 +0000" channel="RiahTV.us">
+  <programme start="20270107110252 +0000" stop="20270107112453 +0000" channel="RiahTV.us">
     <title lang="en">The Garage</title>
     <desc lang="en">This garage is also the fire station. It's also on fire. Roscoe Arbuckle and Buster Keaton fix cars and put out fires, not always in that order. It was the last short film they made as a team. With Roscoe Arbuckle, Buster Keaton, Molly Malone.</desc>
     <date>1920</date>
@@ -3667,7 +3683,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270107112332 +0000" stop="20270107114653 +0000" channel="RiahTV.us">
+  <programme start="20270107112453 +0000" stop="20270107114814 +0000" channel="RiahTV.us">
     <title lang="en">The Cure</title>
     <desc lang="en">A man brings a trunk of liquor to a health spa. It ends up in the water everyone drinks. Charlie Chaplin checks into a spa that is supposed to stop him drinking. It was made in 1917, while America was arguing about banning alcohol. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1917</date>
@@ -3676,7 +3692,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270107114653 +0000" stop="20270107120831 +0000" channel="RiahTV.us">
+  <programme start="20270107114814 +0000" stop="20270107120952 +0000" channel="RiahTV.us">
     <title lang="en">The Dentist</title>
     <desc lang="en">He leaves a golf game to pull teeth. The first patient has a beard he loses his tools in. W.C. Fields runs the worst dental office in town while his daughter tries to elope with the iceman. Mack Sennett produced it. With W.C. Fields, Marjorie Kane, Babe Kane, Arnold Gray.</desc>
     <date>1932</date>
@@ -3685,7 +3701,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270107120831 +0000" stop="20270107122353 +0000" channel="RiahTV.us">
+  <programme start="20270107120952 +0000" stop="20270107122514 +0000" channel="RiahTV.us">
     <title lang="en">The Bank</title>
     <desc lang="en">Every morning he opens the giant steel vault. It's where he keeps his mop. Charlie Chaplin is a bank janitor who leaves flowers for the secretary. She thinks they are from the cashier, who is also named Charles. With Charlie Chaplin, Edna Purviance.</desc>
     <date>1915</date>
@@ -3694,7 +3710,7 @@
     <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270107122353 +0000" stop="20270107124931 +0000" channel="RiahTV.us">
+  <programme start="20270107122514 +0000" stop="20270107125052 +0000" channel="RiahTV.us">
     <title lang="en">Life with Elizabeth: The Missing Den &amp; the Picnic</title>
     <desc lang="en">While he does a crossword puzzle, she moves the entire den into another room. Betty White rearranges the house behind Del Moore's back, then a bicycle picnic runs out of bread, luck and open grass before they meet a nosy neighbor. With Betty White, Del Moore, Jack Narz.</desc>
     <date>1953</date>
@@ -3703,7 +3719,7 @@
     <category lang="en">Sitcom</category>
     <category lang="en">Short</category>
   </programme>
-  <programme start="20270107124931 +0000" stop="20270107130000 +0000" channel="RiahTV.us">
+  <programme start="20270107125052 +0000" stop="20270107130000 +0000" channel="RiahTV.us">
     <title lang="en">Felix the Cat in Astronomeous</title>
     <desc lang="en">A cat shoots an arrow at Mars. It gives a man on Saturn a flat tire. Felix the Cat has promised a crowd of cats that they can all live on Mars, so he climbs up to check. He was a cartoon star years before Mickey Mouse. With Felix the Cat.</desc>
     <date>1928</date>

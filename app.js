@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.24';
-const RELEASED = '2026-12-30'; // v0.7.24: Stage LNS Dec 9 horizontal (lns-ep-1209) for 1-week late/overnight run (2026-12-30 to 2027-01-06)
+const VERSION = '0.7.25';
+const RELEASED = '2026-12-30'; // v0.7.25: Put LNS Dec 9 horizontal (lns-ep-1209) live on late/overnight for 1 week (2026-12-30 to 2027-01-06)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
