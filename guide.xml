@@ -5,49 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20261230093037 +0000" stop="20261230093921 +0000" channel="RiahTV.us">
-    <title lang="en">The Electric House</title>
-    <desc lang="en">He got the wrong diploma, so he's an electrician now, and the stairs are moving. A rich man hires Buster Keaton to fill his house with gadgets, and the real electrician comes back to rewire them. Keaton broke his ankle on the stairs on the first try and had to start over. With Buster Keaton, Virginia Fox, Joe Roberts.</desc>
-    <date>1922</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230093921 +0000" stop="20261230100300 +0000" channel="RiahTV.us">
-    <title lang="en">The High Sign</title>
-    <desc lang="en">He's hired to protect a man and to kill the same man. He takes both jobs. Buster Keaton bluffs his way into a job at a shooting gallery run by a gang. It was the first short he made on his own, and he kept it on the shelf for a year. With Buster Keaton, Bartine Burkett.</desc>
-    <date>1921</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230100300 +0000" stop="20261230100959 +0000" channel="RiahTV.us">
-    <title lang="en">Felix the Cat in Astronomeous</title>
-    <desc lang="en">A cat shoots an arrow at Mars. It gives a man on Saturn a flat tire. Felix the Cat has promised a crowd of cats that they can all live on Mars, so he climbs up to check. He was a cartoon star years before Mickey Mouse. With Felix the Cat.</desc>
-    <date>1928</date>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Cartoons</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230100959 +0000" stop="20261230101619 +0000" channel="RiahTV.us">
-    <title lang="en">Plane Crazy</title>
-    <desc lang="en">Mickey Mouse builds an airplane at home. The engine is a dachshund. Mickey takes Minnie flying, and she does not enjoy it. It was the first Mickey Mouse cartoon made, though Steamboat Willie got to theaters first. With Mickey Mouse, Minnie Mouse.</desc>
-    <date>1928</date>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Cartoons</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230101619 +0000" stop="20261230103000 +0000" channel="RiahTV.us">
-    <title lang="en">Riah TV</title>
-    <desc lang="en">Short films: Colonel Bleep: Scratch and His Feathered Friend, Trolley Troubles, Caminandes: Gran Dillama.</desc>
-    <category lang="en">Comedy</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230103000 +0000" stop="20261230120435 +0000" channel="RiahTV.us">
+  <programme start="20261230114400 +0000" stop="20261230120435 +0000" channel="RiahTV.us">
     <title lang="en">The Cocoanuts</title>
     <desc lang="en">Two men check into a hotel with an empty suitcase and plan to leave with a full one. Groucho Marx runs a Florida hotel with hardly any paying guests and at least two thieves. It was the Marx Brothers' first feature film, shot by day while they were on Broadway at night. With Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont.</desc>
     <date>1929</date>
