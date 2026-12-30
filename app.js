@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.20';
-const RELEASED = '2026-12-30'; // v0.7.20: Most silent films on TV now have Michael’s music
+const VERSION = '0.7.21';
+const RELEASED = '2026-12-30'; // v0.7.21: All 60 silent films live on Michael Harris’s music by default, replacing all ragtime
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

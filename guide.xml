@@ -5,16 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20261230114400 +0000" stop="20261230120435 +0000" channel="RiahTV.us">
-    <title lang="en">The Cocoanuts</title>
-    <desc lang="en">Two men check into a hotel with an empty suitcase and plan to leave with a full one. Groucho Marx runs a Florida hotel with hardly any paying guests and at least two thieves. It was the Marx Brothers' first feature film, shot by day while they were on Broadway at night. With Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont.</desc>
-    <date>1929</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261230120435 +0000" stop="20261230123143 +0000" channel="RiahTV.us">
+  <programme start="20261230121801 +0000" stop="20261230123143 +0000" channel="RiahTV.us">
     <title lang="en">The Boat</title>
     <desc lang="en">The boat he built in the basement is bigger than the door. He takes it out anyway. Buster Keaton takes his wife and two small boys to sea in a homemade boat called the Damfino. When the Coast Guard asks who is calling, the name does not help. With Buster Keaton, Sybil Seely.</desc>
     <date>1921</date>
