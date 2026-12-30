@@ -4539,6 +4539,50 @@
    "line": "Somewhere in years of phone videos, a man falls off a mechanical bull.",
    "about": "A commercial for Riah B-Roll, an app that finds the shot you know you filmed. Made by Riah Studio.",
    "with": "a man, a bull, a cat and a submarine"
+  },
+  {
+   "id": "lns-ep-1209",
+   "title": "It's Always Late Night Somewhere: Dec 9",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "short",
+   "seconds": 81,
+   "pools": [],
+   "dropIn": {
+    "blocks": [
+     "late",
+     "overnight"
+    ],
+    "perDay": [
+     1,
+     2
+    ],
+    "between": true
+   },
+   "silent": false,
+   "funny": null,
+   "sources": [
+    {
+     "url": "https://riahstudio.github.io/riah-tv/clips/lns-ep-1209.mp4",
+     "type": "video/mp4",
+     "height": 1080
+    }
+   ],
+   "page": "https://riahstudio.github.io/riah-tv/clips/lns-ep-1209.mp4",
+   "credit": "It's Always Late Night Somewhere by Riah Studio",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://riahstudio.github.io/riah-tv/clips/lns-ep-1209.mp4"
+   },
+   "tier": "drop-in",
+   "weight": 1,
+   "airFrom": "2026-12-30",
+   "airUntil": "2027-01-06",
+   "shelved": true,
+   "waiting": true,
+   "line": "A stolen gas station dinosaur and a moon flag dispute, read deadpan at the desk.",
+   "about": "u/nit and Augustus cover the Washington dinosaur heist and who counts as indigenous to space. Made by Riah Studio.",
+   "with": "u/nit and Augustus"
   }
  ],
  "specials": [
