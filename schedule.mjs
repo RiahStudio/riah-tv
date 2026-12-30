@@ -564,9 +564,9 @@ export function musicAt(lib, item, epoch) {
     const cues = own.split(';').map((c) => c.split(' ').map(Number));
     let n = 0;
     while (n + 1 < cues.length && cues[n + 1][0] <= t) n++;
-    const [at, song, from, , level] = cues[n];
+    const [at, song, from, rate, level] = cues[n];
     const track = lib.music.find((m) => m.id === lib.score.tunes[song]);
-    if (track) return { track, offset: from + t - at, level };
+    if (track) return { track, offset: from + (t - at) * rate, level };
   }
   const late = item.block === 'late' || item.block === 'overnight';
   // No spooky music, late night included (Captain, 2026-11-29: "horror type stuff we need to remove all of that").

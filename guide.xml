@@ -5,25 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20261230153005 +0000" stop="20261230155048 +0000" channel="RiahTV.us">
-    <title lang="en">The Floorwalker</title>
-    <desc lang="en">The manager chases him down an escalator. It only goes up. A department store manager and his assistant are emptying the safe, and the assistant looks exactly like Charlie Chaplin. It is known as the first film to use an escalator for laughs. With Charlie Chaplin, Eric Campbell, Lloyd Bacon.</desc>
-    <date>1916</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230155048 +0000" stop="20261230161156 +0000" channel="RiahTV.us">
-    <title lang="en">The Electric House</title>
-    <desc lang="en">He got the wrong diploma, so he's an electrician now, and the stairs are moving. A rich man hires Buster Keaton to fill his house with gadgets, and the real electrician comes back to rewire them. Keaton broke his ankle on the stairs on the first try and had to start over. With Buster Keaton, Virginia Fox, Joe Roberts.</desc>
-    <date>1922</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230161156 +0000" stop="20261230163741 +0000" channel="RiahTV.us">
+  <programme start="20261230162131 +0000" stop="20261230163741 +0000" channel="RiahTV.us">
     <title lang="en">Life with Elizabeth: Candid Camera &amp; the Dentist</title>
     <desc lang="en">He comes home numb from the dentist while her eyes are blurred from the eye doctor. Del Moore crawls under a glass table for art photography, rushes to work in a wet shirt, and greets a neighbor when neither spouse can see or feel their face. With Betty White, Del Moore, Jack Narz.</desc>
     <date>1953</date>

@@ -4,7 +4,8 @@
 // buttons and the guide, Select presses, Play/Pause pauses the channel, Rewind and
 // Fast Forward move 30 seconds, and Back closes whatever is open. With nothing open,
 // Back is left to the app, which closes (window.riahTV.back() returns false).
-import { nextShows, lookup } from './schedule.mjs';
+// The schedule comes from the page (api), which takes a newly published one in while it runs.
+const nextShows = (...a) => api.nextShows(...a), lookup = (...a) => api.lookup(...a);
 
 const HUD_MS = 7000;
 const SKIP = 30;

@@ -6,12 +6,14 @@
 // small "Tap for sound" hint; their first tap, click or key on the player turns sound on.
 // ?quiet=1 keeps it muted. TV mode (?tv=1, used by the Fire TV app) fills the screen
 // and runs on the remote. See tv.js.
-import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDate, GRID, TZ } from './schedule.mjs';
+import * as schedule from './schedule.mjs';
+// A page left open takes a newly published schedule in by itself (followTheTv), so these can change.
+let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDate, GRID, TZ } = schedule;
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.26';
-const RELEASED = '2026-12-30'; // v0.7.26: Small copies of the silent films and the new shows, for slow connections
+const VERSION = '0.7.27';
+const RELEASED = '2026-12-30'; // v0.7.27: An open page follows the TV by itself, on the TV’s clock
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
@@ -29,7 +31,10 @@ const el = (tag, cls, text) => {
   return e;
 };
 const link = (href, text) => { const a = el('a', '', text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
-const nowSec = () => Date.now() / 1000;
+// The channel's clock: this device's, put right by the stream's own (setClock), so a phone whose clock is off still sees
+// what the TV shows.
+let clockFix = 0;
+const nowSec = () => Date.now() / 1000 + clockFix;
 // The viewer's clock. It is live (lag 0) unless they paused or skipped back on the
 // remote; the schedule always reads this clock, real-time checks read nowSec().
 let lag = 0;
@@ -74,14 +79,18 @@ let needsTap = false;
 function quietVideo() { video.muted = true; video.volume = 0; }
 quietVideo();
 
-/** Copies this browser can play, best first: phones and Save-Data get 480p or less. */
+/**
+ * Copies this browser can play, best first: phones and Save-Data get 480p or less. A `fromStream` copy is the TV's own file,
+ * so it always goes first; its songs and small codes are in the picture, so a phone gets the 720 one unless it saves data.
+ */
 function pickSources(p) {
-  const small = matchMedia('(max-width: 700px)').matches || navigator.connection?.saveData;
-  const target = small ? 480 : 1080;
+  const less = navigator.connection?.saveData, small = less || matchMedia('(max-width: 700px)').matches;
+  const target = less ? 480 : !small ? 1080 : p.sources.some((s) => s.fromStream) ? 720 : 480;
   const fits = (s) => (s.height || 9999) <= target;
   return p.sources
     .filter((s) => video.canPlayType(s.type) !== '')
-    .sort((a, b) => (a.original - b.original)
+    .sort((a, b) => (!!b.fromStream - !!a.fromStream)
+      || (a.original - b.original)
       || (fits(b) - fits(a))
       || (fits(a) ? (b.height || 0) - (a.height || 0) : (a.height || 0) - (b.height || 0)));
 }
@@ -243,7 +252,17 @@ let musicFor = null;      // `${item.start}|${track.id}` now loaded
 let musicSrc = 0;
 let songLevel = 1;        // evens the songs out: some were made louder than others
 
+/** Playing the TV's own file, which has the music in it. */
+const hasMusic = () => !!(cur?.prog && loadedFor === cur.prog.id && sources[srcIndex]?.fromStream);
+
 function syncMusic() {
+  if (hasMusic() && cur.item.kind === 'program') {
+    if (!music.paused) music.pause();
+    musicFor = null;
+    const now = cur.prog.silent && soundOn && !isPaused() ? musicAt(lib, cur.item, viewNow())?.track : null;
+    if (now?.id !== credited) setMusicCredit(now);
+    return;
+  }
   const want = soundOn && !isPaused() && cur?.item.kind === 'program' && cur.prog?.silent;
   if (!want) {
     if (!music.paused) music.pause();
@@ -287,7 +306,9 @@ music.addEventListener('error', () => {
   if (m && musicFor === `${cur.item.start}|${m.track.id}`) { musicSrc++; loadMusic(m.track); }
 });
 
+let credited;
 function setMusicCredit(track) {
+  credited = track?.id;
   const p = $('music-credit');
   p.hidden = !track;
   p.replaceChildren();
@@ -314,9 +335,9 @@ let vol = 1;
 try { const v = parseFloat(localStorage.getItem('riahtv-volume')); if (v > 0 && v <= 1) vol = v; } catch { /* storage blocked */ }
 
 function applySound() {
-  const silent = !!cur?.prog?.silent;
+  const silent = !!cur?.prog?.silent && !hasMusic();
   if (soundOn && cur?.item.kind === 'program' && !silent) { video.muted = false; video.volume = vol; }
-  else quietVideo(); // a silent film's own track never plays; our music does instead
+  else quietVideo(); // a silent film in a copy without our music: the songs play beside it (syncMusic)
   if (yt && ytReady) {
     if (soundOn) { yt.unMute(); yt.setVolume(Math.round(vol * 100)); if (!soundOk) checkYouTubeSound(); }
     else yt.mute();
@@ -886,7 +907,7 @@ function renderCredits() {
 function tick() {
   const on = whatsOn(lib, viewNow());
   if (!on) return;
-  const key = `${on.item.start}|${on.item.kind}`;
+  const key = `${on.item.start}|${on.item.kind}|${on.item.id || on.item.next || ''}`;
   if (key !== curKey) {
     curKey = key;
     enter(on);
@@ -913,12 +934,49 @@ function renderLive() {
 // Browsers may pause video in a background tab; on return, catch up to the clock.
 document.addEventListener('visibilitychange', () => { if (!document.hidden && lib) { lastProgress = nowSec(); tick(); keepInSync(); } });
 
+// ---------- always what the TV shows (Captain, 2026-12-30: "Those should never drift") ----------
+/** The stream's clock (tv.riahstudio.com), read now and then; a slow or failed answer changes nothing. */
+async function setClock() {
+  try {
+    const t0 = performance.now(), at = Date.now();
+    const { now } = await (await fetch('https://tv.riahstudio.com/now.json', { cache: 'no-store', credentials: 'omit' })).json();
+    const took = (performance.now() - t0) / 1000;
+    if (!(now > 1.7e9) || took > 3) return;
+    const fix = now + 0.5 - (at / 1000 + took / 2); // `now` is in whole seconds
+    if (Math.abs(fix - clockFix) > 1.5) clockFix = Math.abs(fix) > 1.5 ? fix : 0;
+  } catch { /* this device's own clock, then */ }
+}
+
+const tagOf = (r) => (r.headers.get('etag') || r.headers.get('last-modified') || '').replace(/^W\//, '');
+/** The TV checks for a new schedule all the time; a page left open does too, and carries on without a reload. */
+let etag = null;
+async function followTheTv() {
+  if (document.hidden) return;
+  try {
+    const head = await fetch('lineup.json', { method: 'HEAD', cache: 'no-cache' });
+    const tag = head.ok && tagOf(head);
+    if (!tag || tag === etag) return;
+    const r = await fetch('lineup.json', { cache: 'no-cache' });
+    if (!r.ok) return;
+    const [next, code] = await Promise.all([r.json(), import(`./schedule.mjs?v=${encodeURIComponent(tag)}`)]);
+    if (!next.programs?.length) return;
+    ({ whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDate, GRID, TZ } = code);
+    lib = next;
+    etag = tag;
+    tick();        // changes what is on only if something else is on now
+    renderGuide();
+    renderNext();
+  } catch { /* try again in a minute */ }
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden && lib) { setClock(); followTheTv(); } });
+
 async function start() {
   const stamp = `Riah TV v${VERSION} · ${RELEASED}`;
   try {
     const r = await fetch('lineup.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error(String(r.status));
     lib = await r.json();
+    etag = tagOf(r);
   } catch {
     const n = $('player-note');
     n.textContent = "Can't load the schedule. Reload to try again.";
@@ -930,7 +988,7 @@ async function start() {
   const q = new URLSearchParams(location.search);
   if (q.get('tv') === '1' || /\bAFT[A-Z0-9]/.test(navigator.userAgent)) {
     startTv({
-      lib, stamp: `Riah TV v${VERSION}`, viewNow, isPaused, togglePause, pauseChannel, resumeChannel, skip, goLive,
+      get lib() { return lib; }, nextShows: (...a) => nextShows(...a), lookup: (...a) => lookup(...a), stamp: `Riah TV v${VERSION}`, viewNow, isPaused, togglePause, pauseChannel, resumeChannel, skip, goLive,
       toggleSound, soundOn: () => soundOn, clock, runtime, metaOf, blockName,
     });
   }
@@ -939,6 +997,9 @@ async function start() {
   if (wantSound) setSound(true);
   tick();
   setInterval(tick, 1000);
+  setClock().then(tick);
+  setInterval(setClock, 30 * 60e3);
+  setInterval(followTheTv, 60e3);
   wake(4000); // the bar shows at first, then fades while the picture plays
 }
 start();
