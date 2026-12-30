@@ -6,6 +6,8 @@ on:
     - cron: '11 10-14 1 1 *'
     - cron: '41 11-14 1 1 *'
     - cron: '7-57/10 17-20 30 12 *' # practice with test files, December 30 only
+  push:
+    tags: ['open-1931-*'] # a second clock can start it too
   workflow_dispatch:
     inputs:
       practice:
@@ -21,10 +23,11 @@ jobs:
     timeout-minutes: 355
     env:
       GH_TOKEN: ${{ github.token }}
-      PRACTICE: ${{ inputs.practice || startsWith(github.event.schedule, '7-57') }}
+      PRACTICE: ${{ inputs.practice || startsWith(github.event.schedule, '7-57') || startsWith(github.ref_name, 'open-1931-practice') }}
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           sparse-checkout: .github
       - name: Open them
         run: |
