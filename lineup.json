@@ -4581,6 +4581,456 @@
    "line": "A stolen gas station dinosaur and a moon flag dispute, read deadpan at the desk.",
    "about": "u/nit and Augustus cover the Washington dinosaur heist and who counts as indigenous to space. Made by Riah Studio.",
    "with": "u/nit and Augustus"
+  },
+  {
+   "id": "the-herring-murder-case",
+   "title": "The Herring Murder Case",
+   "year": 1931,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 414,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/the-herring-murder-case-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/TheHerringMurderCase1931Talkartoon",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Talkartoons"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "Somebody shot the herring. The only witness is a goldfish, and she would rather sing.",
+   "about": "Bimbo is the detective. Koko the Clown keeps trying to tell him, and it takes a while.",
+   "with": "Bimbo, Koko the Clown"
+  },
+  {
+   "id": "monkey-business",
+   "title": "Monkey Business",
+   "year": 1931,
+   "group": "Marx Brothers",
+   "kind": "feature",
+   "seconds": 4634,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 5,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/monkey-business-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/marx_brothers_202101",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Monkey_Business_(1931_film)"
+   },
+   "tier": "marx",
+   "weight": 4,
+   "perDay": 2,
+   "airFrom": "2027-01-01",
+   "line": "The captain knows there are four stowaways on his ship. He could hear them singing.",
+   "about": "The Marx Brothers cross the ocean in four barrels and land in the middle of a gangster feud. It was the first film written just for them and not taken from a Broadway show.",
+   "with": "Groucho, Harpo, Chico and Zeppo Marx, Thelma Todd"
+  },
+  {
+   "id": "the-cows-husband",
+   "title": "The Cow's Husband",
+   "year": 1931,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 433,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 3,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/the-cows-husband-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/TheCowsHusband1931Talkartoon",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Talkartoons"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "The bull has a fight today. His son says not to worry, they'll collect the insurance.",
+   "about": "The bull says a long, wet goodbye to his family and goes to work. Bimbo is the bullfighter.",
+   "with": "Bimbo"
+  },
+  {
+   "id": "the-front-page-1931",
+   "title": "The Front Page",
+   "year": 1931,
+   "group": "Early Talkies",
+   "kind": "feature",
+   "seconds": 5995,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/the-front-page-1931-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/TheFrontPage1931AdolpheMenjouPatOBrienLewismiles",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/The_Front_Page_(1931_film)"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "His star reporter is quitting to get married. The editor will frame him to keep him on.",
+   "about": "Pat O'Brien and Adolphe Menjou race through a loud Chicago press room on the night of a jailbreak. It was the first screen version of the play that later became His Girl Friday.",
+   "with": "Adolphe Menjou, Pat O'Brien, Mary Brian, Edward Everett Horton"
+  },
+  {
+   "id": "false-roomers",
+   "title": "False Roomers",
+   "year": 1931,
+   "group": "Early Talkies",
+   "kind": "short",
+   "seconds": 1180,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/false-roomers-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/false-roomers-1931-sd",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://www.themoviedb.org/movie/771578-false-roomers"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "No cooking in the rooms, says the landlord. He can hear the popcorn.",
+   "about": "Bobby Clark and Paul McCullough move into a boarding house with a long list of rules. Clark's glasses are painted on.",
+   "with": "Bobby Clark, Paul McCullough, James Finlayson"
+  },
+  {
+   "id": "teachers-pest",
+   "title": "Teacher's Pest",
+   "year": 1931,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 430,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 3,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/teachers-pest-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/talkartoons-collection",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Talkartoons"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "He's late for school, but he has a note. It's signed My Father.",
+   "about": "Bimbo sleeps through the alarm clock. The teacher reads the note twice.",
+   "with": "Bimbo"
+  },
+  {
+   "id": "twenty-legs-under-the-sea",
+   "title": "Twenty Legs Under the Sea",
+   "year": 1931,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 339,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 3,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/twenty-legs-under-the-sea-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/talkartoons-collection",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Talkartoons"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "He went fishing and the fish won. He's at the bottom of the sea now, getting a shave.",
+   "about": "Bimbo hooks something much bigger than his boat. The shave is ten cents.",
+   "with": "Bimbo"
+  },
+  {
+   "id": "the-male-man",
+   "title": "The Male Man",
+   "year": 1931,
+   "group": "Comedy-Horror",
+   "kind": "short",
+   "seconds": 342,
+   "pools": [
+    "comedy-horror"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/the-male-man-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/talkartoons-collection",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Talkartoons"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "A mailman loses half his bag down a drain, then walks into a house full of ghosts.",
+   "about": "Bimbo tries to deliver a letter to a table of hooded ghosts who would rather dance and spook him than sign for it.",
+   "with": "Bimbo"
+  },
+  {
+   "id": "one-good-turn",
+   "title": "One Good Turn",
+   "year": 1931,
+   "group": "Laurel & Hardy",
+   "kind": "short",
+   "seconds": 1204,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/one-good-turn-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/ONEGOODTURN",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Laurel_and_Hardy_films"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "They're selling their car to save an old lady's house. The old lady is in a play.",
+   "about": "Laurel and Hardy only came to the door to ask for lunch. Stan Laurel's little girl didn't like seeing Hardy hit her father, so at the end he hits back.",
+   "with": "Stan Laurel, Oliver Hardy, James Finlayson"
+  },
+  {
+   "id": "lonely-wives-1931",
+   "title": "Lonely Wives",
+   "year": 1931,
+   "group": "Early Talkies",
+   "kind": "feature",
+   "seconds": 5120,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/lonely-wives-1931-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/Lonely_Wives_1931",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Lonely_Wives"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "A lawyer gets a look-alike actor to fool his mother-in-law while he slips out.",
+   "about": "Edward Everett Horton plays both the nervous lawyer and the vaudeville mimic who starts enjoying the job a little too much.",
+   "with": "Edward Everett Horton, Esther Ralston, Laura La Plante, Patsy Ruth Miller"
+  },
+  {
+   "id": "tree-saps",
+   "title": "Tree Saps",
+   "year": 1931,
+   "group": "Cartoons",
+   "kind": "short",
+   "seconds": 440,
+   "pools": [
+    "shorts",
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 3,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/tree-saps-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/talkartoons-collection",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Talkartoons"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "Bimbo is a lumberjack. So is the man next to him, who pulls the trees up by hand.",
+   "about": "Work goes fine until the wind picks up, and then the whole camp is in the sky.",
+   "with": "Bimbo"
+  },
+  {
+   "id": "laughing-gravy",
+   "title": "Laughing Gravy",
+   "year": 1931,
+   "group": "Laurel & Hardy",
+   "kind": "short",
+   "seconds": 1212,
+   "pools": [
+    "comedy",
+    "shorts",
+    "late"
+   ],
+   "silent": false,
+   "funny": 5,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/laughing-gravy-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/laurel-and-hardy-laughing-gravy-twice-two-the-live-ghost-1987-uk-vhs",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Laurel_and_Hardy_films"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "No dogs in the rooms, says the landlord. The dog is being quiet. Stan has the hiccups.",
+   "about": "Laurel and Hardy are hiding a puppy on the coldest night of the year. Laughing Gravy is the puppy's name, and also old slang for liquor.",
+   "with": "Stan Laurel, Oliver Hardy, Charlie Hall"
+  },
+  {
+   "id": "girls-about-town",
+   "title": "Girls About Town",
+   "year": 1931,
+   "group": "Early Talkies",
+   "kind": "feature",
+   "seconds": 4761,
+   "pools": [
+    "comedy",
+    "late"
+   ],
+   "silent": false,
+   "funny": 4,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/girls-about-town-clean.mp4",
+     "type": "video/mp4",
+     "height": 720,
+     "original": false
+    }
+   ],
+   "page": "https://archive.org/details/girls-about-town-1931",
+   "credit": "",
+   "rights": {
+    "basis": "pd-by-age",
+    "proof": "https://en.wikipedia.org/wiki/Girls_About_Town_(film)"
+   },
+   "tier": "sound",
+   "weight": 2,
+   "airFrom": "2027-01-01",
+   "line": "Two party girls get paid to entertain out-of-town buyers. One of them falls for a mark.",
+   "about": "Kay Francis and Lilyan Tashman work the rich New York dinner circuit until a millionaire's young partner turns one job into the real thing. George Cukor directed it.",
+   "with": "Kay Francis, Joel McCrea, Lilyan Tashman, Eugene Pallette"
   }
  ],
  "specials": [

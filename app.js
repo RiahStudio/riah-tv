@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.28';
-const RELEASED = '2026-12-30'; // v0.7.28: The page asks the TV’s clock again when the answer is slow
+const VERSION = '0.7.29';
+const RELEASED = '2026-12-30'; // v0.7.29: The class of 1931 is on the schedule from January 1: 13 films
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
@@ -884,7 +884,8 @@ function renderCredits() {
   const ul = $('credits-programs');
   // Encore's per-show copies (leadFor) share one credit, so it's listed once.
   const bumpers = (lib.bumpers || []).filter((b, i, bs) => !b.leadFor || bs.findIndex((x) => x.leadFor && x.title === b.title) === i);
-  const all = [...lib.specials, ...bumpers, ...lib.programs].sort((a, b) => a.title.localeCompare(b.title));
+  const started = (p) => !p.airFrom || Date.now() >= Date.parse(`${p.airFrom}T13:00:00Z`); // the channel day starts at 6 AM Denver
+  const all = [...lib.specials, ...bumpers, ...lib.programs.filter(started)].sort((a, b) => a.title.localeCompare(b.title));
   for (const p of all) {
     const li = el('li');
     li.append(el('strong', '', p.title), p.year ? ` (${p.year}). ` : '. ');
