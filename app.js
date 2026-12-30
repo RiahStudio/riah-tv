@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.16';
-const RELEASED = '2026-12-30'; // v0.7.16: A show only airs once its TV file is made, so no standby cards in place of shows (Captain, 2026-12-30)
+const VERSION = '0.7.17';
+const RELEASED = '2026-12-30'; // v0.7.17: Michael’s albums under every silent film, each matched to its own songs (Captain, 2026-12-30)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
@@ -241,6 +241,7 @@ function stopYouTube() {
 // ---------- music under silent films ----------
 let musicFor = null;      // `${item.start}|${track.id}` now loaded
 let musicSrc = 0;
+let songLevel = 1;        // evens the songs out: some were made louder than others
 
 function syncMusic() {
   const want = soundOn && !isPaused() && cur?.item.kind === 'program' && cur.prog?.silent;
@@ -255,9 +256,11 @@ function syncMusic() {
   if (key !== musicFor) {
     musicFor = key;
     musicSrc = 0;
+    songLevel = m.level ?? 1;
     loadMusic(m.track);
     setMusicCredit(m.track);
   } else if (music.readyState >= 1) {
+    if (m.offset >= m.track.seconds - 0.2) return; // the song is over; the next one is a second away
     if (Math.abs(music.currentTime - m.offset) > DRIFT) music.currentTime = m.offset;
     if (music.paused) tryPlay(music);
   }
@@ -267,7 +270,7 @@ function loadMusic(track) {
   const playable = track.sources.filter((s) => music.canPlayType(s.type) !== '');
   const s = playable[musicSrc];
   if (!s) return;
-  music.volume = MUSIC * vol;
+  music.volume = MUSIC * vol * songLevel;
   music.src = s.url;
   music.addEventListener('loadedmetadata', () => {
     const n = cur && musicAt(lib, cur.item, viewNow());
@@ -318,7 +321,7 @@ function applySound() {
     if (soundOn) { yt.unMute(); yt.setVolume(Math.round(vol * 100)); if (!soundOk) checkYouTubeSound(); }
     else yt.mute();
   }
-  music.volume = MUSIC * vol;
+  music.volume = MUSIC * vol * songLevel;
   syncMusic();
 }
 

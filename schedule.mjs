@@ -551,12 +551,23 @@ export function nextShows(lib, epoch, count) {
 
 // ---------- music under silent films ----------
 /**
- * Which accompaniment track plays at an instant during a silent program, and where in it. The
- * track list is drawn once per airing (keyed off airStart) and runs on the film's own clock, so
- * after a break the music carries on where the film does.
+ * Which song plays at an instant during a silent program, and where in it. Each film has its own songs in its own order
+ * (lineup.json `score`, made by stream/silent-music.mjs), the same ones its stream file carries: "at song from rate level
+ * fade" for each, on the film's own clock, so after a break the music carries on where the film does. `level` evens out
+ * how loud the songs are. A film without songs of its own draws from the list, once per airing (keyed off airStart).
  */
 export function musicAt(lib, item, epoch) {
   if (!lib.music?.length) return null;
+  const own = lib.score?.cards && lib.score.films[item.id];
+  if (own) {
+    const t = (item.from || 0) + (epoch - item.start);
+    const cues = own.split(';').map((c) => c.split(' ').map(Number));
+    let n = 0;
+    while (n + 1 < cues.length && cues[n + 1][0] <= t) n++;
+    const [at, song, from, , level] = cues[n];
+    const track = lib.music.find((m) => m.id === lib.score.tunes[song]);
+    if (track) return { track, offset: from + t - at, level };
+  }
   const late = item.block === 'late' || item.block === 'overnight';
   // No spooky music, late night included (Captain, 2026-11-29: "horror type stuff we need to remove all of that").
   const moods = late ? ['gentle', 'upbeat', 'gentle', 'upbeat'] : ['upbeat', 'upbeat', 'gentle', 'upbeat'];
