@@ -65,6 +65,22 @@ async function closed() {
   return no.sort();
 }
 
+/** What GitHub itself says about the releases. For a while after a release goes public, its files can still answer 404 to a stranger,
+ *  so a closed door alone never takes the films off. -> { off: true } only when a release is still private or a file is not in it;
+ *  { off: false } when every file is public and whole, or when GitHub could not be asked. */
+function ask() {
+  const bad = [];
+  for (const { tag, files } of releases) {
+    const r = gh(['release', 'view', tag, '--repo', repo, '--json', 'isDraft,assets']); let j = null;
+    try { j = JSON.parse(r.out); } catch { /* no answer */ }
+    if (!r.ok && /release not found/i.test(r.err)) { bad.push(`there is no ${tag}`); continue; }
+    if (!r.ok || typeof j?.isDraft !== 'boolean' || !Array.isArray(j.assets)) return { off: false, say: `GitHub did not say how ${tag} stands (${r.err || 'no answer'})` };
+    if (j.isDraft) bad.push(`${tag} is still private`);
+    const has = new Map(j.assets.map((a) => [a.name, a.size])); for (const f of files) if (has.get(f.name) !== f.bytes) bad.push(`${tag}/${f.name} is ${has.has(f.name) ? 'not whole' : 'missing'}`);
+  }
+  return bad.length ? { off: true, say: bad.slice(0, 4).join(', ') } : { off: false, say: 'GitHub says every file is public and whole, so its doors are only slow to open' };
+}
+
 const blobSha = (buf) => createHash('sha1').update(`blob ${buf.length}\0`).update(buf).digest('hex');
 /** One commit on the live branch, made from what is there at that moment. `change(tree)` -> tree entries, or [] for nothing to do. */
 async function commit(message, change) {
@@ -145,6 +161,9 @@ async function attempt() {
     if (t < GIVE_UP) end(1, 'Not done. The next try is in a few minutes.');
     // Is it the films, or this machine's own line? A file that has been public for weeks must open here before anything is taken off.
     if (!(await opens(plan.known.tag, plan.known.name, plan.known.bytes))) end(1, "Nothing opens from this machine, so its own line is the trouble. The schedule stays.");
+    let real = ask(); if (real.off) { await wait(20); real = ask(); } // twice, so one wrong answer takes nothing off
+    if (!real.off) end(1, `${real.say}. The schedule stays; the next try is in a few minutes.`);
+    say(real.say);
     const off = await takeOff(); end(off.off ? 3 : 1, `Out of time: ${off.say}.`);
   }
   say(`all ${total} files open for everybody`);
