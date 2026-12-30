@@ -10,8 +10,8 @@ import { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channel
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.14';
-const RELEASED = '2026-12-30'; // v0.7.14: 25 classic public-domain comedies, shorts, Life with Elizabeth & Friday Comedy-Horror Late Night (Ask #692)
+const VERSION = '0.7.15';
+const RELEASED = '2026-12-30'; // v0.7.15: The silent films now have music on the TV stream too, the same music the channel page plays (Captain, 2026-12-30)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

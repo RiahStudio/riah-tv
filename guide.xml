@@ -5,79 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20261229222754 +0000" stop="20261229233345 +0000" channel="RiahTV.us">
-    <title lang="en">The Cocoanuts</title>
-    <desc lang="en">Two men check into a hotel with an empty suitcase and plan to leave with a full one. Groucho Marx runs a Florida hotel with hardly any paying guests and at least two thieves. It was the Marx Brothers' first feature film, shot by day while they were on Broadway at night. With Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont.</desc>
-    <date>1929</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Movie</category>
-  </programme>
-  <programme start="20261229233345 +0000" stop="20261229235930 +0000" channel="RiahTV.us">
-    <title lang="en">We'll be right back</title>
-    <desc lang="en">The Riah TV standby card, while the next film is being readied for the stream.</desc>
-  </programme>
-  <programme start="20261229235930 +0000" stop="20261230002042 +0000" channel="RiahTV.us">
-    <title lang="en">The Second Hundred Years</title>
-    <desc lang="en">Two escaped prisoners are dressed as painters. A cop is watching, so they have to paint. Laurel and Hardy break out of prison and end up as guests of honor at the governor's dinner. Their hair is that short because they shaved their heads for it. With Stan Laurel, Oliver Hardy.</desc>
-    <date>1927</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230002042 +0000" stop="20261230002707 +0000" channel="RiahTV.us">
-    <title lang="en">Dizzy Dishes</title>
-    <desc lang="en">A gorilla ordered the duck. The waiter is on stage, dancing with it. A waiter named Bimbo forgets his job when a singer comes on stage. She is Betty Boop in her first cartoon, back when she still had dog ears. With Betty Boop, Bimbo.</desc>
-    <date>1930</date>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Cartoons</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230002707 +0000" stop="20261230022313 +0000" channel="RiahTV.us">
-    <title lang="en">We'll be right back</title>
-    <desc lang="en">The Riah TV standby card, while the next film is being readied for the stream. Short films: Caminandes: Gran Dillama.</desc>
-  </programme>
-  <programme start="20261230022313 +0000" stop="20261230024514 +0000" channel="RiahTV.us">
-    <title lang="en">The Garage</title>
-    <desc lang="en">This garage is also the fire station. It's also on fire. Roscoe Arbuckle and Buster Keaton fix cars and put out fires, not always in that order. It was the last short film they made as a team. With Roscoe Arbuckle, Buster Keaton, Molly Malone.</desc>
-    <date>1920</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230024514 +0000" stop="20261230025930 +0000" channel="RiahTV.us">
-    <title lang="en">Riah TV</title>
-    <desc lang="en">Short films: Trolley Troubles, Caminandes 3: Llamigos.</desc>
-    <category lang="en">Comedy</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230025930 +0000" stop="20261230031758 +0000" channel="RiahTV.us">
-    <title lang="en">Captain Mullet: Pilot</title>
-    <desc lang="en">An 80s cartoon hero crash-lands on purpose and walks into every trap. It's working. Captain Mullet flies to MacGuffin Island to get the Sacred MacGuffin back from the Global Overlords of Super Evil. The first episode, by Bob Clark Dammit and Riah Reckless. With Captain Mullet, Generico, Moxy.</desc>
-    <date>2025</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Riah Original</category>
-    <category lang="en">Sketch Comedy</category>
-    <category lang="en">Special</category>
-  </programme>
-  <programme start="20261230031758 +0000" stop="20261230032418 +0000" channel="RiahTV.us">
-    <title lang="en">The Mechanical Cow</title>
-    <desc lang="en">Before this rabbit can sell any milk, he has to get his robot cow out of bed. Oswald the Lucky Rabbit's milk route turns into a kidnapping. A year later Walt Disney lost the rights to Oswald and came up with a mouse instead. With Oswald the Lucky Rabbit.</desc>
-    <date>1927</date>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Cartoons</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20261230032418 +0000" stop="20261230033000 +0000" channel="RiahTV.us">
-    <title lang="en">We'll be right back</title>
-    <desc lang="en">The Riah TV standby card, while the next film is being readied for the stream.</desc>
-  </programme>
-  <programme start="20261230033000 +0000" stop="20261230044638 +0000" channel="RiahTV.us">
+  <programme start="20261230034943 +0000" stop="20261230044638 +0000" channel="RiahTV.us">
     <title lang="en">Battling Butler</title>
     <desc lang="en">He lets a girl think he's a champion boxer. The champion has heard about it. Buster Keaton is a rich young man with the same name as a prizefighter, so he has to train for a fight he can't win. It is based on a stage musical. With Buster Keaton, Sally O'Neil, Snitz Edwards.</desc>
     <date>1926</date>
@@ -15685,8 +15613,10 @@
     <category lang="en">Short</category>
   </programme>
   <programme start="20270205154150 +0000" stop="20270205160000 +0000" channel="RiahTV.us">
-    <title lang="en">We'll be right back</title>
-    <desc lang="en">The Riah TV standby card, while the next film is being readied for the stream. Short films: Caminandes: Gran Dillama, Caminandes 3: Llamigos, Caminandes: Llama Drama.</desc>
+    <title lang="en">Riah TV</title>
+    <desc lang="en">Short films: Caminandes: Gran Dillama, Caminandes 3: Llamigos, Caminandes: Llama Drama.</desc>
+    <category lang="en">Comedy</category>
+    <category lang="en">Short</category>
   </programme>
   <programme start="20270205160000 +0000" stop="20270205163532 +0000" channel="RiahTV.us">
     <title lang="en">Now or Never</title>
@@ -162455,8 +162385,10 @@
     <category lang="en">Short</category>
   </programme>
   <programme start="20280128092416 +0000" stop="20280128094114 +0000" channel="RiahTV.us">
-    <title lang="en">We'll be right back</title>
-    <desc lang="en">The Riah TV standby card, while the next film is being readied for the stream. Short films: Trolley Troubles, Caminandes: Llama Drama, He Ghosted Me?.</desc>
+    <title lang="en">Riah TV</title>
+    <desc lang="en">Short films: Trolley Troubles, Caminandes: Llama Drama, He Ghosted Me?.</desc>
+    <category lang="en">Comedy</category>
+    <category lang="en">Short</category>
   </programme>
   <programme start="20280128094114 +0000" stop="20280128094837 +0000" channel="RiahTV.us">
     <title lang="en">Steamboat Willie</title>
