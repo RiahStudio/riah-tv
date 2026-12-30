@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.27';
-const RELEASED = '2026-12-30'; // v0.7.27: An open page follows the TV by itself, on the TV’s clock
+const VERSION = '0.7.28';
+const RELEASED = '2026-12-30'; // v0.7.28: The page asks the TV’s clock again when the answer is slow
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
@@ -935,16 +935,19 @@ function renderLive() {
 document.addEventListener('visibilitychange', () => { if (!document.hidden && lib) { lastProgress = nowSec(); tick(); keepInSync(); } });
 
 // ---------- always what the TV shows (Captain, 2026-12-30: "Those should never drift") ----------
-/** The stream's clock (tv.riahstudio.com), read now and then; a slow or failed answer changes nothing. */
+/** The stream's clock (tv.riahstudio.com), read now and then. No good answer changes nothing, and it asks again soon. */
+let clockTries = 0;
 async function setClock() {
+  const again = () => { if (clockTries < 6) setTimeout(setClock, 5000 * 2 ** clockTries++); };
   try {
     const t0 = performance.now(), at = Date.now();
     const { now } = await (await fetch('https://tv.riahstudio.com/now.json', { cache: 'no-store', credentials: 'omit' })).json();
     const took = (performance.now() - t0) / 1000;
-    if (!(now > 1.7e9) || took > 3) return;
-    const fix = now + 0.5 - (at / 1000 + took / 2); // `now` is in whole seconds
-    if (Math.abs(fix - clockFix) > 1.5) clockFix = Math.abs(fix) > 1.5 ? fix : 0;
-  } catch { /* this device's own clock, then */ }
+    if (!(now > 1.7e9)) { again(); return; }
+    const fix = now + 0.5 - (at / 1000 + took / 2), sure = 1.5 + took / 2; // `now` is in whole seconds; a slow answer is less exact
+    if (Math.abs(fix - clockFix) > sure) { clockFix = Math.abs(fix) > sure ? fix : 0; tick(); }
+    if (took > 3) again(); else clockTries = 0;
+  } catch { again(); }
 }
 
 const tagOf = (r) => (r.headers.get('etag') || r.headers.get('last-modified') || '').replace(/^W\//, '');
@@ -997,7 +1000,7 @@ async function start() {
   if (wantSound) setSound(true);
   tick();
   setInterval(tick, 1000);
-  setClock().then(tick);
+  setClock();
   setInterval(setClock, 30 * 60e3);
   setInterval(followTheTv, 60e3);
   wake(4000); // the bar shows at first, then fades while the picture plays
