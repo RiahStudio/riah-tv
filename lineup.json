@@ -2909,7 +2909,7 @@
    },
    "tier": "sound",
    "weight": 2,
-   "line": "When her father goes missing at war, the boarding school puts her in the attic.",
+   "line": "When her father is reported killed at war, the boarding school puts her in the attic.",
    "about": "Shirley Temple plays Sara Crewe, a rich girl turned scullery maid who refuses to give up on her father or her manners. It was her first feature filmed completely in Technicolor.",
    "with": "Shirley Temple, Richard Greene, Anita Louise, Ian Hunter, Arthur Treacher"
   },
@@ -2943,7 +2943,7 @@
    "tier": "sound",
    "weight": 2,
    "line": "Ollie joins the Foreign Legion to forget a girl. Stan comes along to help him forget.",
-   "about": "Laurel and Hardy sign up in Paris after a waitress turns Oliver down, then spend the rest of the film trying to escape the fort. It ends with a runaway airplane.",
+   "about": "Laurel and Hardy sign up after an innkeeper's daughter in Paris turns Ollie down, then try to quit and have to escape the fort. It ends with a runaway airplane.",
    "with": "Stan Laurel, Oliver Hardy, Jean Parker, James Finlayson"
   },
   {
@@ -3042,7 +3042,7 @@
    "tier": "sound",
    "weight": 2,
    "line": "He worked the same desk for twenty-two years. His first drink buys a circus with a lion.",
-   "about": "Harold Lloyd picks up his college hero from The Freshman decades later, gets fired with a gold watch and goes on one wild afternoon bender. Preston Sturges wrote and directed it.",
+   "about": "Harold Lloyd picks up his college hero from The Freshman decades later, gets fired with a gold watch and goes on a wild two-day bender. Preston Sturges wrote and directed it.",
    "with": "Harold Lloyd, Frances Ramsden, Jimmy Conlin, Raymond Walburn"
   },
   {
@@ -3075,8 +3075,8 @@
    },
    "tier": "sound",
    "weight": 2,
-   "line": "He claims to be a golf pro. He spends twenty minutes never hitting the ball.",
-   "about": "W.C. Fields tries to give a lesson while a hotel detective looks for him and a caddy keeps opening a loud paper bag. It was his first talking comedy.",
+   "line": "He acts like a golf pro. He spends twelve minutes never hitting the ball.",
+   "about": "W.C. Fields tries to give a lesson while a hotel detective looks for him and the caddy unwraps a pie. It was his first talking comedy.",
    "with": "W.C. Fields, Shirley Grey, John Dunsmure"
   },
   {
@@ -3109,9 +3109,9 @@
    },
    "tier": "sound",
    "weight": 2,
-   "line": "He leaves a golf game to pull teeth. The first patient has a beard he loses his tools in.",
+   "line": "He leaves a golf game to pull teeth. One man's beard is so big he can't find the mouth.",
    "about": "W.C. Fields runs the worst dental office in town while his daughter tries to elope with the iceman. Mack Sennett produced it.",
-   "with": "W.C. Fields, Marjorie Kane, Babe Kane, Arnold Gray"
+   "with": "W.C. Fields, Babe Kane, Arnold Gray"
   },
   {
    "id": "the-fatal-glass-of-beer-1933",
@@ -3211,8 +3211,8 @@
    },
    "tier": "sound",
    "weight": 2,
-   "line": "A tiny alien from Futura lands on Earth and recruits a caveman and a cowboy puppet.",
-   "about": "Colonel Bleep arrives on Zero Zero Island in the first episode of the first color cartoon series made for television.",
+   "line": "A tiny alien from Futura lands on Earth and teams up with a caveman and a cowboy puppet.",
+   "about": "Colonel Bleep arrives on Earth in the first episode of the first color cartoon series made for television.",
    "with": "Noah Tyler"
   },
   {
@@ -3245,8 +3245,8 @@
    },
    "tier": "sound",
    "weight": 2,
-   "line": "A caveman finds a giant friendly bird on Zero Zero Island, and nobody else can handle it.",
-   "about": "Scratch makes a new feathered friend while Colonel Bleep and Squeek try to keep their island base in one piece.",
+   "line": "A caveman finds a giant friendly bird on a moon of Jupiter. It thinks he's its brother.",
+   "about": "Scratch makes a new feathered friend while Colonel Bleep and Squeek try to catch the evil Dr. Destructo in his cave.",
    "with": "Noah Tyler"
   },
   {
@@ -3279,8 +3279,8 @@
    },
    "tier": "sound",
    "weight": 2,
-   "line": "A wooden cowboy puppet goes up against one very hungry termite.",
-   "about": "Squeek has to outsmart a termite that sees him as dinner in an early color TV cartoon short from 1957.",
+   "line": "A wooden cowboy puppet gets carried off by one very hungry termite.",
+   "about": "Colonel Bleep and Scratch have to save Squeek from a giant termite that sees him as dinner in an early color TV cartoon short from 1957.",
    "with": "Noah Tyler"
   },
   {
@@ -3313,8 +3313,8 @@
    },
    "tier": "sound",
    "weight": 2,
-   "line": "A villain builds a wild new gadget, and Colonel Bleep turns its own rules against it.",
-   "about": "Colonel Bleep, Squeek and Scratch tangle with an overcomplicated contraption in a five-minute color TV cartoon from the late fifties.",
+   "line": "A puppet and a caveman build a snow machine, and it makes everything except snow.",
+   "about": "Squeek and Scratch work on their homemade contraption while Colonel Bleep answers a call for help in space, in a five-minute color TV cartoon from the late fifties.",
    "with": "Noah Tyler"
   },
   {
@@ -3415,8 +3415,8 @@
    },
    "tier": "sound",
    "weight": 2,
-   "line": "He comes home numb from the dentist while her eyes are blurred from the eye doctor.",
-   "about": "Del Moore crawls under a glass table for art photography, rushes to work in a wet shirt, and greets a neighbor when neither spouse can see or feel their face.",
+   "line": "He comes home numb from the dentist while her ears are ringing from an airplane ride.",
+   "about": "Del Moore crawls under a glass table for art photography, gets ready for work in a wet shirt, and greets a neighbor who can't see when he can't feel his face and his wife keeps hearing bells.",
    "with": "Betty White, Del Moore, Jack Narz"
   },
   {
@@ -3450,7 +3450,7 @@
    "tier": "sound",
    "weight": 2,
    "line": "She packs portraits of herself for a fourteen-hour trip, then they camp by a dry lake.",
-   "about": "Del Moore loses his temper reading Mother Goose rhymes aloud, survives a tearful goodbye, and shares a mountain cabin with men who are terrified of spiders.",
+   "about": "Del Moore gets yelled at for reading Mother Goose rhymes aloud, survives a tearful goodbye, and shares a mountain cabin with a friend who is as scared of spiders as he is.",
    "with": "Betty White, Del Moore, Jack Narz"
   },
   {
@@ -3484,7 +3484,7 @@
    "tier": "sound",
    "weight": 2,
    "line": "His boss wrote the company anniversary play himself, and insists on rehearsing tonight.",
-   "about": "Betty White hides the price of an antique lamp, keeps Del Moore waiting for a dinner party, and gets drafted into his boss's terrible office show.",
+   "about": "Betty White hides the price of an antique lamp, keeps Del Moore waiting for a party, and gets drafted into his boss's terrible office show.",
    "with": "Betty White, Del Moore, Jack Narz"
   },
   {
