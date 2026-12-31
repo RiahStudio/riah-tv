@@ -1,6 +1,6 @@
 {
  "note": "Built by tools/build-lineup.mjs from vetting/*.json. Edit PICKS there, not this file.",
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "programs": [
   {
    "id": "animal-crackers",
@@ -5436,8 +5436,6 @@
    },
    "tier": "drop-in",
    "weight": 1,
-   "shelved": true,
-   "waiting": true,
    "line": "Every president is a robot. Calvin Coolidge is a robot who won't move.",
    "about": "A commercial for Robot President Battle, a fighting game you can play free in your browser. Made by Riah Studio.",
    "with": "Calvin Coolidge, Abraham Lincoln and a pigeon"

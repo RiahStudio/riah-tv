@@ -411,6 +411,9 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
       const held = d.p.dropIn.inBreaks && { at: after, p: d.p, taken: false };
       if (held) (day.promoWant || (day.promoWant = new Map())).set(d.p.id, held);
       if (after > t) fill(Math.min(end, fixed) - reserve, after);
+      // Never the same spot on both sides of one show: it waits for one more (Robot President Battle's
+      // 7 a day beside Riah B-Roll's 3, 2026-12-31). Nothing else moves.
+      if (!(held && held.taken) && recent.includes(d.p.id) && t < Math.min(end, fixed) - reserve) fill(Math.min(end, fixed) - reserve, t + 1);
       if (held) { day.promoWant.delete(d.p.id); if (held.taken) return; }
       if (t + d.p.seconds > Math.min(end, fixed)) return;
       (day.dropAt || (day.dropAt = new Map())).set(d.p.id, t);
