@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.32';
-const RELEASED = '2026-12-31'; // v0.7.32: Robot President Battle commercial airs 7 times a day (Captain, 2026-12-31)
+const VERSION = '0.7.33';
+const RELEASED = '2027-01-01'; // v0.7.33: After a commercial its QR code stays in the corner for the first 15 seconds of the show (Captain, 2026-12-31)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
@@ -777,6 +777,24 @@ function renderNow(on) {
   }
 }
 
+// ---------- a commercial's QR code ----------
+// It stays in the lower right corner when the commercial is over, through the up-next card and the first seconds of the show
+// (Captain, 2026-12-31). The TV stream has the same code in the same corner (../stream/ad-codes.mjs). On a phone, which can't
+// scan its own screen, a tap opens the product's page.
+function renderCode(it) {
+  const a = $('shop-code'), c = it.code && viewNow() - it.start < it.codeFor && lib.carry?.codes[it.code];
+  if (c && a.dataset.ad !== it.code) {
+    a.dataset.ad = it.code;
+    a.href = c.url;
+    a.firstElementChild.src = `codes/${it.code}.png`;
+  }
+  // The link can only be reached while the code is there.
+  a.classList.toggle('is-on', !!c);
+  a.tabIndex = c && !document.body.classList.contains('tv') ? 0 : -1;
+  if (c) { a.setAttribute('aria-label', lookup(lib, it.code)?.title || ''); a.removeAttribute('aria-hidden'); }
+  else a.setAttribute('aria-hidden', 'true');
+}
+
 // ---------- Up next ----------
 // The "Captain Mullet airs every night" line under the list came off 2026-12-05 (Captain: "We can drop this").
 function renderNext() {
@@ -916,6 +934,7 @@ function tick() {
     renderGuide();
   }
   renderNow(on);
+  renderCode(on.item);
   renderLive();
   syncMusic();
   if (++tickCount % 5 === 0) keepInSync();

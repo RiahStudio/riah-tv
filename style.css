@@ -259,6 +259,14 @@ body:not(.tv) .player:not(.is-idle) video::-webkit-media-text-track-container,
 body:not(.tv) .player.is-paused video::-webkit-media-text-track-container { transform: translateY(-50px); }
 
 /* Paused: the picture dims and a big Play sits in the middle, for a thumb on a phone. */
+/* A commercial's QR code in the corner of the show after it: the same corner and size as in the TV stream (175 of 1280 wide). */
+.shop-code {
+  position: absolute; right: 3.125%; bottom: 5%; z-index: 3; width: 13.67%; min-width: 60px; line-height: 0;
+  opacity: 0; visibility: hidden; transition: opacity .8s, visibility 0s .8s, transform .2s;
+}
+.shop-code.is-on { opacity: 1; visibility: visible; transition: transform .2s; }
+.shop-code img { width: 100%; height: auto; }
+body:not(.tv) .player:not(.is-idle) .shop-code { transform: translateY(-44px); } /* clear of the player's bar */
 .paused-play { position: absolute; left: 50%; top: 50%; z-index: 3; margin: 0; transform: translate(-50%, -50%); }
 .paused-play:hover { transform: translate(-50%, -50%) scale(1.06); }
 .paused-play:active { transform: translate(-50%, -50%) scale(.98); }

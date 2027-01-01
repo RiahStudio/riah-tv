@@ -448,6 +448,7 @@ export function buildDay(lib, date) {
     if (bump) items.push({ kind: 'program', start: end, end: b.endEpoch, seconds: bump.seconds, block: b.id, id: bump.id, bumper: true });
   });
   laterCards(items, key);
+  carryCodes(items, lib.carry);
   const day = { date: key, blocks, items };
   if (!dayCache.has(lib)) dayCache.set(lib, new Map());
   const m = dayCache.get(lib);
@@ -478,6 +479,26 @@ function laterCards(items, dateKey) {
       c.at = s ? s.start : null;
     });
   }
+}
+
+/**
+ * After a commercial its QR code stays in the corner: through the up-next card, then the first seconds of the show (Captain,
+ * 2026-12-31: "keep the QR code up over the bottom right-hand corner of the screen in the show for like 10-15 seconds").
+ * `code` on an item is the commercial's id, `codeFor` how many seconds from the item's start. Another commercial brings its
+ * own code. lineup.json `carry` has the codes and, in `on`, what each can go on (../stream/ad-codes.mjs).
+ */
+function carryCodes(items, carry) {
+  if (!carry) return;
+  items.forEach((ad, i) => {
+    const c = Object.hasOwn(carry.codes, ad.id || '') && carry.codes[ad.id];
+    if (!c) return;
+    for (let j = i + 1; j < items.length; j++) {
+      const it = items[j], card = it.kind === 'card' && !it.later;
+      if (!(card || it.kind === 'program') || it.from || Object.hasOwn(carry.codes, it.id || '')) return;
+      if (carry.all || c.on.includes(card ? `card-${it.next}` : it.id)) Object.assign(it, { code: ad.id, codeFor: card ? it.seconds : Math.min(carry.seconds, it.seconds) });
+      if (!card) return;
+    }
+  });
 }
 
 /** Items overlapping [from, to), across channel days. */
