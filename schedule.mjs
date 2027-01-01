@@ -313,6 +313,20 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
       if (k < tag.parts - 1) pushPod(p, n, k + 1, { show: p.id, ...tag });
     }
   };
+  // A commercial that ends on a QR code (dropIn.last, set by tools/build-lineup.mjs) waits from its minute for the next real
+  // movie or show and plays last before it, right in front of its up-next card, so the code goes over that show and nothing
+  // else (Captain, 2027-01-01: "the commercials with QR codes would always go last in a commercial break", "only go over the
+  // actual programs"). Never the same one on both sides of a show, nor twice in an hour. What finds no show today is left out.
+  const spots = day.spots || (day.spots = []);
+  const spotFor = (p, room) => (p.seconds < LISTED_MIN || introFor(lib, p.id) || drawn(p) ? null
+    : spots.find((w) => t >= w.at && w.p.seconds <= room && !recent.includes(w.p.id) && w.p.dropIn.blocks.includes(block.id)
+      && t - (day.dropAt?.get(w.p.id) ?? -Infinity) >= DROP_GAP));
+  const playSpot = (w) => {
+    spots.splice(spots.indexOf(w), 1);
+    (day.dropAt || (day.dropAt = new Map())).set(w.p.id, t);
+    push('program', w.p.seconds, { id: w.p.id });
+    aired(w.p.id);
+  };
   const air = (p) => {
     lastAt.set(p.id, t);
     const intro = introFor(lib, p.id);
@@ -385,15 +399,18 @@ export function buildBlock(lib, block, dateKey, day = newDayState()) {
       const feats = ok.filter((p) => p.kind === 'feature');
       const shorts = ok.filter((p) => p.kind !== 'feature');
       const pick = wantFeature && feats.length ? best(feats) : best(shorts.length && (block.features || 0) > 0 ? shorts : ok);
-      const pad = padFor(pick);
-      if (pad > 0) fillGap(pad);
+      const pad = padFor(pick), spot = spotFor(pick, pick.kind === 'feature' ? pad : until - t - lead(pick) - airTime(pick));
+      if (pad > (spot?.p.seconds || 0)) fillGap(pad - (spot?.p.seconds || 0));
+      if (spot) playSpot(spot);
       air(pick);
       if (pick.kind === 'feature') { features++; lastFeatureEnd = t; }
     }
   };
   // Drop-ins tonight: the block fills up to each one's minute, it plays, and the fill carries on.
-  const drops = lib.programs.flatMap((p) => dropInTimes(p, { ...block, endEpoch: end }, dateKey).map((at) => ({ p, at })))
+  const drawnTimes = lib.programs.flatMap((p) => dropInTimes(p, { ...block, endEpoch: end }, dateKey).map((at) => ({ p, at })))
     .sort((a, b) => a.at - b.at);
+  const drops = drawnTimes.filter((d) => !d.p.dropIn.last);
+  spots.push(...drawnTimes.filter((d) => d.p.dropIn.last));
   // A `between` drop-in (Forecast Everywhere, Captain 2026-12-09: "randomly between shows") doesn't
   // cut the block at its minute: the block fills as usual and it plays when the show running at its
   // minute ends, so features keep their :00 and :30 starts. It never comes back within an hour
@@ -448,7 +465,7 @@ export function buildDay(lib, date) {
     if (bump) items.push({ kind: 'program', start: end, end: b.endEpoch, seconds: bump.seconds, block: b.id, id: bump.id, bumper: true });
   });
   laterCards(items, key);
-  carryCodes(items, lib.carry);
+  carryCodes(items, lib.carry, lib);
   const day = { date: key, blocks, items };
   if (!dayCache.has(lib)) dayCache.set(lib, new Map());
   const m = dayCache.get(lib);
@@ -484,17 +501,20 @@ function laterCards(items, dateKey) {
 /**
  * After a commercial its QR code stays in the corner: through the up-next card, then the first seconds of the show (Captain,
  * 2026-12-31: "keep the QR code up over the bottom right-hand corner of the screen in the show for like 10-15 seconds").
+ * Only over a movie or a show: never a short, one of our own spots or a promo (2027-01-01: "It would only go over the actual
+ * programs"). buildBlock puts the commercial right in front of one.
  * `code` on an item is the commercial's id, `codeFor` how many seconds from the item's start. Another commercial brings its
  * own code. lineup.json `carry` has the codes and, in `on`, what each can go on (../stream/ad-codes.mjs).
  */
-function carryCodes(items, carry) {
+function carryCodes(items, carry, lib) {
   if (!carry) return;
   items.forEach((ad, i) => {
     const c = Object.hasOwn(carry.codes, ad.id || '') && carry.codes[ad.id];
     if (!c) return;
-    for (let j = i + 1; j < items.length; j++) {
-      const it = items[j], card = it.kind === 'card' && !it.later;
-      if (!(card || it.kind === 'program') || it.from || Object.hasOwn(carry.codes, it.id || '')) return;
+    const show = items.slice(i + 1, i + 3).find((it) => it.kind !== 'card');
+    if (!show || show.kind !== 'program' || show.bumper || show.from || show.seconds < LISTED_MIN || lookup(lib, show.id)?.dropIn) return;
+    for (let j = i + 1; items[j - 1] !== show; j++) {
+      const it = items[j], card = it.kind === 'card';
       if (carry.all || c.on.includes(card ? `card-${it.next}` : it.id)) Object.assign(it, { code: ad.id, codeFor: card ? it.seconds : Math.min(carry.seconds, it.seconds) });
       if (!card) return;
     }

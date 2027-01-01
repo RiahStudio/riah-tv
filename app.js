@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.33';
-const RELEASED = '2027-01-01'; // v0.7.33: After a commercial its QR code stays in the corner for the first 15 seconds of the show (Captain, 2026-12-31)
+const VERSION = '0.7.35';
+const RELEASED = '2027-01-01'; // v0.7.35: The QR commercial plays last in its break, and its code stays only over real movies and shows, with the product’s picture and the shake
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
@@ -779,15 +779,24 @@ function renderNow(on) {
 
 // ---------- a commercial's QR code ----------
 // It stays in the lower right corner when the commercial is over, through the up-next card and the first seconds of the show
-// (Captain, 2026-12-31). The TV stream has the same code in the same corner (../stream/ad-codes.mjs). On a phone, which can't
+// (Captain, 2026-12-31), then shakes itself off the screen (2027-01-01). The TV stream has the same code in the same corner (../stream/ad-codes.mjs). On a phone, which can't
 // scan its own screen, a tap opens the product's page.
+let codeOut = 0;
 function renderCode(it) {
-  const a = $('shop-code'), c = it.code && viewNow() - it.start < it.codeFor && lib.carry?.codes[it.code];
+  const left = it.code ? it.start + it.codeFor - viewNow() : 0, a = $('shop-code'), c = left > 0 && lib.carry?.codes[it.code];
   if (c && a.dataset.ad !== it.code) {
     a.dataset.ad = it.code;
     a.href = c.url;
     a.firstElementChild.src = `codes/${it.code}.png`;
+    a.style.width = `${c.page.w}%`; a.style.right = `${c.page.right}%`; a.style.bottom = `${c.page.bottom}%`;
   }
+  // Its last second is the way out; on the up-next card it just stays.
+  if (c && left > 1.1) a.classList.remove('is-leaving');
+  clearTimeout(codeOut);
+  if (c && it.kind !== 'card' && left < 3 && !a.classList.contains('is-leaving')) codeOut = setTimeout(() => {
+    a.style.setProperty('--u', `${a.parentElement.clientHeight / 720}px`);
+    a.classList.add('is-leaving');
+  }, Math.max(0, left - 1) * 1000);
   // The link can only be reached while the code is there.
   a.classList.toggle('is-on', !!c);
   a.tabIndex = c && !document.body.classList.contains('tv') ? 0 : -1;
