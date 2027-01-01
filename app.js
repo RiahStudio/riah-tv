@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.35';
-const RELEASED = '2027-01-01'; // v0.7.35: The QR commercial plays last in its break, and its code stays only over real movies and shows, with the product’s picture and the shake
+const VERSION = '0.7.36';
+const RELEASED = '2027-01-01'; // v0.7.36: Six restored comedies of 1931 play in place of the old copies (Captain marked them good, 2027-01-02)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title

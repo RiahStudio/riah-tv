@@ -5570,9 +5570,9 @@
    "funny": 3,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/the-cows-husband-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/the-cows-husband-9989fa81.mp4",
      "type": "video/mp4",
-     "height": 720,
+     "height": 1080,
      "original": false
     }
    ],
@@ -5639,9 +5639,9 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/false-roomers-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/false-roomers-0c8d4369.mp4",
      "type": "video/mp4",
-     "height": 720,
+     "height": 1080,
      "original": false
     }
    ],
@@ -5674,9 +5674,9 @@
    "funny": 3,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/teachers-pest-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/teachers-pest-3f176dcc.mp4",
      "type": "video/mp4",
-     "height": 720,
+     "height": 1080,
      "original": false
     }
    ],
@@ -5709,9 +5709,9 @@
    "funny": 3,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/twenty-legs-under-the-sea-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/twenty-legs-under-the-sea-6f280019.mp4",
      "type": "video/mp4",
-     "height": 720,
+     "height": 1080,
      "original": false
     }
    ],
@@ -5742,9 +5742,9 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/the-male-man-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/the-male-man-7ee3efe1.mp4",
      "type": "video/mp4",
-     "height": 720,
+     "height": 1080,
      "original": false
     }
    ],
@@ -5846,9 +5846,9 @@
    "funny": 3,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-1931/tree-saps-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/tree-saps-87336d94.mp4",
      "type": "video/mp4",
-     "height": 720,
+     "height": 1080,
      "original": false
     }
    ],
@@ -9809,17 +9809,35 @@
      "bottom": 2.5
     },
     "on": [
+     "card-convict-13",
      "card-fireman",
+     "card-girl-shy",
+     "card-high-and-dizzy",
+     "card-hog-wild",
+     "card-immigrant",
      "card-life-with-elizabeth-01",
      "card-life-with-elizabeth-04",
+     "card-one-am",
      "card-pay-day",
+     "card-perfect-day",
+     "card-police",
+     "card-second-hundred-years",
      "card-shanghaied",
      "card-spring",
      "card-the-herring-murder-case",
+     "convict-13",
      "fireman",
+     "girl-shy",
+     "high-and-dizzy",
+     "hog-wild",
+     "immigrant",
      "life-with-elizabeth-01",
      "life-with-elizabeth-04",
+     "one-am",
      "pay-day",
+     "perfect-day",
+     "police",
+     "second-hundred-years",
      "shanghaied",
      "spring",
      "the-herring-murder-case"
@@ -9834,39 +9852,68 @@
      "bottom": 2.5
     },
     "on": [
+     "adventurer",
+     "bank",
+     "boat",
      "brats",
+     "card-adventurer",
+     "card-bank",
+     "card-boat",
      "card-brats",
+     "card-champion",
+     "card-conquete-pole-1912",
      "card-count",
      "card-day-dreams",
      "card-dizzy-dishes",
      "card-easy-street",
      "card-felix-astronomeous",
+     "card-floorwalker",
      "card-garage",
+     "card-hog-wild",
      "card-immigrant",
+     "card-laughing-gravy",
+     "card-life-with-elizabeth-03",
      "card-life-with-elizabeth-05",
      "card-life-with-elizabeth-06",
+     "card-mechanical-cow",
      "card-monkey-business",
+     "card-pay-day",
+     "card-police",
      "card-rink",
+     "card-scarecrow",
      "card-spring",
      "card-teachers-pest",
+     "card-the-cows-husband",
      "card-the-fatal-glass-of-beer-1933",
+     "card-the-golf-specialist",
      "card-the-herring-murder-case",
      "card-the-little-princess-1939",
+     "card-tree-saps",
      "card-voyage-lune-1902",
+     "champion",
+     "conquete-pole-1912",
      "count",
      "day-dreams",
      "dizzy-dishes",
      "easy-street",
      "felix-astronomeous",
+     "floorwalker",
      "garage",
+     "hog-wild",
      "immigrant",
+     "laughing-gravy",
+     "life-with-elizabeth-03",
      "life-with-elizabeth-05",
      "life-with-elizabeth-06",
+     "mechanical-cow",
      "monkey-business",
+     "pay-day",
+     "police",
      "rink",
+     "scarecrow",
      "spring",
-     "teachers-pest",
      "the-fatal-glass-of-beer-1933",
+     "the-golf-specialist",
      "the-herring-murder-case",
      "the-little-princess-1939",
      "voyage-lune-1902"
