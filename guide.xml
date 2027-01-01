@@ -5,22 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20270101190746 +0000" stop="20270101191835 +0000" channel="RiahTV.us">
-    <title lang="en">Shanghaied</title>
-    <desc lang="en">He helps kidnap a crew for a ship. Then somebody kidnaps him for it too. Charlie Chaplin wakes up at sea, where he has to serve dinner in a storm. The owner is planning to blow up the ship for the insurance money. With Charlie Chaplin, Edna Purviance, Wesley Ruggles.</desc>
-    <date>1915</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20270101191835 +0000" stop="20270101193000 +0000" channel="RiahTV.us">
-    <title lang="en">Riah TV</title>
-    <desc lang="en">Short films: Trolley Troubles, Colonel Bleep: Scratch and His Feathered Friend, Robot President Battle.</desc>
-    <category lang="en">Comedy</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20270101193000 +0000" stop="20270101204734 +0000" channel="RiahTV.us">
+  <programme start="20270101200452 +0000" stop="20270101204734 +0000" channel="RiahTV.us">
     <title lang="en">Monkey Business</title>
     <desc lang="en">The captain knows there are four stowaways on his ship. He could hear them singing. The Marx Brothers cross the ocean in four barrels and land in the middle of a gangster feud. It was the first film written just for them and not taken from a Broadway show. With Groucho, Harpo, Chico and Zeppo Marx, Thelma Todd.</desc>
     <date>1931</date>
