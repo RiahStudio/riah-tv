@@ -571,9 +571,15 @@ export function introFor(lib, programId) {
  */
 export function leadInFor(lib, p, dateKey, n = 0) {
   if (p.seconds < LISTED_MIN || p.dropIn || introFor(lib, p.id)) return null;
+  const drawn = new Set();
   for (const b of lib.bumpers || []) {
     if (!b.leadIn || (b.leadFor && b.leadFor !== p.id)) continue;
-    if (rng(`${b.id}|${dateKey}|${p.id}|${n}`)() < b.leadIn) return b;
+    // Versions of one spot (leadGroup) share one draw, then each is equally likely to be the one that plays.
+    if (b.leadGroup) { if (drawn.has(b.leadGroup)) continue; drawn.add(b.leadGroup); }
+    if (rng(`${b.id}|${dateKey}|${p.id}|${n}`)() >= b.leadIn) continue;
+    if (!b.leadGroup) return b;
+    const versions = lib.bumpers.filter((x) => x.leadIn && x.leadGroup === b.leadGroup && (!x.leadFor || x.leadFor === p.id));
+    return versions[Math.floor(rng(`${b.leadGroup}|which|${dateKey}|${p.id}|${n}`)() * versions.length)];
   }
   return null;
 }
