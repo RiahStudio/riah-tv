@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.39';
-const RELEASED = '2027-01-02'; // v0.7.39: two short Encore spots 50/50 + Dec 24 Late Night monologue (1 week)
+const VERSION = '0.7.40';
+const RELEASED = '2027-01-02'; // v0.7.40: Dec 24 Late Night monologue live on Riah TV stream (1 week)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
