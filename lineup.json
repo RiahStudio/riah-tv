@@ -9258,6 +9258,31 @@
    }
   },
   {
+   "id": "encore-short-a-the-fatal-glass-of-beer-1933",
+   "title": "Encore Canned Applause (25 seconds)",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadGroup": "encore",
+   "leadFor": "the-fatal-glass-of-beer-1933",
+   "seconds": 25,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-fatal-glass-of-beer-1933.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-fatal-glass-of-beer-1933.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-fatal-glass-of-beer-1933.mp4"
+   }
+  },
+  {
    "id": "encore-short-a-a-corny-concerto-1943",
    "title": "Encore Canned Applause (25 seconds)",
    "year": 2026,
@@ -9458,6 +9483,31 @@
    }
   },
   {
+   "id": "encore-short-a-the-little-shop-of-horrors",
+   "title": "Encore Canned Applause (25 seconds)",
+   "year": 2026,
+   "group": "Riah Originals",
+   "kind": "bumper",
+   "leadIn": 0.13,
+   "leadGroup": "encore",
+   "leadFor": "the-little-shop-of-horrors",
+   "seconds": 25,
+   "silent": false,
+   "sources": [
+    {
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-little-shop-of-horrors.mp4",
+     "type": "video/mp4",
+     "height": 720
+    }
+   ],
+   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-little-shop-of-horrors.mp4",
+   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
+   "rights": {
+    "basis": "own-work",
+    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-little-shop-of-horrors.mp4"
+   }
+  },
+  {
    "id": "encore-short-a-sprite-fright",
    "title": "Encore Canned Applause (25 seconds)",
    "year": 2026,
@@ -9530,58 +9580,6 @@
    "rights": {
     "basis": "own-work",
     "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-voyage-lune-1902.mp4"
-   }
-  }
- ],
- "waiting": [
-  {
-   "id": "encore-short-a-the-fatal-glass-of-beer-1933",
-   "title": "Encore Canned Applause (25 seconds)",
-   "year": 2026,
-   "group": "Riah Originals",
-   "kind": "bumper",
-   "leadIn": 0.13,
-   "leadGroup": "encore",
-   "leadFor": "the-fatal-glass-of-beer-1933",
-   "seconds": 25,
-   "silent": false,
-   "sources": [
-    {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-fatal-glass-of-beer-1933.mp4",
-     "type": "video/mp4",
-     "height": 720
-    }
-   ],
-   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-fatal-glass-of-beer-1933.mp4",
-   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
-   "rights": {
-    "basis": "own-work",
-    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-fatal-glass-of-beer-1933.mp4"
-   }
-  },
-  {
-   "id": "encore-short-a-the-little-shop-of-horrors",
-   "title": "Encore Canned Applause (25 seconds)",
-   "year": 2026,
-   "group": "Riah Originals",
-   "kind": "bumper",
-   "leadIn": 0.13,
-   "leadGroup": "encore",
-   "leadFor": "the-little-shop-of-horrors",
-   "seconds": 25,
-   "silent": false,
-   "sources": [
-    {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-little-shop-of-horrors.mp4",
-     "type": "video/mp4",
-     "height": 720
-    }
-   ],
-   "page": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-little-shop-of-horrors.mp4",
-   "credit": "Encore Canned Applause by Riah Studio. Photos via Wikimedia Commons, made black and white, cropped and drawn on, and shared under the same licences: Shure Unidyne 55S by Adam Lusch (CC BY-SA 2.0), Shure mikrofon 55S by Holger.Ellgaard (CC BY-SA 3.0), Empty tin can by Sun Ladder (CC BY-SA 3.0), Konservendose by Rainer Zenz (CC BY-SA 3.0); the rest public domain or CC0. Voices made with Kyutai Pocket TTS: alba by Alba MacKenna (CC BY 4.0), fantine from the VCTK corpus (CC BY 4.0), javert (CC0), jean from the EARS dataset (CC BY-NC 4.0)",
-   "rights": {
-    "basis": "own-work",
-    "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-the-little-shop-of-horrors.mp4"
    }
   },
   {
@@ -14481,6 +14479,7 @@
      "floorwalker",
      "garage",
      "girl-shy",
+     "girls-about-town",
      "go-west",
      "goat",
      "great-guns",
@@ -14499,6 +14498,7 @@
      "lonely-wives-1931",
      "mechanical-cow",
      "meet-john-doe",
+     "monkey-business",
      "my-favorite-brunette",
      "my-wifes-relations",
      "neighbors",
@@ -14665,6 +14665,7 @@
      "freshman",
      "garage",
      "girl-shy",
+     "girls-about-town",
      "go-west",
      "goat",
      "great-guns",
@@ -14683,6 +14684,7 @@
      "lonely-wives-1931",
      "mechanical-cow",
      "meet-john-doe",
+     "monkey-business",
      "my-favorite-brunette",
      "my-wifes-relations",
      "neighbors",
