@@ -3510,9 +3510,9 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/steamboat-willie-1928-clean-crop.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/steamboat-willie-1928-e867264e.mp4",
      "type": "video/mp4",
-     "height": 366,
+     "height": 1080,
      "original": false
     }
    ],
@@ -3542,34 +3542,10 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://archive.org/download/FelixAstronomeous1928/Felix%20Astronomeous%20%5B1928%5D.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/felix-astronomeous-c4a56d73.mp4",
      "type": "video/mp4",
-     "height": 480,
+     "height": 1080,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/Felix_the_Cat_in_Astronomeous_%281928%29.webm/Felix_the_Cat_in_Astronomeous_%281928%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/Felix_the_Cat_in_Astronomeous_%281928%29.webm/Felix_the_Cat_in_Astronomeous_%281928%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/Felix_the_Cat_in_Astronomeous_%281928%29.webm/Felix_the_Cat_in_Astronomeous_%281928%29.webm.240p.vp9.webm",
-     "type": "video/webm",
-     "height": 240,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Felix_the_Cat_in_Astronomeous_%281928%29.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": true
     }
    ],
    "page": "https://archive.org/details/FelixAstronomeous1928",
@@ -3933,9 +3909,9 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/a-corny-concerto-1943-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/a-corny-concerto-1943-ac4e4fb1.mp4",
      "type": "video/mp4",
-     "height": 360,
+     "height": 1080,
      "original": false
     }
    ],
@@ -4367,34 +4343,10 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/skeleton-dance-1929.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/skeleton-dance-1929-b793cf7b.mp4",
      "type": "video/mp4",
      "height": 1080,
      "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/The_Skeleton_Dance_%281929%29.webm/The_Skeleton_Dance_%281929%29.webm.1080p.vp9.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/The_Skeleton_Dance_%281929%29.webm/The_Skeleton_Dance_%281929%29.webm.480p.vp9.webm",
-     "type": "video/webm",
-     "height": 480,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/The_Skeleton_Dance_%281929%29.webm/The_Skeleton_Dance_%281929%29.webm.360p.mpeg4.mov",
-     "type": "video/mp4",
-     "height": 360,
-     "original": false
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Skeleton_Dance_%281929%29.webm",
-     "type": "video/webm",
-     "height": 1080,
-     "original": true
     }
    ],
    "page": "https://commons.wikimedia.org/wiki/File:The_Skeleton_Dance_(1929).webm",
@@ -5639,7 +5591,7 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/false-roomers-0c8d4369.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/films-restored/false-roomers-6c3a269a.mp4",
      "type": "video/mp4",
      "height": 1080,
      "original": false
@@ -7729,9 +7681,7 @@
     "basis": "own-work",
     "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-royaume-fees-1903.mp4"
    }
-  }
- ],
- "waiting": [
+  },
   {
    "id": "encore-short-a-adventurer",
    "title": "Encore Canned Applause (25 seconds)",
@@ -7806,7 +7756,9 @@
     "basis": "own-work",
     "proof": "https://github.com/RiahStudio/riah-tv/releases/download/encore/encore-short-a-one-am.mp4"
    }
-  },
+  }
+ ],
+ "waiting": [
   {
    "id": "encore-short-a-easy-street",
    "title": "Encore Canned Applause (25 seconds)",
@@ -14523,7 +14475,6 @@
      "do-detectives-think",
      "easy-street",
      "electric-house",
-     "false-roomers",
      "felix-astronomeous",
      "fireman",
      "floorwalker",
@@ -14708,7 +14659,6 @@
      "do-detectives-think",
      "easy-street",
      "electric-house",
-     "false-roomers",
      "felix-astronomeous",
      "fireman",
      "floorwalker",
