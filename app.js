@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.44';
-const RELEASED = '2027-01-02'; // v0.7.44: The silent films play Michael’s songs from his lossless files
+const VERSION = '0.7.45';
+const RELEASED = '2027-01-02'; // v0.7.45: The last nine restored films Captain marked good: The Front Page, Lonely Wives, Topper Returns, Colonel Bleep and more
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
