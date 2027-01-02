@@ -12,8 +12,8 @@ let { whatsOn, nextShows, showsBetween, lookup, musicAt, blockBounds, channelDat
 import { addDays } from './time.mjs';
 import { startTv } from './tv.js';
 
-const VERSION = '0.7.41';
-const RELEASED = '2027-01-02'; // v0.7.41: Four restored cartoons (Captain marked them good) and False Roomers with its voices fixed
+const VERSION = '0.7.42';
+const RELEASED = '2027-01-02'; // v0.7.42: Monkey Business and Girls About Town restored, with their voices fixed (Captain marked them good)
 const MAX_LAG = 6 * 3600;  // the furthest a viewer can pause or skip back behind live
 const GUIDE_HOURS = 6;
 // The guide grid's scale. 14 px a minute gives the shortest listed film (6 min) room for its title
