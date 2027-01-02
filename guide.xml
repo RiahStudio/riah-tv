@@ -5,43 +5,7 @@
     <icon src="https://riahstudio.github.io/riah-tv/logo-512.png" width="512" height="512"/>
     <url>https://riahstudio.github.io/riah-tv/</url>
   </channel>
-  <programme start="20270102114448 +0000" stop="20270102115618 +0000" channel="RiahTV.us">
-    <title lang="en">The Adventurer</title>
-    <desc lang="en">An escaped convict is at a party. His photo's in the paper, so he draws a beard on it. Charlie Chaplin breaks out of prison, saves a rich family from drowning and is taken home as their guest. It was the last of twelve short comedies he made in about a year and a half. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
-    <date>1917</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20270102115618 +0000" stop="20270102122102 +0000" channel="RiahTV.us">
-    <title lang="en">The Fireman</title>
-    <desc lang="en">A man's house is on fire. The fire department is in the middle of a game of checkers. Charlie Chaplin is the worst fireman at the station. Some of it was filmed backwards on purpose, so the horses gallop in reverse. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
-    <date>1916</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20270102122102 +0000" stop="20270102124608 +0000" channel="RiahTV.us">
-    <title lang="en">I Do</title>
-    <desc lang="en">They're babysitting two boys, listed in the credits as The Disturbance and The Annoyance. Harold Lloyd and Mildred Davis look after her brother's kids for one night. The wedding at the start is a cartoon. The two stars got married for real two years later. With Harold Lloyd, Mildred Davis, Noah Young.</desc>
-    <date>1921</date>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Comedy</category>
-    <category lang="en">Slapstick</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20270102124608 +0000" stop="20270102130000 +0000" channel="RiahTV.us">
-    <title lang="en">Teacher's Pest</title>
-    <desc lang="en">He's late for school, but he has a note. It's signed My Father. Bimbo sleeps through the alarm clock. The teacher reads the note twice. With Bimbo.</desc>
-    <date>1931</date>
-    <category lang="en">Animation</category>
-    <category lang="en">Comedy</category>
-    <category lang="en">Classic Cartoons</category>
-    <category lang="en">Short</category>
-  </programme>
-  <programme start="20270102130000 +0000" stop="20270102132547 +0000" channel="RiahTV.us">
+  <programme start="20270102132059 +0000" stop="20270102132547 +0000" channel="RiahTV.us">
     <title lang="en">The Cure</title>
     <desc lang="en">A man brings a trunk of liquor to a health spa. It ends up in the water everyone drinks. Charlie Chaplin checks into a spa that is supposed to stop him drinking. It was made in 1917, while America was arguing about banning alcohol. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
     <date>1917</date>
@@ -185565,6 +185529,461 @@
     <category lang="en">Animation</category>
     <category lang="en">Comedy</category>
     <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205130000 +0000" stop="20280205132417 +0000" channel="RiahTV.us">
+    <title lang="en">The Immigrant</title>
+    <desc lang="en">He orders dinner, then finds the hole in his pocket where a coin was. The waiter is huge. Charlie Chaplin sails to America with nothing and meets a woman in the same trouble. It is on the Library of Congress list of American films worth keeping forever. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
+    <date>1917</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205132417 +0000" stop="20280205134823 +0000" channel="RiahTV.us">
+    <title lang="en">The Rink</title>
+    <desc lang="en">This waiter works out the bill from the food on your shirt. He's better on skates. Charlie Chaplin is a terrible waiter who spends his breaks at the roller rink. The skating is all him: he had done a skating act on stage before he was in films. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
+    <date>1916</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205134823 +0000" stop="20280205141256 +0000" channel="RiahTV.us">
+    <title lang="en">One Good Turn</title>
+    <desc lang="en">They're selling their car to save an old lady's house. The old lady is in a play. Laurel and Hardy only came to the door to ask for lunch. Stan Laurel's little girl didn't like seeing Hardy hit her father, so at the end he hits back. With Stan Laurel, Oliver Hardy, James Finlayson.</desc>
+    <date>1931</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205141256 +0000" stop="20280205143702 +0000" channel="RiahTV.us">
+    <title lang="en">The Floorwalker</title>
+    <desc lang="en">The manager chases him down an escalator. It only goes up. A department store manager and his assistant are emptying the safe, and the assistant looks exactly like Charlie Chaplin. It is known as the first film to use an escalator for laughs. With Charlie Chaplin, Eric Campbell, Lloyd Bacon.</desc>
+    <date>1916</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205143702 +0000" stop="20280205145702 +0000" channel="RiahTV.us">
+    <title lang="en">False Roomers</title>
+    <desc lang="en">No cooking in the rooms, says the landlord. He can hear the popcorn. Bobby Clark and Paul McCullough move into a boarding house with a long list of rules. Clark's glasses are painted on. With Bobby Clark, Paul McCullough, James Finlayson.</desc>
+    <date>1931</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205145702 +0000" stop="20280205152338 +0000" channel="RiahTV.us">
+    <title lang="en">The Golf Specialist</title>
+    <desc lang="en">He acts like a golf pro. He spends twelve minutes never hitting the ball. W.C. Fields tries to give a lesson while a hotel detective looks for him and the caddy unwraps a pie. It was his first talking comedy. With W.C. Fields, Shirley Grey, John Dunsmure.</desc>
+    <date>1930</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205152338 +0000" stop="20280205154654 +0000" channel="RiahTV.us">
+    <title lang="en">Do Detectives Think?</title>
+    <desc lang="en">A judge needs brave detectives. He gets the worst in the world and the second worst. Laurel and Hardy are guarding a judge from an escaped killer, who is already in the house as the new butler. It is the first film where they wear the bowler hats. With Stan Laurel, Oliver Hardy, James Finlayson.</desc>
+    <date>1927</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205154654 +0000" stop="20280205160935 +0000" channel="RiahTV.us">
+    <title lang="en">One Week</title>
+    <desc lang="en">Their new house came in numbered boxes, and somebody changed the numbers. Newlyweds Buster Keaton and Sybil Seely put the house up anyway. The house that spins in the storm was full size and sat on a turntable. With Buster Keaton, Sybil Seely, Joe Roberts.</desc>
+    <date>1920</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205160935 +0000" stop="20280205163256 +0000" channel="RiahTV.us">
+    <title lang="en">The Cure</title>
+    <desc lang="en">A man brings a trunk of liquor to a health spa. It ends up in the water everyone drinks. Charlie Chaplin checks into a spa that is supposed to stop him drinking. It was made in 1917, while America was arguing about banning alcohol. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
+    <date>1917</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205163256 +0000" stop="20280205170000 +0000" channel="RiahTV.us">
+    <title lang="en">The Electric House</title>
+    <desc lang="en">He got the wrong diploma, so he's an electrician now, and the stairs are moving. A rich man hires Buster Keaton to fill his house with gadgets, and the real electrician comes back to rewire them. Keaton broke his ankle on the stairs on the first try and had to start over. With Buster Keaton, Virginia Fox, Joe Roberts.</desc>
+    <date>1922</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205170000 +0000" stop="20280205184710 +0000" channel="RiahTV.us">
+    <title lang="en">Animal Crackers</title>
+    <desc lang="en">The guest of honor says he can't stay. He stays. Another guest is taking the silverware. The Marx Brothers are loose at a rich lady's house party when a famous painting goes missing. It was their second film, taken from their own Broadway show. With Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont.</desc>
+    <date>1930</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20280205184710 +0000" stop="20280205185454 +0000" channel="RiahTV.us">
+    <title lang="en">The Herring Murder Case</title>
+    <desc lang="en">Somebody shot the herring. The only witness is a goldfish, and she would rather sing. Bimbo is the detective. Koko the Clown keeps trying to tell him, and it takes a while. With Bimbo, Koko the Clown.</desc>
+    <date>1931</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205185454 +0000" stop="20280205191931 +0000" channel="RiahTV.us">
+    <title lang="en">Convict 13</title>
+    <desc lang="en">Knocked out by his own golf ball, he wakes up dressed as a prisoner. An escaped prisoner trades clothes with Buster Keaton on a golf course, and the guards are not far behind. Joe Roberts plays the biggest prisoner in the place. With Buster Keaton, Sybil Seely, Joe Roberts.</desc>
+    <date>1920</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205191931 +0000" stop="20280205193000 +0000" channel="RiahTV.us">
+    <title lang="en">Steamboat Willie</title>
+    <desc lang="en">A goat eats the sheet music. That's fine. Now they can play the goat. Mickey Mouse turns the animals on a riverboat into a band. It was the first Mickey cartoon in theaters, and one of the first cartoons where the sound matched the picture. With Mickey Mouse, Minnie Mouse, Pete.</desc>
+    <date>1928</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205193000 +0000" stop="20280205205311 +0000" channel="RiahTV.us">
+    <title lang="en">Monkey Business</title>
+    <desc lang="en">The captain knows there are four stowaways on his ship. He could hear them singing. The Marx Brothers cross the ocean in four barrels and land in the middle of a gangster feud. It was the first film written just for them and not taken from a Broadway show. With Groucho, Harpo, Chico and Zeppo Marx, Thelma Todd.</desc>
+    <date>1931</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20280205205311 +0000" stop="20280205210313 +0000" channel="RiahTV.us">
+    <title lang="en">Plane Crazy</title>
+    <desc lang="en">Mickey Mouse builds an airplane at home. The engine is a dachshund. Mickey takes Minnie flying, and she does not enjoy it. It was the first Mickey Mouse cartoon made, though Steamboat Willie got to theaters first. With Mickey Mouse, Minnie Mouse.</desc>
+    <date>1928</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205210313 +0000" stop="20280205211117 +0000" channel="RiahTV.us">
+    <title lang="en">Spring</title>
+    <desc lang="en">It's still winter. A girl and her dog go down into the forest to see about that. A young shepherd wakes the old spirits who have been freezing the forest. Andreas Goralczyk wrote and directed it for Blender Studio, and nobody says a word in it. With a girl and her dog.</desc>
+    <date>2019</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205211117 +0000" stop="20280205213115 +0000" channel="RiahTV.us">
+    <title lang="en">The Kingdom of the Fairies</title>
+    <desc lang="en">A witch takes the princess. The prince looks under the sea, then comes home by whale. A fairy tale with a flying chariot, a giant lobster and a sea king. Georges Méliès plays the prince, and this copy was colored by hand. With Georges Méliès, Marguerite Thévenard, Bleuette Bernon.</desc>
+    <date>1903</date>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Classic Cinema</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205213115 +0000" stop="20280205215141 +0000" channel="RiahTV.us">
+    <title lang="en">Big Buck Bunny</title>
+    <desc lang="en">Three bullies pick on the gentlest rabbit in the forest. He's sharpening sticks now. A very large rabbit gets even with a flying squirrel and two friends. The Blender Institute made it with free software and gave it away. With a rabbit, a flying squirrel, a squirrel and a chinchilla.</desc>
+    <date>2008</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205215141 +0000" stop="20280205220000 +0000" channel="RiahTV.us">
+    <title lang="en">Spring</title>
+    <desc lang="en">It's still winter. A girl and her dog go down into the forest to see about that. A young shepherd wakes the old spirits who have been freezing the forest. Andreas Goralczyk wrote and directed it for Blender Studio, and nobody says a word in it. With a girl and her dog.</desc>
+    <date>2019</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205220000 +0000" stop="20280205233415 +0000" channel="RiahTV.us">
+    <title lang="en">The Cocoanuts</title>
+    <desc lang="en">Two men check into a hotel with an empty suitcase and plan to leave with a full one. Groucho Marx runs a Florida hotel with hardly any paying guests and at least two thieves. It was the Marx Brothers' first feature film, shot by day while they were on Broadway at night. With Groucho, Harpo, Chico and Zeppo Marx, Margaret Dumont.</desc>
+    <date>1929</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20280205233415 +0000" stop="20280205234155 +0000" channel="RiahTV.us">
+    <title lang="en">Tree Saps</title>
+    <desc lang="en">Bimbo is a lumberjack. So is the man next to him, who pulls the trees up by hand. Work goes fine until the wind picks up, and then the whole camp is in the sky. With Bimbo.</desc>
+    <date>1931</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280205234155 +0000" stop="20280206000751 +0000" channel="RiahTV.us">
+    <title lang="en">I Do</title>
+    <desc lang="en">They're babysitting two boys, listed in the credits as The Disturbance and The Annoyance. Harold Lloyd and Mildred Davis look after her brother's kids for one night. The wedding at the start is a cartoon. The two stars got married for real two years later. With Harold Lloyd, Mildred Davis, Noah Young.</desc>
+    <date>1921</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206000751 +0000" stop="20280206001502 +0000" channel="RiahTV.us">
+    <title lang="en">Great Guns!</title>
+    <desc lang="en">A cannonball hits the rabbit. The nurse pours him into a cocktail shaker and shakes. Oswald the Lucky Rabbit joins the army and is up against a mouse pilot and a very large bear. This is Walt Disney in 1927, the year before Mickey. With Oswald the Lucky Rabbit.</desc>
+    <date>1927</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206001502 +0000" stop="20280206002232 +0000" channel="RiahTV.us">
+    <title lang="en">Teacher's Pest</title>
+    <desc lang="en">He's late for school, but he has a note. It's signed My Father. Bimbo sleeps through the alarm clock. The teacher reads the note twice. With Bimbo.</desc>
+    <date>1931</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206002232 +0000" stop="20280206003000 +0000" channel="RiahTV.us">
+    <title lang="en">Felix the Cat in Astronomeous</title>
+    <desc lang="en">A cat shoots an arrow at Mars. It gives a man on Saturn a flat tire. Felix the Cat has promised a crowd of cats that they can all live on Mars, so he climbs up to check. He was a cartoon star years before Mickey Mouse. With Felix the Cat.</desc>
+    <date>1928</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206003000 +0000" stop="20280206020048 +0000" channel="RiahTV.us">
+    <title lang="en">The Sin of Harold Diddlebock</title>
+    <desc lang="en">He worked the same desk for twenty-two years. His first drink buys a circus with a lion. Harold Lloyd picks up his college hero from The Freshman decades later, gets fired with a gold watch and goes on a wild two-day bender. Preston Sturges wrote and directed it. With Harold Lloyd, Frances Ramsden, Jimmy Conlin, Raymond Walburn.</desc>
+    <date>1947</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20280206020048 +0000" stop="20280206022003 +0000" channel="RiahTV.us">
+    <title lang="en">Easy Street</title>
+    <desc lang="en">The police keep losing to one street, so they send the new guy. Alone. Charlie Chaplin joins the police and is given the roughest street in town, which belongs to one enormous bully. The street may be based on one from Chaplin's London childhood. With Charlie Chaplin, Edna Purviance, Eric Campbell.</desc>
+    <date>1917</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206022003 +0000" stop="20280206024435 +0000" channel="RiahTV.us">
+    <title lang="en">The Count</title>
+    <desc lang="en">Two men at this party are pretending to be the count. The real count is on his way. Charlie Chaplin is visiting the cook when he finds the man who fired him upstairs, posing as a count. So he joins in. Watch what he does with the watermelon. With Charlie Chaplin, Eric Campbell, Edna Purviance.</desc>
+    <date>1916</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206024435 +0000" stop="20280206025254 +0000" channel="RiahTV.us">
+    <title lang="en">A Corny Concerto</title>
+    <desc lang="en">A tuxedoed host introduces two grand waltzes. Both cartoons immediately fall apart. Bob Clampett spoofs concert-hall animation in two short segments set to Johann Strauss waltzes, with a hunting trip and a very small black duck. With Mel Blanc, Arthur Q. Bryan, Bea Benaderet.</desc>
+    <date>1943</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206025254 +0000" stop="20280206025930 +0000" channel="RiahTV.us">
+    <title lang="en">Dizzy Dishes</title>
+    <desc lang="en">A gorilla ordered the duck. The waiter is on stage, dancing with it. A waiter named Bimbo forgets his job when a singer comes on stage. She is Betty Boop in her first cartoon, back when she still had dog ears. With Betty Boop, Bimbo.</desc>
+    <date>1930</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206025930 +0000" stop="20280206031758 +0000" channel="RiahTV.us">
+    <title lang="en">Captain Mullet: Pilot</title>
+    <desc lang="en">An 80s cartoon hero crash-lands on purpose and walks into every trap. It's working. Captain Mullet flies to MacGuffin Island to get the Sacred MacGuffin back from the Global Overlords of Super Evil. The first episode, by Bob Clark Dammit and Riah Reckless. With Captain Mullet, Generico, Moxy.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Riah Original</category>
+    <category lang="en">Sketch Comedy</category>
+    <category lang="en">Special</category>
+  </programme>
+  <programme start="20280206031758 +0000" stop="20280206033000 +0000" channel="RiahTV.us">
+    <title lang="en">The Cow's Husband</title>
+    <desc lang="en">The bull has a fight today. His son says not to worry, they'll collect the insurance. The bull says a long, wet goodbye to his family and goes to work. Bimbo is the bullfighter. With Bimbo.</desc>
+    <date>1931</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206033000 +0000" stop="20280206053451 +0000" channel="RiahTV.us">
+    <title lang="en">Meet John Doe</title>
+    <desc lang="en">A fired reporter invents a man threatening to jump off City Hall. Now she needs one. Barbara Stanwyck hires drifter Gary Cooper to play the fake everyman from her newspaper column, and half the country starts a club around him. Frank Capra directed it. With Gary Cooper, Barbara Stanwyck, Edward Arnold, Walter Brennan.</desc>
+    <date>1941</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20280206053451 +0000" stop="20280206060000 +0000" channel="RiahTV.us">
+    <title lang="en">Police</title>
+    <desc lang="en">A burglar puts his ear to the lock and turns the dial. He's breaking into the oven. Fresh out of prison, Charlie Chaplin runs into his old cellmate, who knows a house they could rob. The young woman who lives there offers them supper. With Charlie Chaplin, Edna Purviance, Wesley Ruggles.</desc>
+    <date>1916</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206060000 +0000" stop="20280206071702 +0000" channel="RiahTV.us">
+    <title lang="en">The General</title>
+    <desc lang="en">Someone stole his train, and his girlfriend was on it. He's chasing them on a bicycle. Buster Keaton is a Southern railroad engineer in the Civil War, going after the spies who took his engine. The train that falls through the burning bridge is a real train. With Buster Keaton, Marion Mack.</desc>
+    <date>1926</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20280206071702 +0000" stop="20280206074725 +0000" channel="RiahTV.us">
+    <title lang="en">Life with Elizabeth: Candid Camera &amp; the Dentist</title>
+    <desc lang="en">He comes home numb from the dentist while her ears are ringing from an airplane ride. Del Moore crawls under a glass table for art photography, gets ready for work in a wet shirt, and greets a neighbor who can't see when he can't feel his face and his wife keeps hearing bells. With Betty White, Del Moore, Jack Narz.</desc>
+    <date>1953</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic TV</category>
+    <category lang="en">Sitcom</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206074725 +0000" stop="20280206080844 +0000" channel="RiahTV.us">
+    <title lang="en">Brats</title>
+    <desc lang="en">Laurel and Hardy are home with the kids, who are also Laurel and Hardy. Stan Laurel and Oliver Hardy play two fathers and their own small sons. The boys' scenes were filmed on giant furniture. With Stan Laurel, Oliver Hardy.</desc>
+    <date>1930</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206080844 +0000" stop="20280206083522 +0000" channel="RiahTV.us">
+    <title lang="en">Life with Elizabeth: The Antique Lamp &amp; the Office Show</title>
+    <desc lang="en">His boss wrote the company anniversary play himself, and insists on rehearsing tonight. Betty White hides the price of an antique lamp, keeps Del Moore waiting for a party, and gets drafted into his boss's terrible office show. With Betty White, Del Moore, Jack Narz.</desc>
+    <date>1953</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic TV</category>
+    <category lang="en">Sitcom</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206083522 +0000" stop="20280206090030 +0000" channel="RiahTV.us">
+    <title lang="en">Hog Wild</title>
+    <desc lang="en">Mrs. Hardy wants Japan on the radio. Step one is the antenna. Step two is the pond. Oliver Hardy goes up on the roof, and Stan Laurel has come over to help. It ends with a ladder standing up in a moving car. With Stan Laurel, Oliver Hardy, Fay Holderness.</desc>
+    <date>1930</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206090030 +0000" stop="20280206091603 +0000" channel="RiahTV.us">
+    <title lang="en">The Mechanical Cow</title>
+    <desc lang="en">Before this rabbit can sell any milk, he has to get his robot cow out of bed. Oswald the Lucky Rabbit's milk route turns into a kidnapping. A year later Walt Disney lost the rights to Oswald and came up with a mouse instead. With Oswald the Lucky Rabbit.</desc>
+    <date>1927</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206091603 +0000" stop="20280206093000 +0000" channel="RiahTV.us">
+    <title lang="en">Dizzy Dishes</title>
+    <desc lang="en">A gorilla ordered the duck. The waiter is on stage, dancing with it. A waiter named Bimbo forgets his job when a singer comes on stage. She is Betty Boop in her first cartoon, back when she still had dog ears. With Betty Boop, Bimbo.</desc>
+    <date>1930</date>
+    <category lang="en">Animation</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Cartoons</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206093000 +0000" stop="20280206100622 +0000" channel="RiahTV.us">
+    <title lang="en">Now or Never</title>
+    <desc lang="en">No ticket, so he's on the roof of the train. There's a tunnel coming. Harold Lloyd is minding a little girl who isn't his and hiding from the conductor. He also spends part of the trip underneath the train. With Harold Lloyd, Mildred Davis, Anna Mae Bilson.</desc>
+    <date>1921</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Movie</category>
+  </programme>
+  <programme start="20280206100622 +0000" stop="20280206102530 +0000" channel="RiahTV.us">
+    <title lang="en">Cops</title>
+    <desc lang="en">He's moving a wagon of furniture. Every policeman in the city would like a word. Buster Keaton tries to go into business to win a girl, and drives into the yearly police parade. In 1997 the Library of Congress picked it as a film worth keeping forever. With Buster Keaton, Virginia Fox, Joe Roberts.</desc>
+    <date>1922</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206102530 +0000" stop="20280206104401 +0000" channel="RiahTV.us">
+    <title lang="en">Neighbors</title>
+    <desc lang="en">Her father said no. So he's at her window, standing on a man who's standing on a man. Buster Keaton and Virginia Fox are in love across a backyard fence, and their families are not. The men he stands on are real acrobats, the Flying Escalantes. With Buster Keaton, Virginia Fox, Joe Roberts.</desc>
+    <date>1920</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206104401 +0000" stop="20280206110539 +0000" channel="RiahTV.us">
+    <title lang="en">The Dentist</title>
+    <desc lang="en">He leaves a golf game to pull teeth. One man's beard is so big he can't find the mouth. W.C. Fields runs the worst dental office in town while his daughter tries to elope with the iceman. Mack Sennett produced it. With W.C. Fields, Babe Kane, Arnold Gray.</desc>
+    <date>1932</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206110539 +0000" stop="20280206112613 +0000" channel="RiahTV.us">
+    <title lang="en">Perfect Day</title>
+    <desc lang="en">The neighbors have waved goodbye to this car several times. It hasn't moved. Laurel and Hardy are trying to leave for a picnic with their wives and an uncle with a sore foot. The film was going to reach the picnic, but the car was funnier. With Stan Laurel, Oliver Hardy, Edgar Kennedy.</desc>
+    <date>1929</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206112613 +0000" stop="20280206114900 +0000" channel="RiahTV.us">
+    <title lang="en">Pay Day</title>
+    <desc lang="en">He gets home at five in the morning, just in time to pretend he's getting up. Charlie Chaplin works on a building site, hides some of his pay from his wife and stays out all night. It was his last two-reel comedy, the twenty-minute kind that made him famous. With Charlie Chaplin, Phyllis Allen, Mack Swain.</desc>
+    <date>1922</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206114900 +0000" stop="20280206121438 +0000" channel="RiahTV.us">
+    <title lang="en">Life with Elizabeth: The Missing Den &amp; the Picnic</title>
+    <desc lang="en">While he does a crossword puzzle, she moves the entire den into another room. Betty White rearranges the house behind Del Moore's back, then a bicycle picnic runs out of bread, luck and open grass before they meet a nosy neighbor. With Betty White, Del Moore, Jack Narz.</desc>
+    <date>1953</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic TV</category>
+    <category lang="en">Sitcom</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206121438 +0000" stop="20280206123326 +0000" channel="RiahTV.us">
+    <title lang="en">The Fatal Glass of Beer</title>
+    <desc lang="en">Every time he opens the door and says it's a bad night out, snow hits him in the face. W.C. Fields sits in a Yukon cabin playing the dulcimer and waiting for his son to come home from prison. The whole short runs on one deadpan gag. With W.C. Fields, Rosemary Theby, George Chandler.</desc>
+    <date>1933</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
+    <category lang="en">Short</category>
+  </programme>
+  <programme start="20280206123326 +0000" stop="20280206130000 +0000" channel="RiahTV.us">
+    <title lang="en">The Second Hundred Years</title>
+    <desc lang="en">Two escaped prisoners are dressed as painters. A cop is watching, so they have to paint. Laurel and Hardy break out of prison and end up as guests of honor at the governor's dinner. Their hair is that short because they shaved their heads for it. With Stan Laurel, Oliver Hardy.</desc>
+    <date>1927</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Classic Comedy</category>
+    <category lang="en">Slapstick</category>
     <category lang="en">Short</category>
   </programme>
 </tv>

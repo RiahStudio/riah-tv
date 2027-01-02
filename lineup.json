@@ -311,23 +311,23 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/easy-street.46d24732.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/easy-street.69c8c2c8.mp4",
      "type": "video/mp4",
      "height": 720,
      "original": false,
      "fromStream": true
     },
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/easy-street.46d24732.360.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/easy-street.69c8c2c8.360.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false,
      "fromStream": true
     },
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/easy-street-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/easy-street-clean2.mp4",
      "type": "video/mp4",
-     "height": 360,
+     "height": 720,
      "original": false
     }
    ],
@@ -1675,23 +1675,23 @@
    "funny": 4,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/love-nest.04123bc1.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/love-nest.e382584e.mp4",
      "type": "video/mp4",
      "height": 720,
      "original": false,
      "fromStream": true
     },
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/love-nest.04123bc1.360.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/love-nest.e382584e.360.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false,
      "fromStream": true
     },
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/love-nest-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/love-nest-clean2.mp4",
      "type": "video/mp4",
-     "height": 360,
+     "height": 720,
      "original": false
     }
    ],
@@ -2086,23 +2086,23 @@
    "funny": 5,
    "sources": [
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/one-week.9482fd21.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/one-week.93e2be0f.mp4",
      "type": "video/mp4",
      "height": 720,
      "original": false,
      "fromStream": true
     },
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/one-week.9482fd21.360.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/web/one-week.93e2be0f.360.mp4",
      "type": "video/mp4",
      "height": 360,
      "original": false,
      "fromStream": true
     },
     {
-     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/one-week-clean.mp4",
+     "url": "https://github.com/RiahStudio/riah-tv/releases/download/h264-copies/one-week-clean2.mp4",
      "type": "video/mp4",
-     "height": 480,
+     "height": 720,
      "original": false
     }
    ],
